@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:23:10.672Z",
+  "generated_at": "2026-11-29T11:23:34.067Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -11,12 +11,6 @@
       "draft": false,
       "prerelease": false,
       "assets": [
-        {
-          "name": "Duanyan-Science-Discovery-1.2.0-x86_64.AppImage",
-          "size": 695201281,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.0/Duanyan-Science-Discovery-1.2.0-x86_64.AppImage",
-          "digest": "sha256:685b48a773523344fe97909d0ddfbe26eb208b5b76832c1bd40211a6e6aed4c8"
-        },
         {
           "name": "Duanyan-Science-Discovery-1.2.0-amd64.deb",
           "size": 535331236,
@@ -46,12 +40,6 @@
           "size": 612694451,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.0/Duanyan-Science-Discovery-1.2.0-arm64.dmg",
           "digest": "sha256:83c688a9b28c39ce3634a77a687f5dd9cb024507dc16afbbda7aeae9aa62d1f0"
-        },
-        {
-          "name": "release-notes.json",
-          "size": 119632,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.0/release-notes.json",
-          "digest": "sha256:b7449de6fa03f73f896fa2f9be5061e2b9179b45d9833cdcd90ea94c3cc666c7"
         },
         {
           "name": "latest-mac.yml",
@@ -112,6 +100,18 @@
           "size": 156534612,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.0/claude-runtime-windows-x86_64-2.1.318.tar.gz",
           "digest": "sha256:f44f7c18e61cead529a07e9cff43774f78fed4372b297d6d43fa486a7dc70067"
+        },
+        {
+          "name": "dsh-runtime-windows-x86_64-0.2.2-rc.1.tar.gz",
+          "size": 110687074,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.0/dsh-runtime-windows-x86_64-0.2.2-rc.1.tar.gz",
+          "digest": "sha256:8c61441431fcdb99555676b4a02382e01959f9ff068955336aae12f390beb6cb"
+        },
+        {
+          "name": "release-notes.json",
+          "size": 115477,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.0/release-notes.json",
+          "digest": "sha256:ad3014f436f0f5892768384422e1a0fb620033b4905478f2971016e99ca02cf4"
         }
       ]
     },
