@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T11:21:28.423Z",
+  "generated_at": "2026-11-29T11:21:48.473Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -82,6 +82,12 @@
           "size": 430608,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.0/Duanyan-Science-Discovery-Setup-1.2.0-x64.exe.blockmap",
           "digest": "sha256:6f50a8bb8c62144416e4eac08aba59f5ba149c2044844160ec90524fcd85d71c"
+        },
+        {
+          "name": "breeding-tools-windows-x86_64-1.1.15.tar.gz",
+          "size": 106162724,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.0/breeding-tools-windows-x86_64-1.1.15.tar.gz",
+          "digest": "sha256:f7b801b5cc719f6e9389d23c5408db1554e312fd89c3dd6292f2b9539cf6b67b"
         }
       ]
     },
