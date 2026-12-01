@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-01T03:42:39.699Z",
+  "generated_at": "2026-12-01T08:15:50.125Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
+    {
+      "tag_name": "v1.2.2",
+      "name": "端砚· Science Discovery 1.2.2",
+      "published_at": "2026-12-01T08:15:27Z",
+      "html_url": "https://github.com/A3S-Lab/duanyan-releases/releases/tag/v1.2.2",
+      "body": "技能市场全面中文化并换新卡片；深度攻关与团队成员不再限轮数和时长；文献调研的网页抓取修好；模型配置出错时说清原因；a3scode 升级到 9.3.4。\n\n**技能市场**\n\n- 886 个技能都显示中文名和一句中文简介，输入中文就能搜到\n- 卡片改为「分类图标 + 中文名 + 一句简介」，按领域配色\n\n**团队协作**\n\n- 深度攻关不再限轮数：质询发现问题就打回修复，直到通过终验\n- 团队成员不再到点被强制停止，长任务不会中途被打断\n\n**文献调研**\n\n- 「抓取网页证据」修好：公开网页、doi.org 链接与 PDF 都能抓\n- 出版商拒绝抓取时，自动改存开放获取全文，没有全文就存题录和摘要\n\n**模型与引擎**\n\n- 模型配置出错时说清原因：地址不对、套餐不含该模型、密钥无效等\n- 服务商地址只写了域名时，保存时自动补上 /v1\n- a3scode 升级到 9.3.4，macOS 上写文件的任务不再失败\n- Claude Code、dsh 不再每轮重发约 32 KB 指令\n\n**界面与流畅度**\n\n- 首页加载请求大幅优化：运行时配置 10 次 → 3 次，可选科学包 4 次 → 1 次（首页打开实测）\n- 长对话里写完的回答不再随新字重绘，回答里的大图不再反复重下\n- 登录页与启动页加上「书生·端砚」字标\n\n**账号与安全**\n\n- 输错密码的锁定不再让已登录的设备掉线，另有限流、DNS 重绑定等多项加固\n\n桌面端 1.2.2。更新源为中心只读分发目录；此处镜像同一份安装包、更新元数据与按需下载资源包。",
+      "draft": false,
+      "prerelease": false,
+      "assets": []
+    },
     {
       "tag_name": "v1.2.1",
       "name": "端砚· Science Discovery 1.2.1",
@@ -1553,60 +1563,6 @@
           "size": 84746,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.24/release-notes.json",
           "digest": "sha256:87111364ddf89ff842c00259ff7d8b5ece5e3ca26d6f4598a02f76894a867359"
-        }
-      ]
-    },
-    {
-      "tag_name": "v1.1.23",
-      "name": "端砚· Science Discovery 1.1.23",
-      "published_at": "2026-11-10T08:45:16Z",
-      "html_url": "https://github.com/A3S-Lab/duanyan-releases/releases/tag/v1.1.23",
-      "body": "修复 Mac 上 ChatGPT 订阅账号的模型无法对话。\n\n**修复**\n\n- 订阅账号的 GPT-6.1 系列模型恢复可用\n- 模型菜单显示的名字与实际使用的模型一致\n- 更新后首次启动在后台补齐执行引擎，约 120MB\n\n桌面端 1.1.23。更新源为中心只读分发目录；此处镜像同一份安装包、更新元数据与按需下载资源包。",
-      "draft": false,
-      "prerelease": false,
-      "assets": [
-        {
-          "name": "agent-runtime-darwin-arm64.tar.gz",
-          "size": 123063107,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.23/agent-runtime-darwin-arm64.tar.gz",
-          "digest": "sha256:2eecfa31514401f05ba0e67cfabced796245696bbe685fd81b196411b0d48fa2"
-        },
-        {
-          "name": "Duanyan-Breeding-Research-1.1.23-arm64.dmg",
-          "size": 582203047,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.23/Duanyan-Breeding-Research-1.1.23-arm64.dmg",
-          "digest": "sha256:5f48a623c92cc0f5b8420992c7ed9107990ac6219de8b3a8dd66698e1d45ba79",
-          "center_url": "https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/api/v1/updates/Duanyan-Breeding-Research-1.1.23-arm64.dmg"
-        },
-        {
-          "name": "Duanyan-Breeding-Research-1.1.23-arm64.zip",
-          "size": 425528064,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.23/Duanyan-Breeding-Research-1.1.23-arm64.zip",
-          "digest": "sha256:f82e92584c9ad8ada504914dd27e41a2329608ce0f92410a4a5b42a1fd8e0575"
-        },
-        {
-          "name": "latest-mac.yml",
-          "size": 382,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.23/latest-mac.yml",
-          "digest": "sha256:5cde7b43da1c89b463536f5e57855c55d01bbee3d82cbddee6999a68521aae19"
-        },
-        {
-          "name": "release-notes.json",
-          "size": 82699,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.23/release-notes.json",
-          "digest": "sha256:f2b9cb6d6b2eee52da5f6add717935a11722c683fcb4b1efdc769398bd82ee04"
-        },
-        {
-          "name": "runtime-libs-darwin-arm64.tar.gz",
-          "size": 46726390,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.23/runtime-libs-darwin-arm64.tar.gz",
-          "digest": "sha256:b9fccb3a67b561f5b3771d80fdfc5cccd50c80f5e5dd8539b7b2de9c8f67cd4d"
-        },
-        {
-          "name": "tools-darwin-arm64.tar.gz",
-          "size": 9426285,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.23/tools-darwin-arm64.tar.gz",
-          "digest": "sha256:949af9543c1932fe94a42e72ec4011af6910b5cc7a4ace1197f01584881fd510"
         }
       ]
     }
