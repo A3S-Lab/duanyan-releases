@@ -3,25 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#faf9f5">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#181818" media="(prefers-color-scheme: dark)">
 <title>端砚 · Science Discovery｜让每个科学发现都有据可查</title>
-<meta name="description" content="端砚是面向科研工作的 AI 伙伴：连接本地数据、远程算力与实验设备，从分析、推理到交付，让每个结论都有依据、每次运行都可复现。支持 macOS、Windows 和 Linux。">
+<meta name="description" content="端砚是面向科研工作的 AI 伙伴：聚合五大执行引擎与四层异构多智能体协作，贯通本地数据、远程算力、实验仪器与命令行，让每个结论都有依据、每次运行都可复现。支持 macOS、Windows 和 Linux。">
 <link rel="canonical" href="https://a3s-lab.github.io/duanyan-releases/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="端砚 · Science Discovery">
-<meta property="og:description" content="从数据分析、远程算力到仪器实验，端砚陪你把每个科学问题做到底。">
+<meta property="og:description" content="异构多智能体协作、端砚 CLI、远程算力与自主实验台，陪你把每个科学问题做到底。">
 <meta property="og:url" content="https://a3s-lab.github.io/duanyan-releases/">
 <meta property="og:image" content="https://raw.githubusercontent.com/A3S-Lab/duanyan-releases/main/.github/homepage.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="端砚 · Science Discovery">
 <meta name="twitter:description" content="让每个科学发现都有据可查。">
 <meta name="twitter:image" content="https://raw.githubusercontent.com/A3S-Lab/duanyan-releases/main/.github/homepage.png">
-<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="icon" href="mark.svg?v=20261201d" type="image/svg+xml">
 <link rel="preconnect" href="https://api.github.com" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261030b">
+<link rel="stylesheet" href="styles.css?v=20261201f">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"端砚 · Science Discovery","applicationCategory":"ScienceApplication","operatingSystem":"macOS, Windows, Linux","description":"连接本地数据、远程算力与实验设备，让每个科学结论都有据可查。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"url":"https://a3s-lab.github.io/duanyan-releases/"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"端砚 · Science Discovery","applicationCategory":"ScienceApplication","operatingSystem":"macOS, Windows, Linux","description":"聚合五大执行引擎与异构多智能体协作，连接本地数据、远程算力、实验设备与命令行，让每个科学结论都有据可查。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"url":"https://a3s-lab.github.io/duanyan-releases/"}
 </script>
 </head>
 <body class="home">
@@ -29,19 +30,24 @@
 <symbol id="dl" viewBox="0 0 24 24"><path class="ico" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></symbol>
 <symbol id="ext" viewBox="0 0 24 24"><path class="ico" d="M14 5h5v5m0-5-8 8M18 14v5H5V6h5"/></symbol>
 <symbol id="up" viewBox="0 0 24 24"><path class="ico" d="M12 19V5m-6 6 6-6 6 6"/></symbol>
-<symbol id="pack" viewBox="0 0 24 24"><rect class="ico" x="4" y="4" width="7" height="7" rx="1.5"/><rect class="ico" x="13" y="13" width="7" height="7" rx="1.5"/><path class="ico" d="M13 7.5h7M4 16.5h7"/></symbol>
-<symbol id="book" viewBox="0 0 24 24"><path class="ico" d="M5 4v16M9 4v16M13 5l5 15"/></symbol>
-<symbol id="cal" viewBox="0 0 24 24"><rect class="ico" x="4" y="5" width="16" height="15" rx="2"/><path class="ico" d="M4 10h16M9 3v4m6-4v4"/></symbol>
-<symbol id="srv" viewBox="0 0 24 24"><rect class="ico" x="4" y="4" width="16" height="7" rx="1.5"/><rect class="ico" x="4" y="13" width="16" height="7" rx="1.5"/></symbol>
-<symbol id="flask" viewBox="0 0 24 24"><path class="ico" d="M9 3h6m-5 0v6L5 19a1.5 1.5 0 0 0 1.3 2h11.4a1.5 1.5 0 0 0 1.3-2l-5-10V3"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect class="ico" x="9" y="9" width="11" height="11" rx="2"/><path class="ico" d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path class="ico" d="M5 13l4 4L19 7"/></symbol>
+<symbol id="replay" viewBox="0 0 24 24"><path class="ico" d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5"/></symbol>
 <symbol id="apl" viewBox="0 0 24 24"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8C7 7.3 5.5 8.2 4.7 9.7c-1.7 2.9-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.1.8c1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.9-1.1-2.9-4ZM14.1 5.5c.6-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3Z"/></symbol>
 <symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" d="M3 5.5 10.5 4.4v7.1H3V5.5Zm8.5-1.2L21 3v8.5h-9.5V4.3ZM3 12.5h7.5v7.1L3 18.5v-6Zm8.5 0H21V21l-9.5-1.3v-7.2Z"/></symbol>
 <symbol id="tux" viewBox="0 0 24 24"><path class="ico" d="M9 10V7a3 3 0 0 1 6 0v3l3 6-2 4H8l-2-4 3-6Z"/><path class="ico" d="M10 12l2 1.5 2-1.5"/></symbol>
 </defs></svg>
 
 <header class="top"><div class="wrap top-in">
-  <a class="brand" href="./"><img class="wordmark" src="wordmark.svg" alt="书生·端砚"><sup class="beta">Beta</sup></a>
-  <nav><a href="#connect">功能</a><a href="#releases">更新</a><a href="manual.html" class="keep">用户手册</a><a href="https://github.com/A3S-Lab/duanyan-releases/releases/latest" rel="noopener">Releases</a></nav>
+  <a class="brand" href="./"><img class="wordmark" src="wordmark.svg?v=20261201d" alt="书生·端砚"><sup class="beta">Beta</sup></a>
+  <nav aria-label="主导航">
+    <a href="#agents">多智能体</a>
+    <a href="#connect">干湿闭环</a>
+    <a href="#cloud">端云协同</a>
+    <a href="#cli">CLI</a>
+    <a href="#releases">更新</a>
+    <a href="manual.html" class="keep">用户手册</a>
+  </nav>
   <a class="btn btn-ink btn-sm nav-download" href="#download">下载 <span class="nav-version" id="nav-version">1.2.1</span></a>
 </div></header>
 
@@ -49,31 +55,37 @@
 <!-- 首屏 -->
 <section class="wrap hero">
   <div class="hero-text">
-  <h1 class="h1 h1-logo"><img src="wordmark.svg" alt="书生·端砚"><sup class="beta">Beta</sup></h1>
-  <p class="lead">懂科研的 AI 伙伴。从数据分析、文献调研，到集群计算和仪器实验，端砚陪你把每个科学问题做到底，每个结论都有据可查。</p>
+  <h1 class="h1 h1-logo"><img src="wordmark.svg?v=20261201d" alt="书生·端砚"><sup class="beta">Beta</sup></h1>
+  <p class="lead">懂科研的 AI 伙伴。聚合五大执行引擎与异构多智能体协作，贯通本地数据、远程集群、实验仪器与命令行，让每个科学发现都有据可查。</p>
   <div class="acts">
     <a class="btn btn-ink" id="primary" href="#download"><svg><use href="#dl"/></svg><span id="primary-label">下载端砚</span></a>
     <a class="btn btn-sand" href="https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/" target="_blank" rel="noopener">在线体验</a>
   </div>
   <div class="hero-trust" aria-label="产品特性">
     <span><i></i>本地数据优先</span>
-    <span><i></i>过程可复现</span>
-    <span><i></i>全平台自动更新</span>
+    <span><i></i>五引擎异构协作</span>
+    <span><i></i>CLI 开箱即用</span>
+    <span><i></i>886 科学技能市场</span>
   </div>
   <p class="avail">支持 macOS、Windows 和 Linux。<a href="#download">查看全部安装包</a></p>
   </div>
 
-  <div class="app" id="app" aria-label="端砚界面示意：数据分析、远程算力和自主实验台三段演示">
-    <div class="app-bar"><i></i><i></i><i></i><span>书生·端砚</span></div>
-    <div class="chapters" role="tablist">
-      <button role="tab" data-ch="0" style="--c:var(--local)"><b></b>数据分析</button>
-      <button role="tab" data-ch="1" style="--c:var(--hpc)"><b></b>远程算力</button>
-      <button role="tab" data-ch="2" style="--c:var(--lab)"><b></b>自主实验台</button>
+  <div class="app" id="app" aria-label="端砚界面示意：数据分析、异构多智能体、远程算力和自主实验台四段演示">
+    <div class="app-bar">
+      <i></i><i></i><i></i>
+      <span>书生·端砚</span>
+      <em class="app-pause" id="appPause" aria-live="polite">已暂停</em>
+    </div>
+    <div class="chapters" role="tablist" aria-label="演示场景切换">
+      <button role="tab" type="button" data-ch="0" style="--c:var(--local)" aria-selected="true"><b></b>数据分析</button>
+      <button role="tab" type="button" data-ch="1" style="--c:var(--agent)" aria-selected="false"><b></b>多智能体</button>
+      <button role="tab" type="button" data-ch="2" style="--c:var(--hpc)" aria-selected="false"><b></b>远程算力</button>
+      <button role="tab" type="button" data-ch="3" style="--c:var(--lab)" aria-selected="false"><b></b>自主实验台</button>
     </div>
     <div class="app-body">
       <div class="a-main">
         <!-- 第一幕：数据分析 -->
-        <div class="scene" data-scene="0">
+        <div class="scene on" data-scene="0">
           <div class="a-head">株高 GWAS 与基因组预测<em>科学包 · 生物育种</em></div>
           <div class="a-thread">
             <div class="u-msg"><div class="att"><span>phenotype.csv</span><span>geno.vcf.gz</span></div>对株高做 GWAS，再用 GBLUP 估计育种值，五折交叉验证。</div>
@@ -89,8 +101,24 @@
             </div>
           </div>
         </div>
-        <!-- 第二幕：远程算力 -->
+        <!-- 第二幕：异构多智能体 -->
         <div class="scene" data-scene="1">
+          <div class="a-head">耐旱位点深度攻关<em>/boost · 异构引擎协作</em></div>
+          <div class="a-thread">
+            <div class="u-msg"><div class="att"><span>/boost</span><span>maize_drought.tsv</span></div>交叉验证候选耐旱 QTL 的群体结构偏倚，独立质询后给出可发表结论。</div>
+            <div class="steps">
+              <div class="st" style="--c:var(--agent)">解题初稿 <code>Codex · GPT-5.4</code><span class="where">独占分析</span><span class="s" data-done="3 个候选区段"></span></div>
+              <div class="st" style="--c:var(--hpc)">独立质询 <code>Claude Code · Opus</code><span class="where">干净上下文</span><span class="s" data-done="发现 1 处泄漏"></span></div>
+              <div class="st" style="--c:var(--local)">定向修复 <code>Pi · DeepSeek</code><span class="where">worktree</span><span class="s" data-done="PCA+K 校正完成"></span></div>
+              <div class="st st-confirm" style="--c:var(--agent)"><span class="cf">Alt+J 审批</span>门禁复验 <code>dsh · Auditor</code><span class="s" data-done="通过验收"></span></div>
+            </div>
+            <div class="ans">
+              经独立质询剔除亲缘泄漏样本后，<b>chr3:142.1 Mb</b> 依然显著（<b>p = 4.3×10⁻⁷</b>）。四位异构成员的讨论记录、代码差异与验收报告均已归档。
+            </div>
+          </div>
+        </div>
+        <!-- 第三幕：远程算力 -->
+        <div class="scene" data-scene="2">
           <div class="a-head">置换检验 · 1000 次<em>远程主机 · hpc-login</em></div>
           <div class="a-thread">
             <div class="u-msg">在集群上用 8 张 A100 跑 1000 次置换检验，跑完把结果拿回来。</div>
@@ -104,8 +132,8 @@
             <div class="ans">1000 次置换后的经验阈值为 <b>p = 2.1×10⁻⁶</b>，chr1 位点依然显著。作业跑完后端砚自动回到这条对话，结果已存到本机工作区。</div>
           </div>
         </div>
-        <!-- 第三幕：自主实验台 -->
-        <div class="scene" data-scene="2">
+        <!-- 第四幕：自主实验台 -->
+        <div class="scene" data-scene="3">
           <div class="a-head">Cu²⁺ 标准曲线<em>自主实验台 · 化学湿实验</em></div>
           <div class="a-thread">
             <div class="u-msg">配 5 个浓度梯度的 Cu²⁺ 标准溶液，测 520 nm 吸光度，拟合标准曲线。</div>
@@ -118,19 +146,19 @@
             <div class="ans">
               标准曲线 <b>A = 0.182·c + 0.004</b>，<b>R² = 0.998</b>。每次设备调用的参数和读数都已记录。
               <div class="plot"><h6>标准曲线 · 520 nm</h6><svg viewBox="0 0 600 120" preserveAspectRatio="none">
-                <path d="M40 110H590M40 110V8" stroke="#e8e6dc" stroke-width="1.5"/>
-                <path d="M60 104 L570 16" stroke="#3c74b3" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
-                <g fill="#3c74b3"><circle cx="100" cy="97" r="4"/><circle cx="210" cy="79" r="4"/><circle cx="320" cy="58" r="4"/><circle cx="430" cy="41" r="4"/><circle cx="540" cy="21" r="4"/></g>
+                <path d="M40 110H590M40 110V8" class="plot-axis" stroke-width="1.5"/>
+                <path d="M60 104 L570 16" stroke="#0169CC" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+                <g fill="#0169CC"><circle cx="100" cy="97" r="4"/><circle cx="210" cy="79" r="4"/><circle cx="320" cy="58" r="4"/><circle cx="430" cy="41" r="4"/><circle cx="540" cy="21" r="4"/></g>
               </svg></div>
             </div>
           </div>
         </div>
-        <div class="a-comp">继续追问，@ 指定技能<span class="c">资料</span><span class="c">技能</span><span class="go"><svg width="14" height="14"><use href="#up"/></svg></span></div>
+        <div class="a-comp" aria-hidden="true">继续追问，输入 / 开启团队，@ 指定技能<span class="c">+ 一键优化</span><span class="c">团队</span><span class="go"><svg width="14" height="14"><use href="#up"/></svg></span></div>
       </div>
       <aside class="a-right">
         <!-- 右栏 1：流程 -->
-        <div class="rp" data-scene="0">
-          <div class="a-tabs"><span class="on">流程</span><span>依据</span><span>文件</span></div>
+        <div class="rp on" data-scene="0">
+          <div class="a-tabs"><span class="on">流程</span><span>依据</span><span>产物</span></div>
           <div class="flowv">
             <div class="fn"><span class="d"></span><div><b>读取表型</b><small>表格读取</small></div></div>
             <div class="fn"><span class="d"></span><div><b>质控过滤</b><small>plink2</small></div></div>
@@ -139,18 +167,29 @@
           </div>
           <div class="evid"><b>预测精度 r = 0.62<span>✓ 已核对</span></b><p>2 份数据 · 4 次运行 · 5 个结果文件</p></div>
         </div>
-        <!-- 右栏 2：远程主机 -->
+        <!-- 右栏 2：异构团队成员 -->
         <div class="rp" data-scene="1">
+          <div class="a-tabs"><span class="on">成员 · 4</span><span>讨论板</span><span>门禁</span></div>
+          <div class="roster">
+            <div class="rm" data-i="0"><b>解题者<span>Codex</span></b><small>GPT-5.4 · exclusive_files</small></div>
+            <div class="rm" data-i="1"><b>独立质询<span>Claude Code</span></b><small>Claude Opus · shared_readonly</small></div>
+            <div class="rm" data-i="2"><b>定向修复<span>Pi</span></b><small>DeepSeek · git_worktree</small></div>
+            <div class="rm" data-i="3"><b>对抗门禁<span>dsh</span></b><small>Auditor · 干净上下文验收</small></div>
+          </div>
+          <div class="evid"><b>对抗门禁通过<span>✓ 可复现</span></b><p>4 引擎协作 · 0 路径冲突 · Alt+J 已审批</p></div>
+        </div>
+        <!-- 右栏 3：远程主机 -->
+        <div class="rp" data-scene="2">
           <div class="a-tabs"><span class="on">远程主机</span><span>作业</span></div>
           <div class="hosts">
             <div class="hrow on"><b>hpc-login</b><small>Slurm · 8 × A100</small><div class="gpus"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-            <div class="hrow"><b>gpu-01</b><small>64 核 · 512 GB</small><div class="meter"><i style="width:38%"></i></div></div>
+            <div class="hrow"><b>gpu-01</b><small>64 核 · 512 GB</small><div class="meter"><i style="--p:.38"></i></div></div>
             <div class="hrow off"><b>lab-ws</b><small>离线</small></div>
           </div>
           <div class="jobcard"><b>job 41827<span>RUNNING</span></b><div class="prog"><i></i></div><p>perm.sh · 1000 次置换 · gpu-long</p></div>
         </div>
-        <!-- 右栏 3：设备 -->
-        <div class="rp" data-scene="2">
+        <!-- 右栏 4：设备 -->
+        <div class="rp" data-scene="3">
           <div class="a-tabs"><span class="on">设备</span><span>记录</span></div>
           <div class="devlist">
             <div class="dv" data-i="0"><b>电子天平</b><code>0.5012 g</code></div>
@@ -166,7 +205,7 @@
 </section>
 
 <!-- 能接手的事 -->
-<section class="band white"><div class="wrap">
+<section class="band white reveal"><div class="wrap">
   <div class="center">
     <h2 class="h2">与端砚一起<em class="g">做科学发现</em></h2>
     <p class="lead">从处理数据、查阅文献到跑完几天的计算，说清楚研究问题，端砚先拟计划，拿不准时先问你，然后一直做到交付。</p>
@@ -175,9 +214,9 @@
     <div class="task">
       <div class="pic p-analysis">
         <svg viewBox="0 0 400 300" aria-hidden="true">
-          <path d="M50 250H370M50 250V40" stroke="#d9d6ca" stroke-width="1.5" fill="none"/>
-          <path d="M50 190H370M50 130H370M50 70H370" stroke="#f0eee6" stroke-width="1"/>
-          <g fill="#4a7d5b">
+          <path d="M50 250H370M50 250V40" class="chart-axis" stroke-width="1.5" fill="none"/>
+          <path d="M50 190H370M50 130H370M50 70H370" class="chart-grid" stroke-width="1"/>
+          <g fill="#0169CC">
             <circle class="dot" cx="80" cy="222" r="5" style="animation-delay:.1s"/><circle class="dot" cx="102" cy="205" r="5" style="animation-delay:.2s"/>
             <circle class="dot" cx="122" cy="214" r="5" style="animation-delay:.3s"/><circle class="dot" cx="140" cy="186" r="5" style="animation-delay:.4s"/>
             <circle class="dot" cx="165" cy="176" r="5" style="animation-delay:.5s"/><circle class="dot" cx="186" cy="182" r="5" style="animation-delay:.6s"/>
@@ -186,13 +225,13 @@
             <circle class="dot" cx="296" cy="104" r="5" style="animation-delay:1.1s"/><circle class="dot" cx="318" cy="112" r="5" style="animation-delay:1.2s"/>
             <circle class="dot" cx="340" cy="82" r="5" style="animation-delay:1.3s"/>
           </g>
-          <path class="fit" d="M66 228 L352 78" stroke="#c0643f" stroke-width="3" fill="none" stroke-linecap="round"/>
-          <rect x="230" y="210" width="128" height="30" rx="7" fill="#fff" stroke="#e8e6dc"/>
-          <text x="244" y="230" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#141413">r = 0.62 · n=1204</text>
+          <path class="fit" d="M66 228 L352 78" stroke="#0051A3" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <rect x="230" y="210" width="128" height="30" rx="7" class="chart-pill"/>
+          <text x="244" y="230" font-family="ui-monospace,Menlo,monospace" font-size="13" class="chart-txt">r = 0.62 · n=1204</text>
         </svg>
       </div>
       <h3 class="h3">分析你的数据</h3>
-      <p class="small">上传表型、基因型、序列或表格，端砚调用 PLINK、GCTA、HIBLUP 等软件真正算出来，代码、图表和结果文件都留在工作区。</p>
+      <p class="small">上传表型、基因型、质谱或表格，端砚自动调用专业软件真正算出来；复杂任务先进入「仅规划」与你确认方案，代码、图表和结果文件都留在工作区。</p>
     </div>
     <div class="task">
       <div class="pic p-lit">
@@ -201,111 +240,153 @@
         <div class="cite"><i>3</i><div><b>Genomic selection in plant breeding</b>Crossa J. · Trends Plant Sci 2017 · <u>DOI ↗</u></div><span class="ok">✓</span></div>
       </div>
       <h3 class="h3">写有出处的综述</h3>
-      <p class="small">Crossref、PubMed、arXiv、bioRxiv、medRxiv、OpenAlex 同时检索，SciVerse 能读全文。每条引用都可以核验，点开就是原文。</p>
+      <p class="small">独立文献检索页并行查询 Crossref、PubMed、arXiv、bioRxiv、OpenAlex，知识库直导 PDF 与 Office 文件夹、检索带页码。每条引用都可核验原文。</p>
     </div>
     <div class="task">
       <div class="pic p-goal">
         <div class="ring">
-          <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40" fill="none" stroke="#eeece5" stroke-width="9"/><circle class="arc" cx="50" cy="50" r="40" fill="none" stroke="#4a7d5b" stroke-width="9" stroke-linecap="round" transform="rotate(-90 50 50)"/></svg>
+          <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40" fill="none" class="ring-track" stroke-width="9"/><circle class="arc" cx="50" cy="50" r="40" fill="none" stroke="#0169CC" stroke-width="9" stroke-linecap="round" transform="rotate(-90 50 50)"/></svg>
           <div><b>补齐 9 个目标的证据表</b><span>自动继续 · 第 7 轮</span></div>
         </div>
         <div class="rounds"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <div class="log"><em>✓</em> 第 6 轮 · 核对 3 篇文献<br><em>✓</em> 集群作业 41827 已完成，结果已读回<br><em>…</em> 第 7 轮 · 整理证据表</div>
       </div>
       <h3 class="h3">跑几天也不用盯着</h3>
-      <p class="small">写下目标和完成标准，端砚一轮接一轮推进直到做完。服务器上的长任务结束或失败时，它会回到原来的对话接着处理。</p>
+      <p class="small">写下目标和完成标准，端砚一轮接一轮推进直到做完；运行中可多选提问或主动推荐技能。服务器上的长任务结束或失败时，自动回到原对话接着处理。</p>
     </div>
   </div>
 </div></section>
 
+<!-- 异构多智能体系统 -->
+<section class="band reveal" id="agents" style="--c:var(--agent)"><div class="wrap">
+  <div class="ax-head">
+    <div class="kick">多智能体协作</div>
+    <h2 class="h2">异构引擎与模型，<em class="p">协同攻克科研难题</em></h2>
+    <p class="lead">选一个协作模式，端砚自动编排不同引擎与模型，隔离写入边界，独立门禁把关交付。</p>
+    <ul class="ax-legend" id="axLegend" aria-label="支持的五大执行引擎">
+      <li data-k="codex"><i class="ax-ic"></i>Codex</li>
+      <li data-k="claude"><i class="ax-ic"></i>Claude Code</li>
+      <li data-k="pi"><i class="ax-ic"></i>Pi</li>
+      <li data-k="a3s"><i class="ax-ic"></i>a3scode</li>
+      <li data-k="dsh"><i class="ax-ic"></i>dsh</li>
+    </ul>
+  </div>
+
+  <div class="ax" id="agentBoard">
+    <div class="ax-seg" role="tablist" aria-label="四层多智能体协作模式" style="--i:0">
+      <i class="ax-thumb" aria-hidden="true"></i>
+      <button type="button" role="tab" data-mode="swarm" aria-selected="true"><b>蜂群</b><code>/swarm</code></button>
+      <button type="button" role="tab" data-mode="subagent" aria-selected="false" tabindex="-1"><b>子智能体</b><code>/subagent</code></button>
+      <button type="button" role="tab" data-mode="boost" aria-selected="false" tabindex="-1"><b>深度攻关</b><code>/boost</code></button>
+      <button type="button" role="tab" data-mode="teamwork" aria-selected="false" tabindex="-1"><b>长程工程</b><code>/teamwork</code></button>
+    </div>
+
+    <div class="ax-stage" id="axStage" role="img" aria-label="蜂群协作：主控并发派发三路异构引擎，汇聚到共享讨论板">
+      <div class="ax-zones" id="axZones" aria-hidden="true"></div>
+      <svg class="ax-svg" id="axSvg" aria-hidden="true"></svg>
+      <div class="ax-fx" id="axFx" aria-hidden="true"></div>
+      <div class="ax-nodes" id="axNodes" aria-hidden="true"></div>
+    </div>
+
+    <div class="ax-foot">
+      <ol class="ax-steps" id="axSteps" aria-hidden="true"></ol>
+      <p class="ax-cap" id="axCap" aria-live="polite"><i aria-hidden="true"></i><span>就绪</span></p>
+    </div>
+  </div>
+
+  <div class="facts facts-4">
+    <div><b>成员独立选引擎与模型</b><span>Codex 写分析、Claude Code 质询、Pi / dsh 跑验证，各用所长</span></div>
+    <div><b>四级文件写入隔离</b><span>只读、独立沙箱、独占文件与 <code>git_worktree</code></span></div>
+    <div><b>独立对抗门禁</b><span>每个里程碑用干净上下文的 Critic / Auditor 复验</span></div>
+    <div><b>专家档案一键复用</b><span>自动发现 <code>.agents/agents/*.md</code>，复用团队模板</span></div>
+  </div>
+</div></section>
+
 <!-- 贯通 -->
-<section class="band" id="connect"><div class="wrap">
+<section class="band white reveal" id="connect"><div class="wrap">
   <div class="center">
     <h2 class="h2">本机、集群、实验台，<em class="g">一线贯通</em></h2>
     <p class="lead">分析在本机，计算上集群，测量交给仪器，结果再回到本机进入下一轮。端砚把整个闭环接进同一个任务，数据和记录一路跟着走。</p>
   </div>
   <div class="ills">
     <svg class="ill-link" aria-hidden="true">
-      <defs><linearGradient id="lg" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2f7d5b"/><stop offset=".5" stop-color="#c0643f"/><stop offset="1" stop-color="#3c74b3"/></linearGradient>
+      <defs><linearGradient id="lg" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0169CC"/><stop offset=".5" stop-color="#0051A3"/><stop offset="1" stop-color="#0169CC"/></linearGradient>
       <marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1l7 4-7 4" fill="none" stroke="context-stroke" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
-      <path class="fw1" stroke="#c0643f" marker-end="url(#ah)"/>
-      <path class="fw2" stroke="#3c74b3" marker-end="url(#ah)"/>
-      <path class="bk" stroke="#2f7d5b" marker-end="url(#ah)"/>
+      <path class="fw1" stroke="#0051A3" marker-end="url(#ah)"/>
+      <path class="fw2" stroke="#0169CC" marker-end="url(#ah)"/>
+      <path class="bk" stroke="#0169CC" marker-end="url(#ah)"/>
       <text class="bk-t" text-anchor="middle">测量结果回到本机，进入下一轮分析</text>
       <circle class="spark2" r="6" fill="#fff"><animateMotion dur="9s" repeatCount="indefinite"/></circle>
     </svg>
     <div class="ill" style="--c:var(--local)">
       <svg viewBox="0 0 360 240" aria-hidden="true">
-        <rect x="52" y="18" width="256" height="168" rx="12" fill="#fff" stroke="#2f7d5b" stroke-width="2.5"/>
-        <rect x="64" y="30" width="232" height="144" rx="5" fill="#f4f8f5"/>
+        <rect x="52" y="18" width="256" height="168" rx="12" class="svg-surface" stroke="#0169CC" stroke-width="2.5"/>
+        <rect x="64" y="30" width="232" height="144" rx="5" class="svg-tint-g"/>
         <g class="lt-code">
-          <rect x="76" y="46" width="70" height="7" rx="3.5" fill="#2f7d5b"/>
-          <rect x="84" y="62" width="58" height="7" rx="3.5" fill="#9cc2a8"/>
-          <rect x="84" y="78" width="80" height="7" rx="3.5" fill="#9cc2a8"/>
-          <rect x="76" y="94" width="50" height="7" rx="3.5" fill="#2f7d5b"/>
-          <rect x="84" y="110" width="66" height="7" rx="3.5" fill="#9cc2a8"/>
+          <rect x="76" y="46" width="70" height="7" rx="3.5" fill="#0169CC"/>
+          <rect x="84" y="62" width="58" height="7" rx="3.5" fill="#9bc5ee"/>
+          <rect x="84" y="78" width="80" height="7" rx="3.5" fill="#9bc5ee"/>
+          <rect x="76" y="94" width="50" height="7" rx="3.5" fill="#0169CC"/>
+          <rect x="84" y="110" width="66" height="7" rx="3.5" fill="#9bc5ee"/>
         </g>
-        <path d="M184 160H284M184 160V48" stroke="#c8d8cc" stroke-width="1.5"/>
-        <rect class="lt-bar" x="194" y="118" width="14" height="42" rx="2" fill="#9cc2a8"/>
-        <rect class="lt-bar" x="214" y="96" width="14" height="64" rx="2" fill="#6fa47f" style="animation-delay:.15s"/>
-        <rect class="lt-bar" x="234" y="74" width="14" height="86" rx="2" fill="#2f7d5b" style="animation-delay:.3s"/>
-        <rect class="lt-bar" x="254" y="104" width="14" height="56" rx="2" fill="#6fa47f" style="animation-delay:.45s"/>
-        <path d="M24 194h312l-22 22H46z" fill="#e4eee6" stroke="#2f7d5b" stroke-width="2.5" stroke-linejoin="round"/>
-        <rect x="150" y="200" width="60" height="6" rx="3" fill="#2f7d5b" opacity=".35"/>
+        <path d="M184 160H284M184 160V48" stroke="#c7dcf2" stroke-width="1.5"/>
+        <rect class="lt-bar" x="194" y="118" width="14" height="42" rx="2" fill="#9bc5ee"/>
+        <rect class="lt-bar" x="214" y="96" width="14" height="64" rx="2" fill="#5ca2e6" style="animation-delay:.15s"/>
+        <rect class="lt-bar" x="234" y="74" width="14" height="86" rx="2" fill="#0169CC" style="animation-delay:.3s"/>
+        <rect class="lt-bar" x="254" y="104" width="14" height="56" rx="2" fill="#5ca2e6" style="animation-delay:.45s"/>
+        <path d="M24 194h312l-22 22H46z" class="svg-base-g" stroke="#0169CC" stroke-width="2.5" stroke-linejoin="round"/>
+        <rect x="150" y="200" width="60" height="6" rx="3" fill="#0169CC" opacity=".35"/>
       </svg>
-      
       <h3 class="h3">本机</h3>
-      <p class="small">数据、文献和知识库都在自己电脑上。Python、R、PLINK 等软件按需下载，也能放进容器里跑。</p>
+      <p class="small">数据、文献和知识库都在自己电脑上。Python、R、PLINK 等软件按需下载，也能放进容器或受控浏览器里跑。</p>
     </div>
     <div class="ill" style="--c:var(--hpc)">
       <svg viewBox="0 0 360 240" aria-hidden="true">
-        <g class="job"><rect x="20" y="70" width="74" height="26" rx="6" fill="#fff" stroke="#c0643f" stroke-width="2"/><text x="31" y="88" font-family="ui-monospace,Menlo,monospace" font-size="11.5" fill="#c0643f">job 41827</text></g>
-        <g class="job" style="animation-delay:-2.2s"><rect x="20" y="140" width="74" height="26" rx="6" fill="#fff" stroke="#c0643f" stroke-width="2"/><text x="31" y="158" font-family="ui-monospace,Menlo,monospace" font-size="11.5" fill="#c0643f">job 41828</text></g>
-        <rect x="118" y="14" width="200" height="214" rx="12" fill="#fff" stroke="#c0643f" stroke-width="2.5"/>
+        <g class="job"><rect x="20" y="70" width="74" height="26" rx="6" class="svg-surface" stroke="#0051A3" stroke-width="2"/><text x="31" y="88" font-family="ui-monospace,Menlo,monospace" font-size="11.5" fill="#0051A3">job 41827</text></g>
+        <g class="job" style="animation-delay:-2.2s"><rect x="20" y="140" width="74" height="26" rx="6" class="svg-surface" stroke="#0051A3" stroke-width="2"/><text x="31" y="158" font-family="ui-monospace,Menlo,monospace" font-size="11.5" fill="#0051A3">job 41828</text></g>
+        <rect x="118" y="14" width="200" height="214" rx="12" class="svg-surface" stroke="#0051A3" stroke-width="2.5"/>
         <g>
-          <rect x="132" y="30" width="172" height="44" rx="6" fill="#f7ece5"/>
-          <circle class="led" cx="148" cy="52" r="4.5" fill="#4a7d5b"/><circle class="led" cx="162" cy="52" r="4.5" fill="#c0643f" style="animation-delay:-.4s"/>
-          <rect x="178" y="48" width="112" height="8" rx="4" fill="#ecdcd1"/><rect class="load" x="178" y="48" width="112" height="8" rx="4" fill="#c0643f"/>
-          <rect x="132" y="86" width="172" height="44" rx="6" fill="#f7ece5"/>
-          <circle class="led" cx="148" cy="108" r="4.5" fill="#4a7d5b" style="animation-delay:-.7s"/><circle class="led" cx="162" cy="108" r="4.5" fill="#c0643f" style="animation-delay:-.2s"/>
-          <rect x="178" y="104" width="112" height="8" rx="4" fill="#ecdcd1"/><rect class="load" x="178" y="104" width="112" height="8" rx="4" fill="#c0643f" style="animation-delay:-1s"/>
-          <rect x="132" y="142" width="172" height="44" rx="6" fill="#f7ece5"/>
-          <circle class="led" cx="148" cy="164" r="4.5" fill="#4a7d5b" style="animation-delay:-.3s"/><circle class="led" cx="162" cy="164" r="4.5" fill="#c0643f" style="animation-delay:-.9s"/>
-          <rect x="178" y="160" width="112" height="8" rx="4" fill="#ecdcd1"/><rect class="load" x="178" y="160" width="112" height="8" rx="4" fill="#c0643f" style="animation-delay:-1.8s"/>
+          <rect x="132" y="30" width="172" height="44" rx="6" class="svg-tint-o"/>
+          <circle class="led" cx="148" cy="52" r="4.5" fill="#0169CC"/><circle class="led" cx="162" cy="52" r="4.5" fill="#0051A3" style="animation-delay:-.4s"/>
+          <rect x="178" y="48" width="112" height="8" rx="4" class="svg-track-o"/><rect class="load" x="178" y="48" width="112" height="8" rx="4" fill="#0051A3"/>
+          <rect x="132" y="86" width="172" height="44" rx="6" class="svg-tint-o"/>
+          <circle class="led" cx="148" cy="108" r="4.5" fill="#0169CC" style="animation-delay:-.7s"/><circle class="led" cx="162" cy="108" r="4.5" fill="#0051A3" style="animation-delay:-.2s"/>
+          <rect x="178" y="104" width="112" height="8" rx="4" class="svg-track-o"/><rect class="load" x="178" y="104" width="112" height="8" rx="4" fill="#0051A3" style="animation-delay:-1s"/>
+          <rect x="132" y="142" width="172" height="44" rx="6" class="svg-tint-o"/>
+          <circle class="led" cx="148" cy="164" r="4.5" fill="#0169CC" style="animation-delay:-.3s"/><circle class="led" cx="162" cy="164" r="4.5" fill="#0051A3" style="animation-delay:-.9s"/>
+          <rect x="178" y="160" width="112" height="8" rx="4" class="svg-track-o"/><rect class="load" x="178" y="160" width="112" height="8" rx="4" fill="#0051A3" style="animation-delay:-1.8s"/>
         </g>
-        <text x="132" y="212" font-family="ui-monospace,Menlo,monospace" font-size="12" fill="#8a8982">Slurm · 8 × A100</text>
+        <text x="132" y="212" font-family="ui-monospace,Menlo,monospace" font-size="12" fill="var(--ink3)">Slurm · 8 × A100</text>
       </svg>
-      
       <h3 class="h3">服务器与集群</h3>
       <p class="small">读取 SSH 配置，作业交给 Slurm，GPU 和内存占用看得见；对象存储里的数据按需取进任务。</p>
     </div>
     <div class="ill" style="--c:var(--lab)">
       <svg viewBox="0 0 360 240" aria-hidden="true">
-        <rect x="30" y="20" width="300" height="12" rx="6" fill="#3c74b3"/>
-        <path d="M44 32v170M316 32v170" stroke="#3c74b3" stroke-width="5" stroke-linecap="round"/>
+        <rect x="30" y="20" width="300" height="12" rx="6" fill="#0169CC"/>
+        <path d="M44 32v170M316 32v170" stroke="#0169CC" stroke-width="5" stroke-linecap="round"/>
         <g class="head">
-          <rect x="84" y="32" width="36" height="34" rx="6" fill="#fff" stroke="#3c74b3" stroke-width="2.5"/>
-          <path d="M102 66v26" stroke="#3c74b3" stroke-width="3" stroke-linecap="round"/>
-          <path d="M98 92h8l-4 10z" fill="#3c74b3"/>
-          <circle class="drop" cx="102" cy="110" r="4" fill="#4a86c8"/>
+          <rect x="84" y="32" width="36" height="34" rx="6" class="svg-surface" stroke="#0169CC" stroke-width="2.5"/>
+          <path d="M102 66v26" stroke="#0169CC" stroke-width="3" stroke-linecap="round"/>
+          <path d="M98 92h8l-4 10z" fill="#0169CC"/>
+          <circle class="drop" cx="102" cy="110" r="4" fill="#38BDF8"/>
         </g>
-        <rect x="70" y="140" width="220" height="62" rx="8" fill="#fff" stroke="#3c74b3" stroke-width="2.5"/>
-        <circle class="well w1" cx="102" cy="160" r="9" stroke="#9cb7d6" stroke-width="2"/>
-        <circle class="well w2" cx="146" cy="160" r="9" stroke="#9cb7d6" stroke-width="2"/>
-        <circle class="well w3" cx="190" cy="160" r="9" stroke="#9cb7d6" stroke-width="2"/>
-        <circle class="well w4" cx="234" cy="160" r="9" stroke="#9cb7d6" stroke-width="2"/>
-        <g fill="#fff" stroke="#d3deeb" stroke-width="2"><circle cx="102" cy="184" r="7"/><circle cx="146" cy="184" r="7"/><circle cx="190" cy="184" r="7"/><circle cx="234" cy="184" r="7"/><circle cx="268" cy="160" r="7"/><circle cx="268" cy="184" r="7"/></g>
-        <text x="70" y="226" font-family="ui-monospace,Menlo,monospace" font-size="12" fill="#8a8982">移液机器人 · SiLA2</text>
+        <rect x="70" y="140" width="220" height="62" rx="8" class="svg-surface" stroke="#0169CC" stroke-width="2.5"/>
+        <circle class="well w1" cx="102" cy="160" r="9" stroke="#7DC3E8" stroke-width="2"/>
+        <circle class="well w2" cx="146" cy="160" r="9" stroke="#7DC3E8" stroke-width="2"/>
+        <circle class="well w3" cx="190" cy="160" r="9" stroke="#7DC3E8" stroke-width="2"/>
+        <circle class="well w4" cx="234" cy="160" r="9" stroke="#7DC3E8" stroke-width="2"/>
+        <g class="svg-well-empty" stroke="#D5E3EE" stroke-width="2"><circle cx="102" cy="184" r="7"/><circle cx="146" cy="184" r="7"/><circle cx="190" cy="184" r="7"/><circle cx="234" cy="184" r="7"/><circle cx="268" cy="160" r="7"/><circle cx="268" cy="184" r="7"/></g>
+        <text x="70" y="226" font-family="ui-monospace,Menlo,monospace" font-size="12" fill="var(--ink3)">移液机器人 · PyLabRobot · SiLA2</text>
       </svg>
-      
       <h3 class="h3">实验仪器</h3>
-      <p class="small">天平、移液机器人、光谱仪等 32 台设备，按计划逐步调用完成配液和测量，每次调用都有记录。</p>
+      <p class="small">天平、移液机器人、光谱仪、PyLabRobot 等 32+ 台设备，按计划逐步调用完成配液和测量，每次调用都有记录。</p>
     </div>
   </div>
 </div></section>
 
 <!-- 远程资源 -->
-<section class="band white" style="--c:var(--hpc)"><div class="wrap feat">
+<section class="band reveal" id="cloud" style="--c:var(--hpc)"><div class="wrap feat">
   <div>
     <div class="kick">远程资源</div>
     <h2 class="h2">本地研究，<em class="o">远程计算</em></h2>
@@ -320,27 +401,27 @@
     </div>
   </div>
   <div class="vis">
-    <div class="ui">
+    <div class="ui" aria-hidden="true">
       <div class="ui-h">远程资源<small>~/.ssh/config · ~/.aws</small></div>
-      <div class="host" style="--c:var(--green)"><div><b>gpu-01</b><small>64 核 · 512 GB · 8 × A100</small></div><div class="meter"><i style="width:82%"></i></div><span class="btn btn-ink">用这台</span></div>
-      <div class="host" style="--c:var(--green)"><div><b>hpc-login</b><small>Slurm · 分区 gpu-long</small></div><div class="meter"><i style="width:46%;animation-delay:-1.2s"></i></div><span class="btn btn-line">用这台</span></div>
-      <div class="host"><div><b>lab-ws</b><small>离线</small></div><div class="meter"><i style="width:0"></i></div><span class="btn btn-line">用这台</span></div>
+      <div class="host" style="--c:var(--green)"><div><b>gpu-01</b><small>64 核 · 512 GB · 8 × A100</small></div><div class="meter"><i style="--p:.82"></i></div><span class="chip-mock ink">已选中</span></div>
+      <div class="host" style="--c:var(--green)"><div><b>hpc-login</b><small>Slurm · 分区 gpu-long</small></div><div class="meter"><i style="--p:.46;animation-delay:-1.2s"></i></div><span class="chip-mock">待命</span></div>
+      <div class="host"><div><b>lab-ws</b><small>离线</small></div><div class="meter"><i style="--p:0"></i></div><span class="chip-mock muted">离线</span></div>
       <div class="confirm">
         <b>在 gpu-01 上执行，需要你确认</b>
         <code>rm -rf ~/runs/gwas_tmp/</code>
-        <div class="row">将删除 1.8 GB 中间文件<span class="btn btn-line">驳回</span><span class="btn btn-ink">批准</span></div>
+        <div class="row">将删除 1.8 GB 中间文件<span class="chip-mock">驳回</span><span class="chip-mock ink">批准</span></div>
       </div>
       <div class="ui-h ui-sub">对象存储<small>已连接 · 23 ms</small></div>
-      <div class="host" style="--c:var(--green)"><div><b>s3://breeding-data/maize/</b><small>drought_2025.parquet · 1.2 GB · 48 万行</small></div><div class="meter"><i style="width:64%;animation-delay:-.6s"></i></div><span class="btn btn-ink">加入任务</span></div>
+      <div class="host" style="--c:var(--green)"><div><b>s3://breeding-data/maize/</b><small>drought_2025.parquet · 1.2 GB · 48 万行</small></div><div class="meter"><i style="--p:.64;animation-delay:-.6s"></i></div><span class="chip-mock ink">已挂载</span></div>
     </div>
   </div>
 </div></section>
 
 <!-- 自主实验台 -->
-<section class="band" style="--c:var(--lab)"><div class="wrap feat rev">
+<section class="band white reveal" style="--c:var(--lab)"><div class="wrap feat rev">
   <div class="vis">
     <div class="ui">
-      <div class="ui-h">自主实验台<small>6 类 · 32 台设备</small></div>
+      <div class="ui-h">自主实验台<small>6 类 · 32+ 台设备</small></div>
       <div class="lab-run" id="labRun">
         <ol class="lab-steps">
           <li data-img="balance" data-call="weigh(target=0.25 g)" data-v="0.2497" data-u="g"><i></i><div><b>称取硫酸铜</b><code>weigh()</code></div><span class="r"></span></li>
@@ -365,34 +446,71 @@
   <div>
     <div class="kick">自主实验台</div>
     <h2 class="h2">直接操作<em class="b">实验仪器</em></h2>
-    <p class="lead">把仪器交给对话。端砚按计划逐步调用设备完成称量、配液、滴定和测量，每次调用都有记录，限幅由设备端强制。</p>
-    <div class="big"><div><b>32</b><span>台实验设备</span></div><div><b>412</b><span>个设备工具</span></div><div><b>6</b><span>类实验台</span></div></div>
-    <div class="proto"><span>SCPI</span><span>Modbus</span><span>EPICS</span><span>SiLA2</span></div>
+    <p class="lead">把仪器交给对话。端砚按计划逐步调用设备完成称量、配液、滴定和测量，每次调用都有记录，限幅由设备端强制；内置 PyLabRobot 等仿真台，离线也能验证流程。</p>
+    <div class="big"><div><b>32+</b><span>台实验设备</span></div><div><b>412</b><span>个设备工具</span></div><div><b>6</b><span>类实验台</span></div></div>
+    <div class="proto"><span>SCPI</span><span>Modbus</span><span>EPICS</span><span>SiLA2</span><span>PyLabRobot</span></div>
   </div>
 </div></section>
 
-<!-- 科学包 -->
-<section class="band white"><div class="wrap pair">
+<!-- 端砚 CLI -->
+<section class="band reveal" id="cli" style="--c:var(--blue)"><div class="wrap feat">
+  <div>
+    <div class="kick">命令行</div>
+    <h2 class="h2">一条命令，<em class="g">把端砚接进任何智能体</em></h2>
+    <p class="lead">随桌面版自动装好，复用端砚内置运行时，无需另装 Node.js。让 Codex、Claude Code、WorkBuddy 或你的自动化脚本直接调度端砚的工作区、多智能体团队、集群与仪器。</p>
+    <div class="facts">
+      <div><b>零依赖自动发现</b><span>自动连接本机桌面端点并核对实例 ID，兼容 macOS / Windows / Linux 与 WSL</span></div>
+      <div><b>一键装入外部 Agent</b><span>一条命令安装为 Codex / Claude Code 的 Skill，在外部对话里直接指挥端砚</span></div>
+      <div><b>命令行操控多智能体</b><span>支持 <code>--team swarm|subagent|boost|teamwork</code>、成员单聊、审批与 Markdown 报告</span></div>
+      <div><b>任务双向无损互导</b><span>桌面任务可「交给外部智能体」，CLI 跑完的任务也可导回桌面继续审阅</span></div>
+    </div>
+  </div>
+
+  <div class="vis">
+    <div class="term-ui" id="cliDemo">
+      <div class="term-bar">
+        <div class="term-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="term-tabs" role="tablist" aria-label="CLI 使用场景">
+          <button type="button" role="tab" data-cli="team" aria-selected="true">多智能体攻关</button>
+          <button type="button" role="tab" data-cli="agent" aria-selected="false">接入外部 Agent</button>
+          <button type="button" role="tab" data-cli="approve" aria-selected="false">审批与交付</button>
+        </div>
+        <button type="button" class="copy-btn" id="cliCopy" aria-label="复制当前命令">
+          <svg width="14" height="14"><use href="#copy"/></svg><span>复制</span>
+        </button>
+      </div>
+      <div class="term-body" id="cliOut" role="log" aria-live="off" aria-label="duanyan-cli 输出"></div>
+      <div class="term-foot">
+        <span class="term-state" id="cliState" data-state="idle"><i aria-hidden="true"></i><span class="lbl"><span class="l-idle">ready</span><span class="l-run">running</span><span class="l-done">done</span></span></span>
+        <span class="term-meta" id="cliMeta">JSON 事件流 · --detach 可后台续跑</span>
+        <code>~/.duanyan-cli · 0600</code>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 科学包与技能市场 -->
+<section class="band white reveal"><div class="wrap pair">
   <div class="logo-marquee" aria-label="已接入的软件与数据库">
-    <div class="lm-row" style="--d:52s"><div class="lm-track"><div class="lg-t"><i style="--c:#2f7d5b">HI</i><span>HIBLUP</span></div><div class="lg-t"><i style="--c:#3c74b3">GC</i><span>GCTA</span></div><div class="lg-t"><i style="--c:#6b4fa8">P2</i><span>PLINK 2</span></div><div class="lg-t"><i style="--c:#c98a2b">Bg</i><span>Beagle</span></div><div class="lg-t wm"><img src="logos/scanpy.svg" alt="Scanpy"></div><div class="lg-t wm"><img src="logos/pydeseq2.svg" alt="PyDESeq2"></div><div class="lg-t wm"><img src="logos/biopython.png" alt="Biopython"></div><div class="lg-t"><img src="logos/scverse.png" alt=""><span>AnnData</span></div><div class="lg-t"><img src="logos/ncbi.png" alt=""><span>BLAST</span></div><div class="lg-t tx"><b>BWA</b></div><div class="lg-t"><img src="logos/cellxgene.png" alt=""><span>CELLxGENE</span></div><div class="lg-t tx"><b>AlphaFold</b></div><div class="lg-t"><img src="logos/esm.png" alt=""><span>ESM</span></div><span class="lm-dup" aria-hidden="true"><div class="lg-t"><i style="--c:#2f7d5b">HI</i><span>HIBLUP</span></div><div class="lg-t"><i style="--c:#3c74b3">GC</i><span>GCTA</span></div><div class="lg-t"><i style="--c:#6b4fa8">P2</i><span>PLINK 2</span></div><div class="lg-t"><i style="--c:#c98a2b">Bg</i><span>Beagle</span></div><div class="lg-t wm"><img src="logos/scanpy.svg" alt="Scanpy"></div><div class="lg-t wm"><img src="logos/pydeseq2.svg" alt="PyDESeq2"></div><div class="lg-t wm"><img src="logos/biopython.png" alt="Biopython"></div><div class="lg-t"><img src="logos/scverse.png" alt=""><span>AnnData</span></div><div class="lg-t"><img src="logos/ncbi.png" alt=""><span>BLAST</span></div><div class="lg-t tx"><b>BWA</b></div><div class="lg-t"><img src="logos/cellxgene.png" alt=""><span>CELLxGENE</span></div><div class="lg-t tx"><b>AlphaFold</b></div><div class="lg-t"><img src="logos/esm.png" alt=""><span>ESM</span></div></span></div></div>
+    <div class="lm-row" style="--d:52s"><div class="lm-track"><div class="lg-t"><i style="--c:#0169CC">HI</i><span>HIBLUP</span></div><div class="lg-t"><i style="--c:#0169CC">GC</i><span>GCTA</span></div><div class="lg-t"><i style="--c:#0051A3">P2</i><span>PLINK 2</span></div><div class="lg-t"><i style="--c:#0D0D0D">Bg</i><span>Beagle</span></div><div class="lg-t wm"><img src="logos/scanpy.svg" alt="Scanpy"></div><div class="lg-t wm"><img src="logos/pydeseq2.svg" alt="PyDESeq2"></div><div class="lg-t wm"><img src="logos/biopython.png" alt="Biopython"></div><div class="lg-t"><img src="logos/scverse.png" alt=""><span>AnnData</span></div><div class="lg-t"><img src="logos/ncbi.png" alt=""><span>BLAST</span></div><div class="lg-t tx"><b>BWA</b></div><div class="lg-t"><img src="logos/cellxgene.png" alt=""><span>CELLxGENE</span></div><div class="lg-t tx"><b>AlphaFold</b></div><div class="lg-t"><img src="logos/esm.png" alt=""><span>ESM</span></div><span class="lm-dup" aria-hidden="true"><div class="lg-t"><i style="--c:#0169CC">HI</i><span>HIBLUP</span></div><div class="lg-t"><i style="--c:#0169CC">GC</i><span>GCTA</span></div><div class="lg-t"><i style="--c:#0051A3">P2</i><span>PLINK 2</span></div><div class="lg-t"><i style="--c:#0D0D0D">Bg</i><span>Beagle</span></div><div class="lg-t wm"><img src="logos/scanpy.svg" alt="Scanpy"></div><div class="lg-t wm"><img src="logos/pydeseq2.svg" alt="PyDESeq2"></div><div class="lg-t wm"><img src="logos/biopython.png" alt="Biopython"></div><div class="lg-t"><img src="logos/scverse.png" alt=""><span>AnnData</span></div><div class="lg-t"><img src="logos/ncbi.png" alt=""><span>BLAST</span></div><div class="lg-t tx"><b>BWA</b></div><div class="lg-t"><img src="logos/cellxgene.png" alt=""><span>CELLxGENE</span></div><div class="lg-t tx"><b>AlphaFold</b></div><div class="lg-t"><img src="logos/esm.png" alt=""><span>ESM</span></div></span></div></div>
     <div class="lm-row rev" style="--d:68s"><div class="lm-track"><div class="lg-t"><img src="logos/rdkit.png" alt=""><span>RDKit</span></div><div class="lg-t wm"><img src="logos/pubchem.svg" alt="PubChem"></div><div class="lg-t"><img src="logos/chembl.png" alt=""><span>ChEMBL</span></div><div class="lg-t"><img src="logos/mp.png" alt=""><span>Materials Project</span></div><div class="lg-t"><img src="logos/mp.png" alt=""><span>pymatgen</span></div><div class="lg-t"><img src="logos/ase.png" alt=""><span>ASE</span></div><div class="lg-t"><img src="logos/qiskit.png" alt=""><span>Qiskit</span></div><div class="lg-t"><img src="logos/pennylane.png" alt=""><span>PennyLane</span></div><div class="lg-t wm"><img src="logos/cirq.png" alt="Cirq"></div><div class="lg-t"><img src="logos/qutip.png" alt=""><span>QuTiP</span></div><div class="lg-t"><img src="logos/astropy.png" alt=""><span>Astropy</span></div><div class="lg-t"><img src="logos/sympy.svg" alt=""><span>SymPy</span></div><div class="lg-t"><img src="logos/scipy.svg" alt=""><span>SciPy</span></div><div class="lg-t"><img src="logos/scikitlearn.svg" alt=""><span>scikit-learn</span></div><div class="lg-t wm"><img src="logos/lean.png" alt="Lean"></div><div class="lg-t"><img src="logos/pandas.svg" alt=""><span>pandas</span></div><div class="lg-t"><img src="logos/pytorch.svg" alt=""><span>PyTorch</span></div><span class="lm-dup" aria-hidden="true"><div class="lg-t"><img src="logos/rdkit.png" alt=""><span>RDKit</span></div><div class="lg-t wm"><img src="logos/pubchem.svg" alt="PubChem"></div><div class="lg-t"><img src="logos/chembl.png" alt=""><span>ChEMBL</span></div><div class="lg-t"><img src="logos/mp.png" alt=""><span>Materials Project</span></div><div class="lg-t"><img src="logos/mp.png" alt=""><span>pymatgen</span></div><div class="lg-t"><img src="logos/ase.png" alt=""><span>ASE</span></div><div class="lg-t"><img src="logos/qiskit.png" alt=""><span>Qiskit</span></div><div class="lg-t"><img src="logos/pennylane.png" alt=""><span>PennyLane</span></div><div class="lg-t wm"><img src="logos/cirq.png" alt="Cirq"></div><div class="lg-t"><img src="logos/qutip.png" alt=""><span>QuTiP</span></div><div class="lg-t"><img src="logos/astropy.png" alt=""><span>Astropy</span></div><div class="lg-t"><img src="logos/sympy.svg" alt=""><span>SymPy</span></div><div class="lg-t"><img src="logos/scipy.svg" alt=""><span>SciPy</span></div><div class="lg-t"><img src="logos/scikitlearn.svg" alt=""><span>scikit-learn</span></div><div class="lg-t wm"><img src="logos/lean.png" alt="Lean"></div><div class="lg-t"><img src="logos/pandas.svg" alt=""><span>pandas</span></div><div class="lg-t"><img src="logos/pytorch.svg" alt=""><span>PyTorch</span></div></span></div></div>
     <div class="lm-row" style="--d:60s"><div class="lm-track"><div class="lg-t"><img src="logos/pubmed.svg" alt=""><span>PubMed</span></div><div class="lg-t"><img src="logos/arxiv.svg" alt=""><span>arXiv</span></div><div class="lg-t"><img src="logos/semanticscholar.svg" alt=""><span>Semantic Scholar</span></div><div class="lg-t"><img src="logos/openalex.png" alt=""><span>OpenAlex</span></div><div class="lg-t wm"><img src="logos/crossref.svg" alt="Crossref"></div><div class="lg-t"><img src="logos/uniprot.png" alt=""><span>UniProt</span></div><div class="lg-t"><img src="logos/ensembl.png" alt=""><span>Ensembl</span></div><div class="lg-t"><img src="logos/kegg.gif" alt=""><span>KEGG</span></div><div class="lg-t"><img src="logos/reactome.png" alt=""><span>Reactome</span></div><div class="lg-t wm"><img src="logos/string.png" alt="STRING"></div><div class="lg-t"><img src="logos/opentargets.png" alt=""><span>Open Targets</span></div><div class="lg-t tx"><b>ClinicalTrials.gov</b></div><div class="lg-t tx"><b>gnomAD</b></div><div class="lg-t"><img src="logos/ncbi.png" alt=""><span>GEO</span></div><div class="lg-t"><img src="logos/biomcp.png" alt=""><span>BioMCP</span></div><span class="lm-dup" aria-hidden="true"><div class="lg-t"><img src="logos/pubmed.svg" alt=""><span>PubMed</span></div><div class="lg-t"><img src="logos/arxiv.svg" alt=""><span>arXiv</span></div><div class="lg-t"><img src="logos/semanticscholar.svg" alt=""><span>Semantic Scholar</span></div><div class="lg-t"><img src="logos/openalex.png" alt=""><span>OpenAlex</span></div><div class="lg-t wm"><img src="logos/crossref.svg" alt="Crossref"></div><div class="lg-t"><img src="logos/uniprot.png" alt=""><span>UniProt</span></div><div class="lg-t"><img src="logos/ensembl.png" alt=""><span>Ensembl</span></div><div class="lg-t"><img src="logos/kegg.gif" alt=""><span>KEGG</span></div><div class="lg-t"><img src="logos/reactome.png" alt=""><span>Reactome</span></div><div class="lg-t wm"><img src="logos/string.png" alt="STRING"></div><div class="lg-t"><img src="logos/opentargets.png" alt=""><span>Open Targets</span></div><div class="lg-t tx"><b>ClinicalTrials.gov</b></div><div class="lg-t tx"><b>gnomAD</b></div><div class="lg-t"><img src="logos/ncbi.png" alt=""><span>GEO</span></div><div class="lg-t"><img src="logos/biomcp.png" alt=""><span>BioMCP</span></div></span></div></div>
   </div>
   <div>
-    <div class="kick">科学包</div>
-    <h2 class="h2" style="margin-top:12px">专业科学软件与数据库，<em class="g">开箱即用</em></h2>
-    <p class="small" style="margin-top:16px">按学科整理成科学包。发起任务时勾选要用的包，输入 @ 就能调用具体方法，也可以导入自己写的技能。</p>
-    <div class="stats"><div><b>12</b><span>个领域</span></div><div><b>278</b><span>个技能</span></div><div><b>49</b><span>项分析方法</span></div><div><b>38</b><span>个 MCP 服务</span></div></div>
-    <div class="fields"><span>生物育种</span><span>生物信息</span><span>化学信息</span><span>多组学</span><span>临床研究</span><span>材料科学</span><span>地球科学</span><span>神经科学</span><span>物理</span><span>数学</span><span>统计</span><span>科研方法</span></div>
+    <div class="kick">科学包与技能市场</div>
+    <h2 class="h2" style="margin-top:12px">专业科学软件与技能市场，<em class="g">开箱即用</em></h2>
+    <p class="small" style="margin-top:16px">按学科整理成科学包，并接入 SkillsWiki 技能市场：中文描述任务即可检索，0.4 秒一键安装、输入 <code>@</code> 即用；一键优化提示词时也会自动推荐缺失技能并逐字流式改写。</p>
+    <div class="stats"><div><b>13</b><span>个学科领域</span></div><div><b>886</b><span>个市场科学技能</span></div><div><b>299</b><span>个内置技能</span></div><div><b>38</b><span>个 MCP 服务</span></div></div>
+    <div class="fields"><span>生物育种</span><span>生物信息</span><span>化学信息</span><span>多组学</span><span>质谱分析</span><span>临床研究</span><span>材料科学</span><span>地球科学</span><span>神经科学</span><span>物理</span><span>数学</span><span>统计</span><span>科研方法</span></div>
   </div>
 </div></section>
 
 <!-- 可查证 -->
-<section class="band"><div class="wrap feat">
+<section class="band reveal"><div class="wrap feat">
   <div>
     <div class="kick">依据</div>
     <h2 class="h2"><em class="g">可信、可溯源</em>的科学发现</h2>
-    <p class="lead">回答里的每个论断都连着出处：知识库里的那一节原文、哪次运行、哪个结果文件。交付前，科学包里的评审专家逐项核对数据和方法，写明哪些已经确认、哪些还要你判断。</p>
+    <p class="lead">回答里的每个论断都连着出处：知识库里的那一节原文、哪次运行、哪个结果文件。支持工作区检查点对比恢复与三维蛋白结构交互查看；交付前逐项核对数据和方法，写明哪些已确认、哪些仍需你判断。</p>
   </div>
   <div class="vis">
     <div class="ui trace-ui">
@@ -409,7 +527,7 @@
 </div></section>
 
 <!-- 更新 -->
-<section class="band white release-section" id="releases"><div class="wrap">
+<section class="band white release-section reveal" id="releases"><div class="wrap">
   <div class="release-intro">
     <div>
       <div class="kick">更新日志</div>
@@ -423,31 +541,39 @@
     <span class="latest-label">最新</span>
     <strong id="latest-version">v1.2.1</strong>
     <time id="latest-date" datetime="2026-11-30">2026年11月30日</time>
-    <p id="latest-summary">科学包上线技能市场，886 个科学技能一键安装；一键优化改为逐字流式改写；启动页与登录页合为一屏；账号支持自助注销与冷静期恢复；团队协作多处加固。</p>
+    <p id="latest-summary">科学包上线技能市场，886 个科学技能一键安装；一键优化改为逐字流式改写；四层异构多智能体协作与端砚 CLI 全面就绪。</p>
     <a id="latest-link" target="_blank" rel="noopener" href="https://github.com/A3S-Lab/duanyan-releases/releases/tag/v1.2.1">发布说明 ↗</a>
   </div>
-  <figure class="milestones"><svg id="milestones" role="img" aria-label="累计发布版本与关键里程碑"></svg></figure>
+  <figure class="milestones">
+    <figcaption class="ms-bar">
+      <span id="ms-count-badge">累计 47 个版本 · 持续演进</span>
+      <button type="button" class="ms-replay" id="ms-replay" aria-label="重播版本演进动画">
+        <svg width="14" height="14"><use href="#replay"/></svg>重播曲线
+      </button>
+    </figcaption>
+    <svg id="milestones" role="img" aria-label="累计发布版本与关键里程碑"></svg>
+  </figure>
 </div></section>
 
 <!-- 下载 -->
-<section class="band" id="download"><div class="wrap">
+<section class="band reveal" id="download"><div class="wrap">
   <div class="center">
     <h2 class="h2">和端砚一起，驶向科学的<em class="stars">星辰大海</em></h2>
-    <p class="lead" id="download-summary">正在获取最新版本 · 免费下载 · 安装版支持应用内更新</p>
+    <p class="lead" id="download-summary">免费下载 · 国内推荐 A3S Lab 镜像，海外可选 GitHub · 安装版支持应用内更新</p>
   </div>
   <div class="dls">
     <article class="os" data-os="mac"><div class="t"><svg><use href="#apl"/></svg><h3>macOS</h3><span class="os-version" id="mac-version">v1.2.1</span><span class="rl" hidden>当前设备</span></div><p class="ar">Apple 芯片（M 系列）</p>
-      <div class="os-badges"><span>DMG 安装包</span><span>应用内更新</span></div>
-      <div class="go"><div class="dl-row"><span class="dl-k">DMG</span><a class="btn btn-line os-primary" id="mac-primary" href="https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.1/Duanyan-Science-Discovery-1.2.1-arm64.dmg">GitHub</a><a class="btn btn-ink" id="mac-center-primary" hidden>A3S Lab</a></div></div>
-      <div class="os-foot"><span id="mac-size">585 MB</span><span>Apple Silicon</span></div></article>
-    <article class="os" data-os="windows"><div class="t"><svg><use href="#win"/></svg><h3>Windows</h3><span class="os-version" id="windows-version">v1.2.1</span><span class="rl" hidden>当前设备</span></div><p class="ar">Windows 10 / 11 · x64</p>
-      <div class="os-badges"><span>安装版</span><span>便携版</span><span>应用内更新</span></div>
-      <div class="go"><div class="dl-row"><span class="dl-k">在线安装器 <small id="windows-online-size">41 KB</small></span><a class="btn btn-line" id="windows-online-github" href="https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.1/Duanyan-Online-Setup-1.2.1.exe">GitHub</a><a class="btn btn-ink" id="windows-online-center" hidden>A3S Lab</a></div><div class="dl-row"><span class="dl-k">完整安装版</span><a class="btn btn-line os-primary" id="windows-primary" href="https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.1/Duanyan-Science-Discovery-Setup-1.2.1-x64.exe">GitHub</a><a class="btn btn-line" id="windows-center-primary" hidden>A3S Lab</a></div><div class="dl-row"><span class="dl-k">便携版</span><a class="btn btn-line os-secondary" id="windows-secondary" href="https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.1/Duanyan-Science-Discovery-Portable-1.2.1-x64.exe">GitHub</a><a class="btn btn-line" id="windows-center-secondary" hidden>A3S Lab</a></div></div>
-      <div class="os-foot"><span id="windows-size">395 MB</span><span>x64</span></div></article>
-    <article class="os" data-os="linux"><div class="t"><svg><use href="#tux"/></svg><h3>Linux</h3><span class="os-version" id="linux-version">v1.2.1</span><span class="rl" hidden>当前设备</span></div><p class="ar">主流 x86_64 发行版</p>
-      <div class="os-badges"><span>AppImage</span><span>DEB</span><span>应用内更新</span></div>
-      <div class="go"><div class="dl-row"><span class="dl-k">AppImage</span><a class="btn btn-line os-primary" id="linux-primary" href="https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.1/Duanyan-Science-Discovery-1.2.1-x86_64.AppImage">GitHub</a><a class="btn btn-ink" id="linux-center-primary" hidden>A3S Lab</a></div><div class="dl-row"><span class="dl-k">deb</span><a class="btn btn-line os-secondary" id="linux-secondary" href="https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.1/Duanyan-Science-Discovery-1.2.1-amd64.deb">GitHub</a><a class="btn btn-line" id="linux-center-secondary" hidden>A3S Lab</a></div></div>
-      <div class="os-foot"><span id="linux-size">663 MB</span><span>x86_64</span></div></article>
+      <div class="os-badges"><span>DMG 安装包</span><span>内置 CLI</span><span>应用内更新</span></div>
+      <div class="go"><div class="dl-row"><span class="dl-k">DMG</span><a class="btn btn-line os-primary" id="mac-primary" href="https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.1/Duanyan-Breeding-Research-1.2.1-arm64.dmg">GitHub</a><a class="btn btn-ink" id="mac-center-primary" href="https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/api/v1/updates/Duanyan-Breeding-Research-1.2.1-arm64.dmg">A3S Lab</a></div></div>
+      <div class="os-foot"><span id="mac-size">500 MB</span><span>Apple Silicon</span></div></article>
+    <article class="os" data-os="windows"><div class="t"><svg><use href="#win"/></svg><h3>Windows</h3><span class="os-version" id="windows-version">v1.2.0</span><span class="rl" hidden>当前设备</span></div><p class="ar">Windows 10 / 11 · x64</p>
+      <div class="os-badges"><span>安装版</span><span>便携版</span><span>内置 CLI</span></div>
+      <div class="go"><div class="dl-row"><span class="dl-k">在线安装器 <small id="windows-online-size">41 KB</small></span><a class="btn btn-line" id="windows-online-github" href="https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.0/Duanyan-Online-Setup-1.2.0.exe">GitHub</a><a class="btn btn-ink" id="windows-online-center" hidden>A3S Lab</a></div><div class="dl-row"><span class="dl-k">完整安装版</span><a class="btn btn-line os-primary" id="windows-primary" href="https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.0/Duanyan-Science-Discovery-Setup-1.2.0-x64.exe">GitHub</a><a class="btn btn-line" id="windows-center-primary" href="https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/api/v1/updates/Duanyan-Science-Discovery-Setup-1.2.0-x64.exe">A3S Lab</a></div><div class="dl-row"><span class="dl-k">便携版</span><a class="btn btn-line os-secondary" id="windows-secondary" href="https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.0/Duanyan-Science-Discovery-Portable-1.2.0-x64.exe">GitHub</a><a class="btn btn-line" id="windows-center-secondary" href="https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/api/v1/updates/Duanyan-Science-Discovery-Portable-1.2.0-x64.exe">A3S Lab</a></div></div>
+      <div class="os-foot"><span id="windows-size">365 MB</span><span>x64</span></div></article>
+    <article class="os" data-os="linux"><div class="t"><svg><use href="#tux"/></svg><h3>Linux</h3><span class="os-version" id="linux-version">v1.2.0</span><span class="rl" hidden>当前设备</span></div><p class="ar">主流 x86_64 发行版</p>
+      <div class="os-badges"><span>AppImage</span><span>DEB</span><span>内置 CLI</span></div>
+      <div class="go"><div class="dl-row"><span class="dl-k">AppImage</span><a class="btn btn-line os-primary" id="linux-primary" href="https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.0/Duanyan-Science-Discovery-1.2.0-x86_64.AppImage">GitHub</a><a class="btn btn-ink" id="linux-center-primary" href="https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/api/v1/updates/Duanyan-Science-Discovery-1.2.0-x86_64.AppImage">A3S Lab</a></div><div class="dl-row"><span class="dl-k">deb</span><a class="btn btn-line os-secondary" id="linux-secondary" href="https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.0/Duanyan-Science-Discovery-1.2.0-amd64.deb">GitHub</a><a class="btn btn-line" id="linux-center-secondary" href="https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/api/v1/updates/Duanyan-Science-Discovery-1.2.0-amd64.deb">A3S Lab</a></div></div>
+      <div class="os-foot"><span id="linux-size">537 MB</span><span>x86_64</span></div></article>
       <details class="apt-setup" id="linux-apt">
         <summary>Linux APT 软件源 <span id="linux-apt-status">准备中</span></summary>
         <p id="linux-apt-pending">签名仓库准备就绪后，这里将提供公钥和安装步骤。</p>
@@ -455,13 +581,13 @@
           <p>Debian / Ubuntu amd64 可使用签名软件源。先从可信渠道核对完整公钥指纹：</p>
           <code class="apt-fingerprint" id="linux-apt-fingerprint"></code>
           <p><a href="apt/duanyan-archive-keyring.gpg" download>下载 APT 公钥</a></p>
-          <pre><code>curl -fsSL https://a3s-lab.github.io/duanyan-releases/apt/duanyan-archive-keyring.gpg -o /tmp/duanyan-archive-keyring.gpg
-gpg --show-keys --fingerprint /tmp/duanyan-archive-keyring.gpg</code></pre>
+          <div class="code-box"><button type="button" class="copy-mini" data-copy-prev>复制</button><pre><code>curl -fsSL https://a3s-lab.github.io/duanyan-releases/apt/duanyan-archive-keyring.gpg -o /tmp/duanyan-archive-keyring.gpg
+gpg --show-keys --fingerprint /tmp/duanyan-archive-keyring.gpg</code></pre></div>
           <p>确认指纹一致后，再添加软件源并安装：</p>
-          <pre><code>sudo install -D -m 0644 /tmp/duanyan-archive-keyring.gpg /etc/apt/keyrings/duanyan-archive-keyring.gpg
+          <div class="code-box"><button type="button" class="copy-mini" data-copy-prev>复制</button><pre><code>sudo install -D -m 0644 /tmp/duanyan-archive-keyring.gpg /etc/apt/keyrings/duanyan-archive-keyring.gpg
 echo 'deb [arch=amd64 signed-by=/etc/apt/keyrings/duanyan-archive-keyring.gpg] https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/api/v1/updates/apt stable main' | sudo tee /etc/apt/sources.list.d/duanyan.list
 sudo apt-get update
-sudo apt-get install duanyan-science-discovery-desktop</code></pre>
+sudo apt-get install duanyan-science-discovery-desktop</code></pre></div>
         </div>
       </details>
   </div>
@@ -469,14 +595,15 @@ sudo apt-get install duanyan-science-discovery-desktop</code></pre>
 </div></section>
 
 <!-- FAQ -->
-<section class="band white" id="faq"><div class="wrap">
+<section class="band white reveal" id="faq"><div class="wrap">
   <div class="center"><h2 class="h2">常见问题</h2></div>
   <div class="faq">
-    <details><summary>装好之后怎么开始？</summary><p>在「设置 · 模型」添加一个模型服务，选一个工作文件夹，上传数据后直接描述你的问题。详细步骤见<a href="manual.html">用户手册</a>的「快速开始」。</p></details>
-    <details><summary>能用哪些模型？</summary><p>可以填 DeepSeek、OpenAI、阿里云百炼、智谱、Kimi 等服务商的 API Key，也可以接自己部署的兼容接口；本机已登录的 Codex、Claude Code 可以直接添加，不用填 Key。执行任务的内核可以在 Codex、Claude Code、Pi 之间切换。</p></details>
+    <details><summary>装好之后怎么开始？</summary><p>在「设置 · 模型」添加一个模型服务，选一个工作文件夹，上传数据后直接描述你的问题。不确定怎么写时，可点输入框「一键优化」流式改写并推荐技能。详细步骤见<a href="manual.html">用户手册</a>。</p></details>
+    <details><summary>支持哪些执行引擎和模型？</summary><p>内置 <b>Codex、Claude Code、Pi、a3scode、dsh（DeepSeek Harness）</b>五大执行引擎，支持 DeepSeek、OpenAI、Claude、阿里云百炼、智谱、Kimi 及自建兼容接口；本机已登录的 Codex、Claude Code 可直接复用。多智能体协作时，每位成员可独立指定不同引擎与模型。</p></details>
+    <details><summary>多智能体四种模式怎么选？</summary><p>需要多路并行调研选 <code>/swarm</code>；只想把一个子任务隔离委派选 <code>/subagent</code>；攻克难题需要独立质询和复验选 <code>/boost</code>；长周期工程需要需求契约、里程碑快照和对抗门禁选 <code>/teamwork</code>。不确定时直接用默认单智能体即可。</p></details>
+    <details><summary>怎么在 Codex 或 Claude Code 里调用端砚 CLI？</summary><p>安装桌面版后端砚会自动配置 <code>duanyan-cli</code>（无需另装 Node.js）。运行 <code>duanyan-cli agent-skill install --agent codex</code> 或 <code>--agent claude</code>，即可让外部智能体直接操作端砚的工作区、科学包、多智能体团队与实验仪器。</p></details>
     <details><summary>我的数据会传到哪里？</summary><p>工作文件保存在本机。用远程模型、在线检索或外部服务时，相关内容会发给你配置的服务。处理敏感数据前，请先确认单位的要求。</p></details>
-    <details><summary>需要会写代码吗？</summary><p>不需要。用中文描述分析目标即可，端砚会自己写代码并运行；想看或修改代码，工作区里都有。</p></details>
-    <details><summary>怎么更新？</summary><p>安装版在「设置 · 关于」检查更新；便携版回到这里下载新版。</p></details>
+    <details><summary>怎么更新？</summary><p>安装版在「设置 · 关于」一键检查并自动更新；便携版回到这里下载新版。</p></details>
   </div>
 </div></section>
 </main>
@@ -486,73 +613,741 @@ sudo apt-get install duanyan-science-discovery-desktop</code></pre>
   <div class="r"><a href="manual.html">用户手册</a><a href="https://github.com/A3S-Lab/duanyan-releases/releases">GitHub Releases</a></div>
 </div></footer>
 
-<script src="milestones.js?v=20261030b"></script>
+<script src="milestones.js?v=20261201d"></script>
 <script src="releases.js?v=20261105a"></script>
 <script src="apt.js?v=20261103"></script>
 <script>
 (function(){
-  // 推荐当前设备的安装包
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // 1. 推荐当前设备的安装包
   var ua=navigator.userAgent,pf=navigator.platform||'',os=null;
   if(!(/Android|iPhone|iPad|iPod|Mobile/i.test(ua)||(/Mac/i.test(pf)&&navigator.maxTouchPoints>1))){
     if(/Windows/i.test(ua))os='windows';else if(/Mac/i.test(ua))os='mac';
     else if(/Linux/i.test(ua)&&/x86_64|amd64/i.test(ua)&&!/CrOS|aarch64|arm/i.test(ua))os='linux';
   }
   var names={mac:'下载 macOS 版',windows:'下载 Windows 版',linux:'下载 Linux 版'};
-  if(os){var c=document.querySelector('[data-os="'+os+'"]');c.classList.add('rec');c.querySelector('.rl').hidden=false;
+  if(os){var c=document.querySelector('[data-os="'+os+'"]');if(c){c.classList.add('rec');c.querySelector('.rl').hidden=false;
     document.getElementById('primary').href=c.querySelector('.os-primary').href;var v=(c.querySelector('.os-primary').href.match(/\d+\.\d+\.\d+/)||[''])[0];
-    document.getElementById('primary-label').textContent=names[os]+(v?' · '+v:'');}
+    document.getElementById('primary-label').textContent=names[os]+(v?' · '+v:'');}}
 
-  // 曼哈顿图
+  // 2. 曼哈顿图
   var m=document.getElementById('manh'),s='',seed=7;function r(){return (seed=seed*16807%2147483647)/2147483647}
   for(var c2=0;c2<12;c2++)for(var k=0;k<40;k++){var x=c2*50+k*1.15+3,y=Math.pow(r(),2.2)*4;
     if((c2===0&&k>14&&k<26)||(c2===5&&k>20&&k<30))y+=Math.max(0,7-Math.abs(k-(c2?25:20))*1.1)*(0.75+r()*0.45);
-    s+='<circle cx="'+x.toFixed(1)+'" cy="'+(114-y*11).toFixed(1)+'" r="1.8" fill="'+(y>6.2?'#c0643f':(c2%2?'#9cbfa6':'#4a7d5b'))+'"/>';}
-  m.innerHTML=s+'<line x1="0" x2="600" y1="46" y2="46" stroke="#c0643f" stroke-dasharray="4 4" stroke-width="1"/>';
+    s+='<circle cx="'+x.toFixed(1)+'" cy="'+(114-y*11).toFixed(1)+'" r="'+(y>6.2?'2.4':'1.8')+'" fill="'+(y>6.2?'#0051A3':(c2%2?'#9bc5ee':'#0169CC'))+'"/>';}
+  if(m)m.innerHTML=s+'<line x1="0" x2="600" y1="46" y2="46" stroke="#0051A3" stroke-opacity=".55" stroke-dasharray="4 4" stroke-width="1"/>';
 
-  // 首屏窗口：三幕依次播放，章节条可点
+  // 3. 首屏窗口：四幕依次播放，悬停/聚焦自动暂停，键盘左右可切
   var app=document.getElementById('app'),scenes=[].slice.call(app.querySelectorAll('.scene')),panes=[].slice.call(app.querySelectorAll('.rp')),
-      chs=[].slice.call(app.querySelectorAll('.chapters button')),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,timers=[],cur=0;
+      chs=[].slice.call(app.querySelectorAll('.chapters button')),pauseEl=document.getElementById('appPause'),timers=[],cur=0,paused=false,nextTimer=null,sceneDone=false;
   function at(ms,fn){timers.push(setTimeout(fn,ms))}
-  function clear(){timers.forEach(clearTimeout);timers=[]}
-  function show(i){
-    clear();cur=i;
-    scenes.forEach(function(s,k){s.classList.toggle('on',k===i)});
-    panes.forEach(function(s,k){s.classList.toggle('on',k===i)});
-    chs.forEach(function(c,k){c.setAttribute('aria-selected',k===i);c.classList.remove('play');void c.offsetWidth;if(k===i&&!reduce)c.classList.add('play')});
-    var sc=scenes[i],pane=panes[i],st=[].slice.call(sc.querySelectorAll('.st')),ans=sc.querySelector('.ans'),
-        fn=[].slice.call(pane.querySelectorAll('.fn')),dv=[].slice.call(pane.querySelectorAll('.dv')),ev=pane.querySelector('.evid'),job=pane.querySelector('.jobcard');
-    st.forEach(function(e){e.classList.remove('show','wait');e.querySelector('.s').innerHTML=''});ans.classList.remove('show');
-    fn.forEach(function(n){n.className='fn'});dv.forEach(function(d){d.classList.remove('live')});if(ev)ev.classList.remove('show');if(job)job.classList.remove('run','done');
-    if(reduce){st.forEach(function(e){e.classList.add('show');e.querySelector('.s').innerHTML=e.querySelector('.s').dataset.done});ans.classList.add('show');fn.forEach(function(n){n.className='fn done'});if(ev)ev.classList.add('show');return}
-    var t=500;
-    st.forEach(function(e,k){
-      var confirm=e.classList.contains('st-confirm'),dur=confirm?1800:(job&&k===2?2200:1100);
-      at(t,function(){e.classList.add('show');e.querySelector('.s').innerHTML=confirm?'<span class="btn-mini">驳回</span><span class="btn-mini ink">批准</span>':'<i class="spin"></i>';
-        if(fn[k])fn[k].className='fn run';if(dv[k])dv[k].classList.add('live');if(job&&k===2)job.classList.add('run')});
-      at(t+dur,function(){e.querySelector('.s').innerHTML=e.querySelector('.s').dataset.done;if(fn[k])fn[k].className='fn done';if(job&&k===2){job.classList.remove('run');job.classList.add('done')}});
-      t+=dur+250;
-    });
-    at(t+200,function(){ans.classList.add('show');if(ev)ev.classList.add('show')});
-    at(t+5200,function(){show((i+1)%scenes.length)});
-    chs[i].style.setProperty('--dur',(t+5200)+'ms');
+  function clear(){timers.forEach(clearTimeout);timers=[];if(nextTimer){clearTimeout(nextTimer);nextTimer=null}}
+  function scheduleNext(ms){
+    if(nextTimer)clearTimeout(nextTimer);
+    if(paused||reduce)return;
+    nextTimer=setTimeout(function(){show((cur+1)%scenes.length)},ms);
   }
-  chs.forEach(function(c,k){c.addEventListener('click',function(){show(k)})});
+  function show(i){
+    clear();cur=i;sceneDone=false;
+    scenes.forEach(function(sc,k){sc.classList.toggle('on',k===i)});
+    panes.forEach(function(pn,k){pn.classList.toggle('on',k===i)});
+    chs.forEach(function(ch,k){
+      ch.setAttribute('aria-selected',String(k===i));
+      ch.setAttribute('tabindex',k===i?'0':'-1');
+      ch.classList.remove('play');
+      void ch.offsetWidth;
+      if(k===i&&!reduce)ch.classList.add('play');
+    });
+    var sc=scenes[i],pane=panes[i],st=[].slice.call(sc.querySelectorAll('.st')),ans=sc.querySelector('.ans'),
+        fn=[].slice.call(pane.querySelectorAll('.fn')),rm=[].slice.call(pane.querySelectorAll('.rm')),dv=[].slice.call(pane.querySelectorAll('.dv')),ev=pane.querySelector('.evid'),job=pane.querySelector('.jobcard');
+    st.forEach(function(e){e.classList.remove('show','wait');e.querySelector('.s').innerHTML=''});ans.classList.remove('show');
+    fn.forEach(function(n){n.className='fn'});rm.forEach(function(n){n.className='rm'});dv.forEach(function(d){d.classList.remove('live')});if(ev)ev.classList.remove('show');if(job)job.classList.remove('run','done');
+    if(reduce){
+      st.forEach(function(e){e.classList.add('show');e.querySelector('.s').innerHTML=e.querySelector('.s').dataset.done});
+      ans.classList.add('show');fn.forEach(function(n){n.className='fn done'});rm.forEach(function(n){n.className='rm done'});if(ev)ev.classList.add('show');if(job)job.classList.add('done');return;
+    }
+    var t=380;
+    st.forEach(function(e,k){
+      var confirm=e.classList.contains('st-confirm'),dur=confirm?1650:(job&&k===2?2000:980);
+      at(t,function(){
+        e.classList.add('show');
+        e.querySelector('.s').innerHTML=confirm?'<span class="btn-mini">驳回</span><span class="btn-mini ink">批准</span>':'<i class="spin"></i>';
+        if(fn[k])fn[k].className='fn run';
+        if(rm[k])rm[k].className='rm run';
+        if(dv[k])dv[k].classList.add('live');
+        if(job&&k===2)job.classList.add('run');
+      });
+      at(t+dur,function(){
+        e.querySelector('.s').innerHTML=e.querySelector('.s').dataset.done;
+        if(fn[k])fn[k].className='fn done';
+        if(rm[k])rm[k].className='rm done';
+        if(job&&k===2){job.classList.remove('run');job.classList.add('done')}
+      });
+      t+=dur+220;
+    });
+    at(t+160,function(){ans.classList.add('show');if(ev)ev.classList.add('show');sceneDone=true;scheduleNext(4600);});
+    chs[i].style.setProperty('--dur',(t+4760)+'ms');
+  }
+  chs.forEach(function(ch,k){
+    ch.addEventListener('click',function(){show(k)});
+    ch.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+        e.preventDefault();
+        var next=(k+(e.key==='ArrowRight'?1:-1)+chs.length)%chs.length;
+        chs[next].focus();show(next);
+      }
+    });
+  });
+  function setPaused(val){
+    if(reduce)return;
+    paused=val;
+    app.classList.toggle('is-paused',val);
+    if(pauseEl)pauseEl.classList.toggle('show',val);
+    if(val){if(nextTimer){clearTimeout(nextTimer);nextTimer=null;}}
+    else if(sceneDone){scheduleNext(2600);}
+  }
+  app.addEventListener('mouseenter',function(){setPaused(true)});
+  app.addEventListener('mouseleave',function(){setPaused(false)});
   show(0);
+
+  // 4. 异构多智能体：五个引擎节点常驻，切换模式时只平移到新编排位置；连线是两端引擎色的渐变轨道，
+  //    光束用 offset-path 沿轨道流动；时间线驱动节点状态、阶段高亮与一句话字幕。窄舞台时整体转置为纵向。
+  var AX_ENG = {
+    codex: { n: 'Codex', s: 'Codex', g: '<path d="M9 5C7 5 6 6 6 8v1.5c0 1-.7 2-2 2.5 1.3.5 2 1.5 2 2.5V16c0 2 1 3 3 3M15 5c2 0 3 1 3 3v1.5c0 1 .7 2 2 2.5-1.3.5-2 1.5-2 2.5V16c0 2-1 3-3 3"/>' },
+    claude: { n: 'Claude Code', s: 'Claude', g: '<path class="f" d="M12 4.5c.7 4.3 2.2 5.8 6.5 6.5-4.3.7-5.8 2.2-6.5 6.5-.7-4.3-2.2-5.8-6.5-6.5 4.3-.7 5.8-2.2 6.5-6.5z"/>' },
+    pi: { n: 'Pi', s: 'Pi', g: '<path d="M5 8h14M9.5 8v10M15 8v7.5c0 1.6.8 2.5 2.3 2.5"/>' },
+    a3s: { n: 'a3scode', s: 'a3s', g: '<path d="M12 3.8l7.2 4.1v8.2L12 20.2l-7.2-4.1V7.9zM12 12l7.2-4.1M12 12v8.2M12 12L4.8 7.9"/>' },
+    dsh: { n: 'dsh', s: 'dsh', g: '<path d="M5.5 8l4 4-4 4M12.5 17h6"/>' }
+  };
+  var AX_AUX = {
+    board: '<path d="M5 7h14M5 12h10M5 17h6"/>',
+    out: '<path d="M4 12h11M11 7.5l4.5 4.5-4.5 4.5M19.5 5v14"/>',
+    loop: '<path d="M17.5 9A6.5 6.5 0 1 0 18.5 14M18.5 4.5V9H14"/>',
+    pass: '<path d="M5.5 12.5l4.2 4.2L18.5 8"/>',
+    merge: '<path d="M7 4v5c0 4 5 4 5 8v3M17 4v5c0 4-5 4-5 8"/>'
+  };
+  // 坐标按横向舞台给出（0–1），窄屏时 x/y 互换；edges 第三项：main 主轨道 / v 垂直出发 / warm 挑刺回弹
+  var AX = {
+    swarm: {
+      label: '蜂群协作：主控并发派发三路异构引擎，汇聚到共享讨论板',
+      steps: ['拆解', '并发派发', '并行推进', '汇聚讨论'],
+      nodes: {
+        a3s: { r: '主控协调', m: 'DeepSeek-V3', x: .06, y: .5 },
+        claude: { r: '文献综述', m: 'Opus', x: .47, y: .15 },
+        codex: { r: '统计建模', m: 'GPT-5.4', x: .47, y: .5 },
+        pi: { r: '图表绘制', m: 'DeepSeek', x: .47, y: .85 },
+        board: { r: '共享讨论板', bars: ['claude', 'codex', 'pi'], x: .93, y: .5 }
+      },
+      zones: [{ k: 'lane', x: .47, y: .5, w: .34, h: 1.1, t: '并行' }],
+      edges: [['a3s', 'claude'], ['a3s', 'codex'], ['a3s', 'pi'], ['claude', 'board'], ['codex', 'board'], ['pi', 'board']],
+      tl: [
+        [200, { p: 0, run: ['a3s'], cap: '主控拆解问题' }],
+        [1000, { p: 1, on: [0, 1, 2], cap: '并发派发 · 三路异构引擎' }],
+        [1700, { p: 2, run: ['claude', 'codex', 'pi'], cap: '三路并行推进' }],
+        [3000, { on: [3], bar: 0, cap: 'Claude Code · 42 篇全文入板' }],
+        [3800, { on: [4], bar: 1, cap: 'Codex · GWAS 完成' }],
+        [4600, { on: [5], bar: 2, cap: 'Pi · 出版级图版 6 幅' }],
+        [5400, { p: 3, done: ['claude', 'codex', 'pi'], run: ['board'], cap: '讨论板：三方结论一致' }],
+        [6400, { done: ['a3s', 'board'], fin: 1, cap: '汇总完成 · 讨论记录归档' }]
+      ]
+    },
+    subagent: {
+      label: '子智能体：主会话把子任务委派进独立上下文沙箱，只回传结论',
+      steps: ['主线推进', '委派沙箱', '回传结论'],
+      nodes: {
+        a3s: { r: '主会话', m: 'DeepSeek-V3', x: .06, y: .17 },
+        claude: { r: '文献核验', m: 'Sonnet', x: .36, y: .75 },
+        dsh: { r: '环境排错', m: 'DeepSeek-R1', x: .64, y: .75 },
+        out: { r: '回传结论', s: '主上下文', x: .94, y: .17 }
+      },
+      zones: [{ k: 'box', x: .5, y: .75, w: .62, h: .52, t: '独立上下文' }],
+      edges: [['a3s', 'out', { main: 1 }], ['a3s', 'claude', { v: 1 }], ['a3s', 'dsh', { v: 1 }], ['claude', 'out', { v: 1 }], ['dsh', 'out', { v: 1 }]],
+      tl: [
+        [200, { p: 0, run: ['a3s'], on: [0], cap: '主会话推进' }],
+        [1100, { p: 1, on: [1], run: ['claude'], zone: 1, cap: '委派 · 独立上下文 A' }],
+        [1800, { on: [2], run: ['dsh'], cap: '委派 · 独立上下文 B' }],
+        [3400, { p: 2, on: [3], done: ['claude'], cap: '18 条 DOI 核对 → 只回传结论' }],
+        [4400, { on: [4], done: ['dsh'], cap: '依赖冲突修复 → 回传补丁' }],
+        [5300, { done: ['a3s', 'out'], fin: 1, cap: '子上下文回收 · 主对话保持清爽' }]
+      ]
+    },
+    boost: {
+      label: '深度攻关：解题初稿经独立质询与定向修复往复，再由门禁复验通过',
+      steps: ['初稿', '质询', '修复', '复验'],
+      nodes: {
+        codex: { r: '解题初稿', m: 'GPT-5.4', x: .06, y: .5 },
+        claude: { r: '独立质询', m: 'Opus', x: .38, y: .14 },
+        pi: { r: '定向修复', m: 'DeepSeek', x: .38, y: .86 },
+        loop: { r: '第 1 轮', x: .38, y: .5 },
+        dsh: { r: '门禁复验', m: 'DeepSeek-R1', x: .7, y: .5 },
+        pass: { r: '复验通过', s: '可复现', x: .94, y: .5 }
+      },
+      edges: [['codex', 'claude'], ['claude', 'pi', { warm: 1 }], ['pi', 'claude'], ['claude', 'dsh'], ['dsh', 'pass']],
+      tl: [
+        [200, { p: 0, run: ['codex'], cap: 'Codex 撰写解题初稿' }],
+        [1300, { p: 1, on: [0], done: ['codex'], run: ['claude'], cap: '独立质询 · 干净上下文' }],
+        [2300, { p: 2, on: [1], warn: 'claude', hit: 'pi', run: ['pi', 'loop'], cap: '挑出 1 处亲缘泄漏 → 打回' }],
+        [3400, { on: [2], hit: 'claude', cap: 'PCA+K 校正 → 回送质询' }],
+        [4400, { p: 1, shot: 1, warn: 'claude', hit: 'pi', loop: '第 2 轮', cap: '再挑一处边界条件' }],
+        [5200, { p: 2, shot: 2, hit: 'claude', cap: '定向修复完成' }],
+        [6000, { p: 3, on: [3], done: ['claude', 'pi', 'loop'], run: ['dsh'], cap: '门禁 · 干净上下文复验' }],
+        [7100, { on: [4], done: ['dsh', 'pass'], fin: 1, cap: '独立重跑通过 · p = 4.3×10⁻⁷' }]
+      ]
+    },
+    teamwork: {
+      label: '长程工程：需求契约后 M1、M2、M3 在独立 worktree 并行，经门禁扫描验收后合并交付',
+      steps: ['需求契约', '里程碑', '门禁扫描', '合并交付'],
+      nodes: {
+        claude: { r: '需求契约', m: 'Opus', x: .06, y: .5 },
+        codex: { r: '数据管线', m: 'GPT-5.4', x: .41, y: .15 },
+        pi: { r: '算法实现', m: 'DeepSeek', x: .41, y: .5 },
+        a3s: { r: '报告生成', m: 'DeepSeek-V3', x: .41, y: .85 },
+        dsh: { r: '门禁验收', m: 'DeepSeek-R1', x: .73, y: .5 },
+        merge: { r: '合并交付', s: 'main', x: .94, y: .5 }
+      },
+      zones: [
+        { k: 'lane', e: 'codex', x: .44, y: .15, w: .36, h: .28, t: 'M1' },
+        { k: 'lane', e: 'pi', x: .44, y: .5, w: .36, h: .28, t: 'M2' },
+        { k: 'lane', e: 'a3s', x: .44, y: .85, w: .36, h: .28, t: 'M3' }
+      ],
+      edges: [['claude', 'codex'], ['claude', 'pi'], ['claude', 'a3s'], ['codex', 'dsh'], ['pi', 'dsh'], ['a3s', 'dsh'], ['dsh', 'merge']],
+      tl: [
+        [200, { p: 0, run: ['claude'], cap: '签订需求契约' }],
+        [1200, { p: 1, on: [0, 1, 2], done: ['claude'], run: ['codex', 'pi', 'a3s'], cap: 'M1 / M2 / M3 · 独立 worktree 并行' }],
+        [2900, { p: 2, on: [3], done: ['codex'], run: ['dsh'], scan: 'dsh', cap: 'M1 快照 → 门禁扫描' }],
+        [3700, { on: [4], done: ['pi'], cap: 'M2 通过验收' }],
+        [4500, { on: [5], done: ['a3s'], cap: 'M3 通过验收' }],
+        [5400, { p: 3, on: [6], done: ['dsh', 'merge'], fin: 1, cap: '三个里程碑全部通过 · 合并交付' }]
+      ]
+    }
+  };
+  var axBoard = document.getElementById('agentBoard');
+  if (axBoard) (function () {
+    var stage = document.getElementById('axStage'), svg = document.getElementById('axSvg'), fx = document.getElementById('axFx'),
+        nodesEl = document.getElementById('axNodes'), zonesEl = document.getElementById('axZones'), stepsEl = document.getElementById('axSteps'),
+        cap = document.getElementById('axCap'), capText = cap.querySelector('span'), seg = axBoard.querySelector('.ax-seg'),
+        tabs = [].slice.call(seg.querySelectorAll('button')), legend = [].slice.call(document.querySelectorAll('#axLegend li'));
+    var M = AX.swarm, node = {}, edgeOn = {}, timers = [], visible = false, tp = false, W = 0, H = 0;
+    var canBeam = !reduce && typeof CSS !== 'undefined' && CSS.supports && CSS.supports('offset-path', 'path("M0 0L1 1")');
+    function r1(v) { return Math.round(v * 10) / 10; }
+    function later(ms, fn) { timers.push(setTimeout(fn, ms)); }
+    function clear() { timers.forEach(clearTimeout); timers = []; }
+    function icon(inner) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + inner + '</svg>'; }
+    function col(k) { return AX_ENG[k] ? 'var(--e-' + k + ')' : 'var(--ax-aux)'; }
+
+    legend.forEach(function (li) {
+      var k = li.getAttribute('data-k');
+      li.style.setProperty('--e', col(k));
+      li.querySelector('.ax-ic').innerHTML = icon(AX_ENG[k].g);
+    });
+    function mk(k, aux) {
+      var el = document.createElement('div');
+      el.className = 'ax-n out' + (aux ? ' aux aux-' + k : '');
+      el.setAttribute('data-k', k);
+      if (!aux) el.style.setProperty('--e', col(k));
+      el.innerHTML = '<i class="ax-glow"></i><div class="ax-chip"><i class="ax-scan"></i><span class="ax-ic">' + icon(aux ? AX_AUX[k] : AX_ENG[k].g) +
+        '<i class="ax-ring"></i><i class="ax-wave"></i><i class="ax-ok"></i></span><span class="ax-tx"><b class="ax-r"></b><span class="ax-s"></span></span></div>';
+      el.addEventListener('mouseenter', function () { focus(k); });
+      el.addEventListener('mouseleave', function () { focus(null); });
+      nodesEl.appendChild(el);
+      node[k] = el;
+    }
+    Object.keys(AX_ENG).forEach(function (k) { mk(k); });
+    Object.keys(AX_AUX).forEach(function (k) { mk(k, true); });
+    node.loop.classList.add('mini');
+
+    function fill(k, d) {
+      var el = node[k], s = el.querySelector('.ax-s');
+      el.querySelector('.ax-r').textContent = d.r;
+      if (d.bars) s.innerHTML = '<span class="ax-bars">' + d.bars.map(function (b) { return '<i style="--e:' + col(b) + '"></i>'; }).join('') + '</span>';
+      else if (!AX_ENG[k]) s.textContent = d.s || '';
+      else s.innerHTML = '<em><span class="l">' + AX_ENG[k].n + '</span><span class="sh">' + AX_ENG[k].s + '</span></em><span class="md"> · ' + d.m + '</span>';
+    }
+    function measure() {
+      W = stage.clientWidth;
+      tp = W < 900;
+      stage.classList.toggle('tp', tp);
+      H = stage.clientHeight;
+    }
+    function pt(x, y) {
+      if (tp) { var t = x; x = y; y = t; }
+      var px = tp ? 44 : 96, py = tp ? 46 : 50;
+      return { x: px + x * (W - 2 * px), y: py + y * (H - 2 * py), sx: W - 2 * px, sy: H - 2 * py };
+    }
+    function curve(a, b, o) {
+      var dx = b.x - a.x, dy = b.y - a.y, hz = o.v ? tp : Math.abs(dx) >= Math.abs(dy), c1, c2;
+      if (hz) { c1 = { x: a.x + dx * .5, y: a.y }; c2 = { x: a.x + dx * .5, y: b.y }; }
+      else { c1 = { x: a.x, y: a.y + dy * .5 }; c2 = { x: b.x, y: a.y + dy * .5 }; }
+      if (o.bend) {
+        var L = Math.sqrt(dx * dx + dy * dy) || 1, nx = -dy / L * o.bend, ny = dx / L * o.bend;
+        c1.x += nx; c1.y += ny; c2.x += nx; c2.y += ny;
+      }
+      return 'M' + r1(a.x) + ' ' + r1(a.y) + 'C' + r1(c1.x) + ' ' + r1(c1.y) + ' ' + r1(c2.x) + ' ' + r1(c2.y) + ' ' + r1(b.x) + ' ' + r1(b.y);
+    }
+    function draw() {
+      var pairs = {}, defs = '', base = '', lines = '';
+      M.edges.forEach(function (e) { pairs[e[0] + '>' + e[1]] = 1; });
+      M.paths = [];
+      M.edges.forEach(function (e, i) {
+        var o = e[2] || {}, na = M.nodes[e[0]], nb = M.nodes[e[1]], a = pt(na.x, na.y), b = pt(nb.x, nb.y);
+        var d = curve(a, b, { v: o.v, bend: pairs[e[1] + '>' + e[0]] ? (tp ? 50 : 74) : 0 });
+        M.paths[i] = d;
+        defs += '<linearGradient id="axg' + i + '" gradientUnits="userSpaceOnUse" x1="' + r1(a.x) + '" y1="' + r1(a.y) + '" x2="' + r1(b.x) + '" y2="' + r1(b.y) +
+          '"><stop offset="0" style="stop-color:' + col(e[0]) + '"/><stop offset="1" style="stop-color:' + col(e[1]) + '"/></linearGradient>';
+        var at = ' d="' + d + '" data-a="' + e[0] + '" data-b="' + e[1] + '" stroke="url(#axg' + i + ')"';
+        base += '<path class="tr' + (o.main ? ' main' : '') + '"' + at + ' style="--d:' + i * 70 + 'ms"/>';
+        lines += '<path class="ln' + (o.main ? ' main' : '') + (edgeOn[i] ? ' on' : '') + '" pathLength="1"' + at + '/>';
+      });
+      svg.setAttribute('viewBox', '0 0 ' + r1(W) + ' ' + r1(H));
+      svg.innerHTML = '<defs>' + defs + '</defs>' + base + lines;
+    }
+    function beam(i, once) {
+      if (!canBeam || !M.paths[i]) return;
+      var e = M.edges[i], o = e[2] || {}, ln = svg.querySelectorAll('path.ln')[i];
+      var len = ln && ln.getTotalLength ? ln.getTotalLength() : 300, dur = Math.max(1.3, Math.min(2.6, len / 210)), n = once ? 1 : 2;
+      for (var j = 0; j < n; j++) {
+        var p = document.createElement('i');
+        p.className = 'ax-p' + (o.warm ? ' warm' : '') + (once ? ' once' : '');
+        p.setAttribute('data-a', e[0]);
+        p.setAttribute('data-b', e[1]);
+        p.style.offsetPath = 'path("' + M.paths[i] + '")';
+        p.style.setProperty('--e', col(e[0]));
+        p.style.animationDuration = dur.toFixed(2) + 's';
+        p.style.animationDelay = (once ? 0 : dur * j / n + .25).toFixed(2) + 's';
+        if (once) p.addEventListener('animationend', function () { this.remove(); });
+        fx.appendChild(p);
+      }
+    }
+    function on(i) {
+      if (edgeOn[i]) return;
+      edgeOn[i] = 1;
+      var ln = svg.querySelectorAll('path.ln')[i];
+      if (ln) ln.classList.add('on');
+      beam(i);
+    }
+    function pulse(k, cls) {
+      var el = node[k];
+      if (reduce || !el) return;
+      el.classList.remove(cls);
+      void el.offsetWidth;
+      el.classList.add(cls);
+      setTimeout(function () { el.classList.remove(cls); }, 1000);
+    }
+    function st(k, s) {
+      var el = node[k];
+      if (!el) return;
+      el.classList.remove('run', 'done');
+      if (s) el.classList.add(s);
+      if (s === 'done') { el.classList.remove('scan'); pulse(k, 'hit'); }
+      [].forEach.call(zonesEl.querySelectorAll('[data-e="' + k + '"]'), function (z) {
+        z.classList.remove('run', 'done');
+        if (s) z.classList.add(s);
+      });
+    }
+    function step(p) {
+      [].forEach.call(stepsEl.children, function (li, i) {
+        li.classList.toggle('on', i === p);
+        li.classList.toggle('done', i < p);
+      });
+    }
+    function caption(t, fin) {
+      capText.textContent = t;
+      cap.classList.toggle('fin', !!fin);
+      if (reduce) return;
+      cap.classList.remove('pop');
+      void cap.offsetWidth;
+      cap.classList.add('pop');
+    }
+    function fire(ev) {
+      if (ev.p !== undefined) step(ev.p);
+      (ev.on || []).forEach(on);
+      (ev.run || []).forEach(function (k) { st(k, 'run'); });
+      (ev.done || []).forEach(function (k) { st(k, 'done'); });
+      if (ev.bar !== undefined) { var b = node.board.querySelectorAll('.ax-bars i')[ev.bar]; if (b) b.classList.add('on'); }
+      if (ev.zone && zonesEl.firstChild) zonesEl.firstChild.classList.add('lit');
+      if (ev.shot !== undefined) beam(ev.shot, true);
+      if (ev.warn) pulse(ev.warn, 'warn');
+      if (ev.hit && !reduce) later(700, function () { pulse(ev.hit, 'hit'); });
+      if (ev.loop) node.loop.querySelector('.ax-r').textContent = ev.loop;
+      if (ev.scan) node[ev.scan].classList.add('scan');
+      if (ev.cap) caption(ev.cap, ev.fin);
+    }
+    function reset() {
+      clear();
+      edgeOn = {};
+      fx.textContent = '';
+      svg.classList.add('snap');
+      [].forEach.call(svg.querySelectorAll('path.ln'), function (p) { p.classList.remove('on'); });
+      void svg.getBoundingClientRect();
+      svg.classList.remove('snap');
+      Object.keys(node).forEach(function (k) { node[k].classList.remove('run', 'done', 'scan', 'warn', 'hit'); });
+      [].forEach.call(zonesEl.children, function (z) { z.classList.remove('run', 'done', 'lit'); });
+      [].forEach.call(nodesEl.querySelectorAll('.ax-bars i'), function (b) { b.classList.remove('on'); });
+      if (M.nodes.loop) node.loop.querySelector('.ax-r').textContent = M.nodes.loop.r;
+      step(-1);
+    }
+    function play() {
+      reset();
+      if (reduce) {
+        M.tl.forEach(function (t) { fire(t[1]); });
+        Object.keys(M.nodes).forEach(function (k) { st(k, 'done'); });
+        return;
+      }
+      caption(M.tl[0][1].cap);
+      if (!visible) return;
+      M.tl.forEach(function (t) { later(t[0], function () { fire(t[1]); }); });
+      var end = M.tl[M.tl.length - 1][0];
+      later(end + 3200, function () { axBoard.classList.add('rw'); });
+      later(end + 3700, function () { axBoard.classList.remove('rw'); play(); });
+    }
+    function layout() {
+      measure();
+      Object.keys(M.nodes).forEach(function (k) {
+        var p = pt(M.nodes[k].x, M.nodes[k].y);
+        node[k].style.setProperty('--x', r1(p.x) + 'px');
+        node[k].style.setProperty('--y', r1(p.y) + 'px');
+      });
+      (M.zones || []).forEach(function (z, i) {
+        var el = zonesEl.children[i], c = pt(z.x, z.y), w = (tp ? z.h : z.w) * c.sx, h = (tp ? z.w : z.h) * c.sy;
+        el.style.cssText = (z.e ? '--e:' + col(z.e) + ';' : '') + 'left:' + r1(c.x - w / 2) + 'px;top:' + r1(c.y - h / 2) + 'px;width:' + r1(w) + 'px;height:' + r1(h) + 'px';
+      });
+      draw();
+      fx.textContent = '';
+      Object.keys(edgeOn).forEach(function (i) { beam(+i); });
+    }
+    function focus(k) {
+      stage.classList.toggle('hov', !!k);
+      var rel = {};
+      if (k) rel[k] = 1;
+      [].forEach.call(svg.querySelectorAll('path'), function (p) {
+        var a = p.getAttribute('data-a'), b = p.getAttribute('data-b'), hit = !!k && (a === k || b === k);
+        p.classList.toggle('lit', hit);
+        if (hit) { rel[a] = 1; rel[b] = 1; }
+      });
+      [].forEach.call(fx.children, function (p) {
+        p.classList.toggle('lit', !!k && (p.getAttribute('data-a') === k || p.getAttribute('data-b') === k));
+      });
+      Object.keys(node).forEach(function (n) { node[n].classList.toggle('lit', !!rel[n]); });
+    }
+    function render(m) {
+      clear();
+      axBoard.classList.remove('rw');
+      M = AX[m] || AX.swarm;
+      tabs.forEach(function (b, i) {
+        var s = b.getAttribute('data-mode') === m;
+        b.setAttribute('aria-selected', String(s));
+        b.tabIndex = s ? 0 : -1;
+        if (s) seg.style.setProperty('--i', i);
+      });
+      stage.setAttribute('aria-label', M.label);
+      stage.setAttribute('data-mode', m);
+      legend.forEach(function (li) { li.classList.toggle('act', !!M.nodes[li.getAttribute('data-k')]); });
+      Object.keys(node).forEach(function (k) {
+        var d = M.nodes[k];
+        node[k].classList.toggle('out', !d);
+        if (d) fill(k, d);
+      });
+      zonesEl.innerHTML = (M.zones || []).map(function (z) {
+        return '<div class="ax-z ax-z-' + z.k + '"' + (z.e ? ' data-e="' + z.e + '"' : '') + '><span class="ax-zt">' + z.t + '</span>' + (z.e ? '<i class="ax-zf"></i>' : '') + '</div>';
+      }).join('');
+      stepsEl.innerHTML = M.steps.map(function (s, i) { return '<li><i>' + (i + 1) + '</i><span>' + s + '</span></li>'; }).join('');
+      focus(null);
+      edgeOn = {};
+      layout();
+      play();
+    }
+    tabs.forEach(function (btn, idx) {
+      btn.addEventListener('click', function () { render(btn.getAttribute('data-mode')); });
+      btn.addEventListener('keydown', function (e) {
+        var n = e.key === 'ArrowRight' ? idx + 1 : e.key === 'ArrowLeft' ? idx - 1 : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : null;
+        if (n === null) return;
+        e.preventDefault();
+        n = (n + tabs.length) % tabs.length;
+        tabs[n].focus();
+        render(tabs[n].getAttribute('data-mode'));
+      });
+    });
+    // 首次从舞台中心舒展到编排位置
+    measure();
+    Object.keys(node).forEach(function (k) {
+      node[k].style.setProperty('--x', r1(W / 2) + 'px');
+      node[k].style.setProperty('--y', r1(H / 2) + 'px');
+    });
+    void stage.offsetWidth;
+    axBoard.classList.add('paused');
+    render('swarm');
+    var raf = 0;
+    addEventListener('resize', function () {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(function () {
+        if (Math.abs(stage.clientWidth - W) < 1) return;
+        layout();
+      });
+    });
+    if ('IntersectionObserver' in window && !reduce) {
+      new IntersectionObserver(function (en) {
+        var v = en[0].isIntersecting;
+        if (v === visible) return;
+        visible = v;
+        axBoard.classList.toggle('paused', !v);
+        if (v) play(); else clear();
+      }, { threshold: 0.25 }).observe(stage);
+    } else {
+      visible = true;
+      axBoard.classList.remove('paused');
+      play();
+    }
+  })();
+
+  // 5. 端砚 CLI：命令逐字输入 → 按真实节奏逐行吐出语法高亮 JSON 事件 → 状态灯 running 平滑切为 done。
+  //    每个场景是若干步「命令 + 输出」，输出项为 [距上一行的毫秒, JSON]。
+  var CLI_DATA = {
+    team: {
+      meta: 'exit 0 · 46.2 s · 9 requests',
+      steps: [{
+        cmd: "printf '%s' '交叉验证耐旱 QTL 的群体结构偏倚' | \\\n  duanyan-cli session ask --session s_9a4f --stdin --team boost",
+        out: [
+          [520, '{"event":"team","mode":"boost","team":"tm_7b20","members":["codex/gpt-5.4","claude/opus","pi/deepseek","dsh/r1"]}'],
+          [820, '{"event":"team_member","id":"solver","harness":"codex","state":"running"}'],
+          [1250, '{"event":"team_member","id":"solver","state":"done","summary":"3 个候选区段"}'],
+          [900, '{"event":"team_member","id":"challenger","harness":"claude","state":"done","summary":"发现 1 处亲缘泄漏"}'],
+          [1050, '{"event":"team_member","id":"fixer","harness":"pi","state":"done","summary":"PCA+K 校正完成"}'],
+          [950, '{"event":"team_member","id":"auditor","harness":"dsh","state":"done","summary":"复验通过 · p=4.3e-7"}'],
+          [650, '{"event":"result","state":"done","verified":true,"metrics":{"elapsed_s":46.2,"requests":9}}']
+        ]
+      }]
+    },
+    agent: {
+      meta: 'exit 0 · 已接入 2 个外部 Agent',
+      steps: [
+        { cmd: 'duanyan-cli doctor', out: [[560, '{"event":"doctor","status":"ready","endpoint":"http://127.0.0.1:8765","runtime":"bundled","auth":"ok"}']] },
+        { cmd: 'duanyan-cli agent-skill install --agent claude', out: [[640, '{"event":"installed","agent":"claude","path":"~/.claude/skills/duanyan-cli/SKILL.md","mode":"linked"}']] },
+        { cmd: 'duanyan-cli agent-skill install --agent codex', out: [[640, '{"event":"installed","agent":"codex","path":"~/.codex/skills/duanyan-cli/SKILL.md","mode":"linked"}'], [480, '{"event":"result","state":"done","agents":2}']] }
+      ]
+    },
+    approve: {
+      meta: 'exit 0 · report.md 18.4 KB',
+      steps: [
+        { cmd: 'duanyan-cli team approvals --session s_9a4f', out: [[560, '{"event":"team","team":"tm_7b20","pending":[{"id":"ap_31c8","member":"solver","cmd":"sbatch perm_1000.sh"}]}']] },
+        { cmd: 'duanyan-cli team approve --approval ap_31c8', out: [[620, '{"event":"team_member","id":"solver","approval":"ap_31c8","decision":"approved","resumed":true}'], [1300, '{"event":"team_member","id":"solver","state":"done","job":41827}']] },
+        { cmd: 'duanyan-cli team report --team tm_7b20 > report.md', out: [[760, '{"event":"result","state":"done","report":"report.md","bytes":18420,"verified_claims":14}']] }
+      ]
+    }
+  };
+  var cliDemo = document.getElementById('cliDemo');
+  if (cliDemo) {
+    var cliTabs = [].slice.call(cliDemo.querySelectorAll('.term-tabs button'));
+    var cliBox = document.getElementById('cliOut'), cliCopy = document.getElementById('cliCopy'),
+        cliState = document.getElementById('cliState'), cliMeta = document.getElementById('cliMeta');
+    var currentCmd = '', cliKey = 'team', cliTimers = [], cliAuto = true, cliVisible = false, cliDone = false, cliIdleMeta = cliMeta.textContent;
+    var PROMPT = '<span class="t-ps"><b>~/rice-gwas</b> $</span>';
+    function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+    function hlCmd(s) { return esc(s).replace(/(^|\s)(--?[a-z][\w-]*)/g, '$1<span class="fl">$2</span>'); }
+    function hlJson(s) {
+      var re = /("(?:[^"\\]|\\.)*")(\s*:)?|(-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?)|(true|false|null)|([{}\[\],])/g,
+          out = '', last = 0, key = '', ev = '', m;
+      while ((m = re.exec(s))) {
+        out += esc(s.slice(last, m.index));
+        last = re.lastIndex;
+        if (m[1] && m[2]) { key = m[1]; out += '<span class="j-k">' + esc(m[1]) + '</span><span class="j-p">:</span>'; continue; }
+        if (m[1]) {
+          if (key === '"event"') { ev = m[1].slice(1, -1); out += '<span class="j-ev">' + esc(m[1]) + '</span>'; }
+          else out += '<span class="j-s">' + esc(m[1]) + '</span>';
+        } else if (m[3]) out += '<span class="j-n">' + m[3] + '</span>';
+        else if (m[4]) out += '<span class="j-b">' + m[4] + '</span>';
+        else out += '<span class="j-p">' + m[5] + '</span>';
+        key = '';
+      }
+      return { html: out + esc(s.slice(last)), ev: ev };
+    }
+    function cAt(ms, fn) { cliTimers.push(setTimeout(fn, ms)); }
+    function cStop() { cliTimers.forEach(clearTimeout); cliTimers = []; }
+    function follow() { cliBox.scrollTo ? cliBox.scrollTo({ top: cliBox.scrollHeight, behavior: reduce ? 'auto' : 'smooth' }) : (cliBox.scrollTop = cliBox.scrollHeight); }
+    function lineEl(json) {
+      var r = hlJson(json), ln = document.createElement('div');
+      ln.className = 't-line' + (r.ev ? ' ev-' + r.ev : '');
+      ln.innerHTML = r.html;
+      return ln;
+    }
+    function block() {
+      [].forEach.call(cliBox.querySelectorAll('.caret'), function (c) { c.remove(); });
+      var b = document.createElement('div');
+      b.className = 't-blk';
+      b.innerHTML = '<div class="t-cmd">' + PROMPT + '<span class="tx"></span><i class="caret" aria-hidden="true"></i></div><div class="t-out"></div>';
+      cliBox.appendChild(b);
+      return b;
+    }
+    function selectTab(key) {
+      cliTabs.forEach(function (b) {
+        var on = b.dataset.cli === key;
+        b.setAttribute('aria-selected', String(on));
+        b.setAttribute('tabindex', on ? '0' : '-1');
+      });
+    }
+    function playCli(key) {
+      cStop();
+      cliKey = key; cliDone = false;
+      var d = CLI_DATA[key] || CLI_DATA.team;
+      currentCmd = d.steps.map(function (s) { return s.cmd; }).join('\n');
+      selectTab(key);
+      cliBox.innerHTML = '';
+      cliBox.scrollTop = 0;
+      cliMeta.textContent = cliIdleMeta;
+      cliState.dataset.state = 'idle';
+      if (reduce) {
+        d.steps.forEach(function (st) {
+          var b = block();
+          b.querySelector('.tx').innerHTML = hlCmd(st.cmd);
+          st.out.forEach(function (o) { b.querySelector('.t-out').appendChild(lineEl(o[1])); });
+        });
+        [].forEach.call(cliBox.querySelectorAll('.caret'), function (c) { c.remove(); });
+        cliState.dataset.state = 'done';
+        cliMeta.textContent = d.meta;
+        cliDone = true;
+        return;
+      }
+      var t = 240;
+      d.steps.forEach(function (st) {
+        var b, chars = Array.from(st.cmd);
+        cAt(t, function () { b = block(); follow(); });
+        chars.forEach(function (ch, ci) {
+          t += ch === ' ' ? 24 : ch.charCodeAt(0) > 0x2e80 ? 46 : 16 + (ci * 37) % 17;
+          cAt(t, function () { b.querySelector('.tx').textContent = chars.slice(0, ci + 1).join(''); });
+        });
+        t += 300;
+        cAt(t, function () {
+          b.querySelector('.tx').innerHTML = hlCmd(st.cmd);
+          var c = b.querySelector('.caret');
+          if (c) c.classList.add('busy');
+          cliState.dataset.state = 'running';
+        });
+        st.out.forEach(function (o) {
+          t += o[0];
+          cAt(t, function () { b.querySelector('.t-out').appendChild(lineEl(o[1])); follow(); });
+        });
+        t += 380;
+      });
+      cAt(t, function () {
+        var b = block();
+        b.querySelector('.t-out').remove();
+        cliState.dataset.state = 'done';
+        cliMeta.textContent = d.meta;
+        cliDone = true;
+        follow();
+        if (cliAuto) cAt(5600, function () {
+          if (!cliAuto || !cliVisible) return;
+          var keys = Object.keys(CLI_DATA);
+          playCli(keys[(keys.indexOf(cliKey) + 1) % keys.length]);
+        });
+      });
+    }
+    cliTabs.forEach(function (b, idx) {
+      b.addEventListener('click', function () { cliAuto = false; playCli(b.dataset.cli); });
+      b.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+          e.preventDefault();
+          var next = (idx + (e.key === 'ArrowRight' ? 1 : -1) + cliTabs.length) % cliTabs.length;
+          cliTabs[next].focus();
+          cliAuto = false;
+          playCli(cliTabs[next].dataset.cli);
+        }
+      });
+    });
+    if (cliCopy) {
+      var copyTimer = null, copyLabel = cliCopy.querySelector('span'), copyUse = cliCopy.querySelector('use');
+      cliCopy.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(currentCmd).catch(function () {});
+        cliCopy.classList.add('copied');
+        copyLabel.textContent = '已复制';
+        copyUse.setAttribute('href', '#check');
+        clearTimeout(copyTimer);
+        copyTimer = setTimeout(function () {
+          cliCopy.classList.remove('copied');
+          copyLabel.textContent = '复制';
+          copyUse.setAttribute('href', '#copy');
+        }, 1600);
+      });
+    }
+    currentCmd = CLI_DATA.team.steps[0].cmd;
+    if (reduce || !('IntersectionObserver' in window)) {
+      cliVisible = true;
+      playCli('team');
+    } else {
+      block();
+      new IntersectionObserver(function (entries) {
+        var vis = entries[0].isIntersecting;
+        if (vis === cliVisible) return;
+        cliVisible = vis;
+        if (vis && !cliDone) playCli(cliKey);
+        else if (!vis && !cliDone) cStop();
+      }, { threshold: 0.35 }).observe(cliDemo);
+    }
+  }
+
+  // 6. APT 代码块一键复制
+  document.querySelectorAll('[data-copy-prev]').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var pre = btn.nextElementSibling;
+      if (!pre) return;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(pre.textContent.trim()).catch(function(){});
+      }
+      btn.textContent = '已复制 ✓';
+      btn.classList.add('copied');
+      setTimeout(function() { btn.textContent = '复制'; btn.classList.remove('copied'); }, 1800);
+    });
+  });
+
+  // 7. 区块滚动温和显现（仅合成层，尊重 reduced-motion）
+  if (!reduce && 'IntersectionObserver' in window) {
+    var reveals = [].slice.call(document.querySelectorAll('.reveal'));
+    var rio = new IntersectionObserver(function(entries) {
+      entries.forEach(function(en) {
+        if (en.isIntersecting) {
+          en.target.classList.add('in');
+          rio.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(function(el) { rio.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el) { el.classList.add('in'); });
+  }
+
+  // 8. 顶栏导航当前节高亮 (ScrollSpy)
+  var navLinks = [].slice.call(document.querySelectorAll('.top nav a[href^="#"]'));
+  if (navLinks.length && 'IntersectionObserver' in window) {
+    var sections = navLinks.map(function(a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+    var sio = new IntersectionObserver(function(entries) {
+      entries.forEach(function(en) {
+        if (en.isIntersecting) {
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a) {
+            if (a.getAttribute('href') === id) a.setAttribute('aria-current', 'true');
+            else a.removeAttribute('aria-current');
+          });
+        }
+      });
+    }, { rootMargin: '-35% 0px -55% 0px' });
+    sections.forEach(function(sec) { sio.observe(sec); });
+  }
 })();
 </script>
 <script>
-(()=>{const box=document.querySelector('.ills'),svg=box.querySelector('.ill-link');
-const d=[...box.querySelectorAll('.ill > svg')],t=d;
+(()=>{const box=document.querySelector('.ills'),svg=box&&box.querySelector('.ill-link');if(!svg)return;
+const d=[...box.querySelectorAll('.ill > svg')],reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce){const sp=svg.querySelector('.spark2');if(sp)sp.style.display='none';}
 function draw(){if(getComputedStyle(svg).display==='none')return;const o=box.getBoundingClientRect();
 const r=d.map(e=>{const q=e.getBoundingClientRect();return{l:q.left-o.left,r:q.right-o.left,y:q.top-o.top+q.height*.45,cx:q.left-o.left+q.width/2,w:q.width}});
-const bot=Math.max(...t.map(e=>e.getBoundingClientRect().bottom-o.top));
+const bot=Math.max(...d.map(e=>e.getBoundingClientRect().bottom-o.top));
 const x1=r[0].r-r[0].w*.04,x2=r[1].l+r[1].w*.32,x3=r[1].r-r[1].w*.1,x4=r[2].l+r[2].w*.07;
 const by=bot+30,top=bot+2;
 const fw1=`M${x1} ${r[0].y}H${x2-4}`,fw2=`M${x3} ${r[1].y}H${x4-4}`;
 const bk=`M${r[2].cx} ${top}V${by-16}Q${r[2].cx} ${by} ${r[2].cx-16} ${by}H${r[0].cx+16}Q${r[0].cx} ${by} ${r[0].cx} ${by-16}V${top+4}`;
 svg.querySelector('.fw1').setAttribute('d',fw1);svg.querySelector('.fw2').setAttribute('d',fw2);svg.querySelector('.bk').setAttribute('d',bk);
 const tx=svg.querySelector('.bk-t');tx.setAttribute('x',(r[0].cx+r[2].cx)/2);tx.setAttribute('y',by-10);
-svg.querySelector('animateMotion').setAttribute('path',`M${x1} ${r[0].y}H${x2}M${x3} ${r[1].y}H${x4}M${r[2].cx} ${top}`+bk.slice(bk.indexOf('V'))+`M${r[0].cx} ${top}`);
+if(!reduce)svg.querySelector('animateMotion').setAttribute('path',`M${x1} ${r[0].y}H${x2}M${x3} ${r[1].y}H${x4}M${r[2].cx} ${top}`+bk.slice(bk.indexOf('V'))+`M${r[0].cx} ${top}`);
 const g=svg.querySelector('#lg');g.setAttribute('x1',x1);g.setAttribute('x2',x4);}
 draw();addEventListener('resize',draw);document.fonts&&document.fonts.ready.then(draw);})();
 </script>
@@ -561,11 +1356,11 @@ draw();addEventListener('resize',draw);document.fonts&&document.fonts.ready.then
 const li=[...run.querySelectorAll('li')],img=document.getElementById('labImg'),nm=document.getElementById('labName'),val=document.getElementById('labVal'),un=document.getElementById('labUnit'),bar=document.getElementById('labBar'),spec=document.getElementById('labSpec'),call=document.getElementById('labCall');
 const N={"balance": "电子天平", "pump": "注射泵", "stirrer": "加热搅拌台", "ph": "pH 传感器", "spectrometer": "光谱仪"},fmt=(x,v)=>x.toFixed((v.split('.')[1]||'').length),R=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const set=(i,t)=>{const e=li[i],v=e.dataset.v,k=e.dataset.img;img.src='lab/'+k+'.webp';nm.textContent=N[k];un.textContent=e.dataset.u;
- const sp=k==='spectrometer';run.classList.toggle('spec',sp);val.textContent=fmt(+v*t,v);bar.style.width=t*100+'%';spec.style.setProperty('--t',t);};
+ const sp=k==='spectrometer';run.classList.toggle('spec',sp);val.textContent=fmt(+v*t,v);bar.style.transform='scaleX('+t+')';spec.style.setProperty('--t',t);};
 if(R){li.forEach(e=>{e.className='done';e.querySelector('.r').textContent=e.dataset.v+' '+e.dataset.u});set(li.length-1,1);return;}
 let i=0;const step=()=>{if(i===li.length){setTimeout(()=>{li.forEach(e=>{e.className='';e.querySelector('.r').textContent=''});i=0;run.classList.remove('ok');call.className='lab-call';step();},2200);return;}
- const e=li[i];e.className='on';run.dataset.fx=e.dataset.img;run.classList.remove('ok');call.innerHTML='<span>→</span> '+e.dataset.call;call.className='lab-call show';img.classList.remove('in');void img.offsetWidth;img.classList.add('in');const t0=performance.now(),D=1900;
- const tick=n=>{const t=Math.min(1,(n-t0)/D),k=1-Math.pow(1-t,3);set(i,k);if(t<1)requestAnimationFrame(tick);else{e.className='done';e.querySelector('.r').textContent=e.dataset.v+' '+e.dataset.u;run.classList.add('ok');call.innerHTML='<span>←</span> '+e.dataset.v+' '+e.dataset.u+' · 已记录';call.className='lab-call show back';i++;setTimeout(step,900);}};
+ const e=li[i];e.className='on';run.dataset.fx=e.dataset.img;run.classList.remove('ok');call.innerHTML='<span>→</span> '+e.dataset.call;call.className='lab-call show';img.classList.remove('in');void img.offsetWidth;img.classList.add('in');const t0=performance.now(),D=1800;
+ const tick=n=>{const t=Math.min(1,(n-t0)/D),k=1-Math.pow(1-t,3);set(i,k);if(t<1)requestAnimationFrame(tick);else{e.className='done';e.querySelector('.r').textContent=e.dataset.v+' '+e.dataset.u;run.classList.add('ok');call.innerHTML='<span>←</span> '+e.dataset.v+' '+e.dataset.u+' · 已记录';call.className='lab-call show back';i++;setTimeout(step,860);}};
  requestAnimationFrame(tick);};step();})();
 </script>
 </body>

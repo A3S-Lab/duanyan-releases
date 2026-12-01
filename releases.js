@@ -412,9 +412,11 @@
           if (verified(deb)) add(target, deb, byName[deb], "linux");
         }
       } else {
-        var zip = "Duanyan-Breeding-Research-" + version + "-arm64.zip";
-        var dmg = "Duanyan-Breeding-Research-" + version + "-arm64.dmg";
-        if (verified(zip) && byName[dmg]) { updated.push("mac"); add(target, dmg, null, "mac"); }
+        // 1.1.24 及以前 mac 产物叫 Duanyan-Breeding-Research-…，之后与其他平台统一。
+        var macStem = ["Duanyan-Science-Discovery-", "Duanyan-Breeding-Research-"].map(function (prefix) {
+          return prefix + version + "-arm64";
+        }).find(function (stem) { return verified(stem + ".zip") && byName[stem + ".dmg"]; });
+        if (macStem) { updated.push("mac"); add(target, macStem + ".dmg", null, "mac"); }
       }
     });
     var result = Object.keys(rows).map(function (key) { return rows[key]; }).filter(function (item) { return item.assets.length; });
