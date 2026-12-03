@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:46:30.173Z",
+  "generated_at": "2026-12-03T04:47:28.204Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -94,6 +94,12 @@
           "size": 110687074,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.3/dsh-runtime-windows-x86_64-0.2.2-rc.1.tar.gz",
           "digest": "sha256:8c61441431fcdb99555676b4a02382e01959f9ff068955336aae12f390beb6cb"
+        },
+        {
+          "name": "Duanyan-Science-Discovery-1.2.3-x86_64.AppImage",
+          "size": 695529293,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.3/Duanyan-Science-Discovery-1.2.3-x86_64.AppImage",
+          "digest": "sha256:915c4a750e01093ab91e0ea57b0389ac3c7f92124142067898f2c8d8c05215e3"
         }
       ]
     },
