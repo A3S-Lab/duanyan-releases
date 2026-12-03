@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:44:19.604Z",
+  "generated_at": "2026-12-03T04:44:54.290Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -40,6 +40,12 @@
           "size": 41794,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.3/Duanyan-Online-Setup-1.2.3.exe",
           "digest": "sha256:84f238547c30ed6175f93b05ac54dcacf73760a2546ba464226eff9149e613de"
+        },
+        {
+          "name": "Duanyan-Science-Discovery-Setup-1.2.3-x64.exe",
+          "size": 414343032,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.3/Duanyan-Science-Discovery-Setup-1.2.3-x64.exe",
+          "digest": "sha256:20d8f71b1fb9b7a048a1552d84addba15a00eeaffa3eb2da5b55e5834965a181"
         }
       ]
     },
