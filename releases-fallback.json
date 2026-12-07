@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:41:53.274Z",
+  "generated_at": "2026-12-07T07:42:25.186Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -130,6 +130,12 @@
           "size": 53245034,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.4/aster-runtime-linux-x86_64-9.3.4.tar.gz",
           "digest": "sha256:4ad68abbcd7d82b6b0135cffd9e4c47505aaea128ff5e36bdb03c9e9cd0d537a"
+        },
+        {
+          "name": "claude-runtime-linux-x86_64-2.1.318.tar.gz",
+          "size": 154919823,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.4/claude-runtime-linux-x86_64-2.1.318.tar.gz",
+          "digest": "sha256:6a9f4a3d847d0a9849abc53fe77259e210f480ecc7edb9313f7348d8435400ff"
         }
       ]
     },
