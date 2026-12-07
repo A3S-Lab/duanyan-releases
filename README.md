@@ -47,21 +47,21 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src=".github/readme/app-analysis.png" alt="数据分析：株高 GWAS 与基因组预测">
+      <img src=".github/readme/scene-analysis.gif" alt="数据分析：株高 GWAS 与基因组预测">
       <p><b>数据分析</b>　“对株高做 GWAS，再用 GBLUP 估计育种值，五折交叉验证。”端砚依次调用 plink2、GCTA、HIBLUP，给出显著位点和预测精度，每一步都可复查。</p>
     </td>
     <td width="50%" valign="top">
-      <img src=".github/readme/app-agents.png" alt="多智能体：耐旱位点深度攻关">
+      <img src=".github/readme/scene-agents.gif" alt="多智能体：耐旱位点深度攻关">
       <p><b>多智能体</b>　<code>/boost</code> 让 Codex 出初稿、Claude Code 在干净上下文里独立质询、Pi 定向修复、dsh 门禁复验，讨论记录和代码差异全部归档。</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src=".github/readme/app-remote.png" alt="远程算力：集群上跑 1000 次置换检验">
+      <img src=".github/readme/scene-remote.gif" alt="远程算力：集群上跑 1000 次置换检验">
       <p><b>远程算力</b>　“在集群上用 8 张 A100 跑 1000 次置换检验。”上传、提交 Slurm、远端清理先请你确认，跑完自动回到这条对话。</p>
     </td>
     <td width="50%" valign="top">
-      <img src=".github/readme/app-lab.png" alt="自主实验台：Cu2+ 标准曲线">
+      <img src=".github/readme/scene-lab.gif" alt="自主实验台：Cu2+ 标准曲线">
       <p><b>自主实验台</b>　“配 5 个浓度梯度的 Cu²⁺ 标准溶液，测 520 nm 吸光度。”天平、注射泵、移液机器人、光谱仪按计划逐步调用，读数全程记录。</p>
     </td>
   </tr>
@@ -69,7 +69,7 @@
 
 ## 异构多智能体，协同攻克科研难题
 
-<p align="center"><img src=".github/readme/agents-teamwork.png" alt="长程工程：需求契约、里程碑与门禁验收" width="860"></p>
+<p align="center"><img src=".github/readme/agents-teamwork.gif" alt="长程工程：需求契约、里程碑与门禁验收" width="860"></p>
 
 选一个协作模式，端砚自动编排不同引擎与模型，隔离写入边界，独立门禁把关交付。
 
@@ -144,7 +144,7 @@
 
 ## 终端与命令行
 
-<img src=".github/readme/cli-team.png" alt="duanyan-cli 调度多智能体团队" width="440" align="right">
+<img src=".github/readme/cli-team.gif" alt="duanyan-cli 调度多智能体团队" width="440" align="right">
 
 桌面版自带命令行，复用内置运行时，不用另装 Node.js。
 
