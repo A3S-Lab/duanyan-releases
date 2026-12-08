@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:53:16.171Z",
+  "generated_at": "2026-12-08T23:54:36.045Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -36,12 +36,6 @@
           "digest": "sha256:333a304c6fef7362e85e13871418cd2c21ddb2356a6c2a12768911108a0064fc"
         },
         {
-          "name": "Duanyan-Science-Discovery-Setup-1.2.4-x64.exe.blockmap",
-          "size": 432552,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.4/Duanyan-Science-Discovery-Setup-1.2.4-x64.exe.blockmap",
-          "digest": "sha256:11360e88d9ee25d99cc8d08b1966a8b10a4115f32505e047ef52a458a2a12384"
-        },
-        {
           "name": "breeding-tools-windows-x86_64-1.1.15.tar.gz",
           "size": 106162724,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.4/breeding-tools-windows-x86_64-1.1.15.tar.gz",
@@ -76,12 +70,6 @@
           "size": 110687074,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.4/dsh-runtime-windows-x86_64-0.2.2-rc.1.tar.gz",
           "digest": "sha256:8c61441431fcdb99555676b4a02382e01959f9ff068955336aae12f390beb6cb"
-        },
-        {
-          "name": "Duanyan-Science-Discovery-1.2.4-x86_64.AppImage",
-          "size": 695774737,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.4/Duanyan-Science-Discovery-1.2.4-x86_64.AppImage",
-          "digest": "sha256:26aabd11249ac30cf404149af983354aa8a6461e0dcc32e83ed825ec98192fee"
         },
         {
           "name": "Duanyan-Science-Discovery-1.2.4-amd64.deb",
@@ -148,6 +136,18 @@
           "size": 415627503,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.4/Duanyan-Science-Discovery-Setup-1.2.4-x64.exe",
           "digest": "sha256:85cf6a6b9aca78898dcce63efc928aed0f53117172d6083c23df5812eab6c067"
+        },
+        {
+          "name": "Duanyan-Science-Discovery-Portable-1.2.4-x64.exe",
+          "size": 415420846,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.4/Duanyan-Science-Discovery-Portable-1.2.4-x64.exe",
+          "digest": "sha256:96a54b5873fbe0cf5727c29b0f69a56e0d7d37add6498abf4443946a85d4d25f"
+        },
+        {
+          "name": "Duanyan-Science-Discovery-Setup-1.2.4-x64.exe.blockmap",
+          "size": 432278,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.4/Duanyan-Science-Discovery-Setup-1.2.4-x64.exe.blockmap",
+          "digest": "sha256:3c20d633d44e95411eb94d860c23fa2bfe57bc61a5cb64211f2cc06cb6ba228d"
         }
       ]
     },
