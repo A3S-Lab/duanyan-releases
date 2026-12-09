@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:36:08.672Z",
+  "generated_at": "2026-12-09T11:39:27.993Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -100,6 +100,12 @@
           "size": 695881574,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.5/Duanyan-Science-Discovery-1.2.5-x86_64.AppImage",
           "digest": "sha256:341c972551baa5de48376e7ae9bdcdc7e23b8e6e8c7146617eb0c3ae3dfe0372"
+        },
+        {
+          "name": "Duanyan-Science-Discovery-1.2.5-amd64.deb",
+          "size": 535917648,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.5/Duanyan-Science-Discovery-1.2.5-amd64.deb",
+          "digest": "sha256:669ee684dabeabbd2e4e2a11d5685a208d50ac013072ed2cb755927569a98ec5"
         }
       ]
     },
