@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:32:19.678Z",
+  "generated_at": "2026-12-09T11:32:58.516Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -82,6 +82,12 @@
           "size": 51952964,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.5/aster-runtime-windows-x86_64-9.3.4.tar.gz",
           "digest": "sha256:b19e6a73460f7bd581add5e387c17010ac7fbfd6e721bc05df46555207d4ad04"
+        },
+        {
+          "name": "claude-runtime-windows-x86_64-2.1.318.tar.gz",
+          "size": 156534612,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.5/claude-runtime-windows-x86_64-2.1.318.tar.gz",
+          "digest": "sha256:f44f7c18e61cead529a07e9cff43774f78fed4372b297d6d43fa486a7dc70067"
         }
       ]
     },
