@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:28:52.249Z",
+  "generated_at": "2026-12-09T11:31:20.409Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -64,6 +64,12 @@
           "size": 106162724,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.5/breeding-tools-windows-x86_64-1.1.15.tar.gz",
           "digest": "sha256:f7b801b5cc719f6e9389d23c5408db1554e312fd89c3dd6292f2b9539cf6b67b"
+        },
+        {
+          "name": "codex-runtime-windows-x86_64-1.1.15.tar.gz",
+          "size": 166183631,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.5/codex-runtime-windows-x86_64-1.1.15.tar.gz",
+          "digest": "sha256:2177a9ef81b68323f27e58235e5676d5bfccb3674eb8413ff0388571b970df10"
         }
       ]
     },
