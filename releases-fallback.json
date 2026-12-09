@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:39:27.993Z",
+  "generated_at": "2026-12-09T11:40:34.964Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -106,6 +106,12 @@
           "size": 535917648,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.5/Duanyan-Science-Discovery-1.2.5-amd64.deb",
           "digest": "sha256:669ee684dabeabbd2e4e2a11d5685a208d50ac013072ed2cb755927569a98ec5"
+        },
+        {
+          "name": "breeding-tools-linux-x86_64-1.1.15.tar.gz",
+          "size": 125251661,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.5/breeding-tools-linux-x86_64-1.1.15.tar.gz",
+          "digest": "sha256:795983410771e0e8eca6af83d03dbca5ad3f072c8cbfb8333f1064fa25afac82"
         }
       ]
     },
