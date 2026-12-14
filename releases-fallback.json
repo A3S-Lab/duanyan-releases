@@ -1,7 +1,17 @@
 {
-  "generated_at": "2026-12-09T11:44:40.736Z",
+  "generated_at": "2026-12-14T08:15:07.533Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
+    {
+      "tag_name": "v1.2.6",
+      "name": "端砚· Science Discovery 1.2.6",
+      "published_at": "2026-12-14T08:14:47Z",
+      "html_url": "https://github.com/A3S-Lab/duanyan-releases/releases/tag/v1.2.6",
+      "body": "新增远程端砚，门客可以常驻在你的其他电脑、服务器等上；新增门客、任务互相写信和实时旁观；侧栏全新改版；执行引擎有新版时自动提示。\n\n**远程端砚**\n\n- 把你的其他电脑、服务器等上的端砚连到这台电脑，生成一次性访问链接贴进来即可\n- 支持局域网、Tailscale、WireGuard / VPN 和 SSH 转发四种连法，按网络环境任选\n- 两台电脑直接相连，不经过任何云端，只接受局域网和私有网络的连接\n- 在终端里输入 duanyan pair 也能分享，SSH 登上那台电脑就能操作\n- 断线后自动重连，那台电脑离线时交给它的事先排着，上线后自动补上\n\n**门客**\n\n- 新增门客：可以招几个有名字、职责和记忆的长期助手，在任务里 @ 它就交给它做\n- 门客可以住在远程端砚上，这台电脑合上也照常干活，做完的文件自动带回本机\n- 远程门客要批准的操作在本机就能批，点它的名字能看完整过程，也能直接私聊\n- 门客可以一键搬到另一台电脑，记忆和定时任务都跟着走\n- 每个门客有自己的主页，等你批的、正在做的和定时任务一目了然\n\n**任务协作**\n\n- 任务之间可以互相写信，让一个任务去问另一个，答完自动回信接着做\n- 别的窗口、终端或定时任务正在跑的会话，打开就能实时看到每一步\n\n**侧栏**\n\n- 侧栏全新改版：左边是功能图标栏，右边分门客、项目两组，可以折叠\n- 任务按创建时间排列，不再因打开或刷新乱跳，也可以拖拽调整顺序\n\n**执行引擎**\n\n- 执行引擎有新版本时启动提示一次，点「更新」即可升级，不用自己去设置里找\n- 团队成员默认跟随主会话的引擎，没配 API Key 也能直接组队\n- 切到「全自动」后立即生效，正在跑的任务不再弹命令审批\n\n桌面端 1.2.6。更新源为中心只读分发目录；此处镜像同一份安装包、更新元数据与按需下载资源包。",
+      "draft": false,
+      "prerelease": false,
+      "assets": []
+    },
     {
       "tag_name": "v1.2.5",
       "name": "端砚· Science Discovery 1.2.5",
@@ -1499,185 +1509,6 @@
           "name": "tools-darwin-arm64.tar.gz",
           "size": 9426285,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.29/tools-darwin-arm64.tar.gz",
-          "digest": "sha256:949af9543c1932fe94a42e72ec4011af6910b5cc7a4ace1197f01584881fd510"
-        }
-      ]
-    },
-    {
-      "tag_name": "v1.1.28",
-      "name": "端砚· Science Discovery 1.1.28（Windows / Linux x64）",
-      "published_at": "2026-11-18T09:12:24Z",
-      "html_url": "https://github.com/A3S-Lab/duanyan-releases/releases/tag/v1.1.28",
-      "body": "文献检索成为独立页面，结果在右侧看摘要和 PDF；自己导入的知识库可以直接改；Word 报告生成更可靠。\n\n**文献检索**\n\n- 从侧栏「更多」打开，不用先建任务\n- 点结果在右侧看完整摘要、全部作者和各编号链接\n- arXiv 与开放获取论文可在右侧直接看 PDF\n- 「问问端砚」把这篇文献带进新任务\n\n**知识库**\n\n- 自己导入的库可重命名、删除文件和文件夹，文本文件可直接编辑\n- 添加同名文件时可以选择覆盖\n- 对话里也能让端砚修改库里的文件\n- 修复 PDF 预览空白\n- 修复压缩包里的中文文件名乱码\n\n**任务页**\n\n- 做完的一轮把过程收成一行「处理了 X 分 Y 秒」，点开看全部\n- 顶栏与导航同色，对话区与工作台同色\n- 修复旧任务里某一步一直显示「运行中」\n- 去掉上下文未接续、历史已压缩等对话内提示\n\n**报告与设置**\n\n- 运行环境自带 Word 文档库，修复生成的 Word 报告打不开\n- 命令审批去掉「每次确认」\n- 设置里的模型 ID 输入框点整行都能编辑\n- 技能原文的包内文件改为左侧按目录列出\n- 遗传评估可靠性检查支持 HIBLUP 1.7.0 的结果\n\nSetup：Windows 安装版；Portable：Windows 便携版；AppImage：Linux 便携应用；deb：Debian/Ubuntu 安装包。\n\nPython 和 Java 随包提供，Codex、Pi 和育种工具按需下载；科学依赖安装保留证书校验。",
-      "draft": false,
-      "prerelease": false,
-      "assets": [
-        {
-          "name": "agent-runtime-darwin-arm64.tar.gz",
-          "size": 123063107,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/agent-runtime-darwin-arm64.tar.gz",
-          "digest": "sha256:2eecfa31514401f05ba0e67cfabced796245696bbe685fd81b196411b0d48fa2"
-        },
-        {
-          "name": "aster-runtime-linux-x86_64-9.1.8.tar.gz",
-          "size": 51440726,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/aster-runtime-linux-x86_64-9.1.8.tar.gz",
-          "digest": "sha256:80fc13618065ec9ec91a79557d3dbfeee6ae8a8bc4b2ae4d5d25274b0d735a8c"
-        },
-        {
-          "name": "aster-runtime-windows-x86_64-9.1.8.tar.gz",
-          "size": 50446289,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/aster-runtime-windows-x86_64-9.1.8.tar.gz",
-          "digest": "sha256:6e7ef4d5b46399b8dae761f0fa371ed0225ebfea0d4eae5003a6b45ee12c1800"
-        },
-        {
-          "name": "breeding-tools-linux-x86_64-1.1.15.tar.gz",
-          "size": 125251661,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/breeding-tools-linux-x86_64-1.1.15.tar.gz",
-          "digest": "sha256:795983410771e0e8eca6af83d03dbca5ad3f072c8cbfb8333f1064fa25afac82"
-        },
-        {
-          "name": "breeding-tools-windows-x86_64-1.1.15.tar.gz",
-          "size": 106162724,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/breeding-tools-windows-x86_64-1.1.15.tar.gz",
-          "digest": "sha256:f7b801b5cc719f6e9389d23c5408db1554e312fd89c3dd6292f2b9539cf6b67b"
-        },
-        {
-          "name": "claude-runtime-linux-x86_64-2.1.318.tar.gz",
-          "size": 154919823,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/claude-runtime-linux-x86_64-2.1.318.tar.gz",
-          "digest": "sha256:6a9f4a3d847d0a9849abc53fe77259e210f480ecc7edb9313f7348d8435400ff"
-        },
-        {
-          "name": "claude-runtime-windows-x86_64-2.1.318.tar.gz",
-          "size": 156534612,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/claude-runtime-windows-x86_64-2.1.318.tar.gz",
-          "digest": "sha256:f44f7c18e61cead529a07e9cff43774f78fed4372b297d6d43fa486a7dc70067"
-        },
-        {
-          "name": "codex-runtime-linux-x86_64-1.1.15.tar.gz",
-          "size": 161191025,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/codex-runtime-linux-x86_64-1.1.15.tar.gz",
-          "digest": "sha256:377e72121f7688f6542cf9e736c8af70cc11844b9bb57dfbb626c055565da7c1"
-        },
-        {
-          "name": "codex-runtime-windows-x86_64-1.1.15.tar.gz",
-          "size": 166183631,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/codex-runtime-windows-x86_64-1.1.15.tar.gz",
-          "digest": "sha256:2177a9ef81b68323f27e58235e5676d5bfccb3674eb8413ff0388571b970df10"
-        },
-        {
-          "name": "dsh-runtime-linux-x86_64-0.2.2-rc.1.tar.gz",
-          "size": 119984928,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/dsh-runtime-linux-x86_64-0.2.2-rc.1.tar.gz",
-          "digest": "sha256:214649753cb2c9c507ac774206328d93ed29c744a246f32a7250e5c89b209ea4"
-        },
-        {
-          "name": "dsh-runtime-windows-x86_64-0.2.2-rc.1.tar.gz",
-          "size": 110687074,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/dsh-runtime-windows-x86_64-0.2.2-rc.1.tar.gz",
-          "digest": "sha256:8c61441431fcdb99555676b4a02382e01959f9ff068955336aae12f390beb6cb"
-        },
-        {
-          "name": "Duanyan-Online-Setup-1.1.28.exe",
-          "size": 41794,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/Duanyan-Online-Setup-1.1.28.exe",
-          "digest": "sha256:44a20b6ae0d39d901e6d2d54d50a2bb85522d617ab8dc1b2dd9ebb118e934493",
-          "center_url": "https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/api/v1/updates/Duanyan-Online-Setup-1.1.28.exe"
-        },
-        {
-          "name": "Duanyan-Science-Discovery-1.1.28-amd64.deb",
-          "size": 481200492,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/Duanyan-Science-Discovery-1.1.28-amd64.deb",
-          "digest": "sha256:c9b912f1e2c165e8d4bd0a362db2ff55eed713fb8c61f87d25999da968eca0df",
-          "center_url": "https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/api/v1/updates/Duanyan-Science-Discovery-1.1.28-amd64.deb"
-        },
-        {
-          "name": "Duanyan-Science-Discovery-1.1.28-arm64.dmg",
-          "size": 590026798,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/Duanyan-Science-Discovery-1.1.28-arm64.dmg",
-          "digest": "sha256:70f15fd44d761bac9c59eda7a5bb7c616c4fd6923243bb137fcc623677be0b42",
-          "center_url": "https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/api/v1/updates/Duanyan-Science-Discovery-1.1.28-arm64.dmg"
-        },
-        {
-          "name": "Duanyan-Science-Discovery-1.1.28-arm64.zip",
-          "size": 433523293,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/Duanyan-Science-Discovery-1.1.28-arm64.zip",
-          "digest": "sha256:b34f9c96dcabb04aaf1c72eb7d33a9a67a3bbdffac70636d6ffd7ecb6762a203"
-        },
-        {
-          "name": "Duanyan-Science-Discovery-1.1.28-x86_64.AppImage",
-          "size": 625274616,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/Duanyan-Science-Discovery-1.1.28-x86_64.AppImage",
-          "digest": "sha256:043628fbbe7f9b5e979972f5f499bc451896a63873951ac68c4473eb1885fc79",
-          "center_url": "https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/api/v1/updates/Duanyan-Science-Discovery-1.1.28-x86_64.AppImage"
-        },
-        {
-          "name": "Duanyan-Science-Discovery-Portable-1.1.28-x64.exe",
-          "size": 390090345,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/Duanyan-Science-Discovery-Portable-1.1.28-x64.exe",
-          "digest": "sha256:45eb9eaad2974fe9ecece9a69d2f0527a47a81aec2156b67e2ce855485330f35",
-          "center_url": "https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/api/v1/updates/Duanyan-Science-Discovery-Portable-1.1.28-x64.exe"
-        },
-        {
-          "name": "Duanyan-Science-Discovery-Setup-1.1.28-x64.exe",
-          "size": 390547638,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/Duanyan-Science-Discovery-Setup-1.1.28-x64.exe",
-          "digest": "sha256:b8e93ac588f79eb558932aaceb56e563c1d69b538cc86e25b0b2be027cd63fd0",
-          "center_url": "https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/api/v1/updates/Duanyan-Science-Discovery-Setup-1.1.28-x64.exe"
-        },
-        {
-          "name": "Duanyan-Science-Discovery-Setup-1.1.28-x64.exe.blockmap",
-          "size": 407667,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/Duanyan-Science-Discovery-Setup-1.1.28-x64.exe.blockmap",
-          "digest": "sha256:ebe6e9a5f07be5ab7653f876e398da0cf9d771aedc182cd8293b1d2a406667d2"
-        },
-        {
-          "name": "latest-linux.yml",
-          "size": 592,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/latest-linux.yml",
-          "digest": "sha256:93df537ab661c5f5a79e6e06a309ecfbffe50de2ccf72e017480598980420ce7"
-        },
-        {
-          "name": "latest-mac.yml",
-          "size": 382,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/latest-mac.yml",
-          "digest": "sha256:1d74f9c7e1c42ca1b211126f15ff91ae5a4706ff964d0f524383a28c4b762e76"
-        },
-        {
-          "name": "latest.yml",
-          "size": 390,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/latest.yml",
-          "digest": "sha256:16a0e65d694c1bc0fc43ca3a106b1545bdbc36e98978a7548febb5de3fd7c506"
-        },
-        {
-          "name": "pi-runtime-linux-x86_64-1.1.15.tar.gz",
-          "size": 33643643,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/pi-runtime-linux-x86_64-1.1.15.tar.gz",
-          "digest": "sha256:4699c13ad37c38dcb5982fd753044b382fa4e09af1a1322d8b755aa517a88589"
-        },
-        {
-          "name": "pi-runtime-windows-x86_64-1.1.15.tar.gz",
-          "size": 29058600,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/pi-runtime-windows-x86_64-1.1.15.tar.gz",
-          "digest": "sha256:b49cd55666e6aac17fcefed0b280b3d00d7e36124ee0117aae030ec424d8411a"
-        },
-        {
-          "name": "release-notes.json",
-          "size": 89147,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/release-notes.json",
-          "digest": "sha256:98ae44f469818d7ebb099ac92340f475c3ba6ae9b6fa063be0dd131f893972d0"
-        },
-        {
-          "name": "runtime-libs-darwin-arm64.tar.gz",
-          "size": 46726390,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/runtime-libs-darwin-arm64.tar.gz",
-          "digest": "sha256:b9fccb3a67b561f5b3771d80fdfc5cccd50c80f5e5dd8539b7b2de9c8f67cd4d"
-        },
-        {
-          "name": "tools-darwin-arm64.tar.gz",
-          "size": 9426285,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.1.28/tools-darwin-arm64.tar.gz",
           "digest": "sha256:949af9543c1932fe94a42e72ec4011af6910b5cc7a4ace1197f01584881fd510"
         }
       ]
