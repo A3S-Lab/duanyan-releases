@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:54:05.012Z",
+  "generated_at": "2026-12-15T10:54:57.496Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -22,12 +22,6 @@
           "size": 605111110,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.6/Duanyan-Science-Discovery-1.2.6-arm64.dmg",
           "digest": "sha256:eea20fd3af471a19d983fc79e15d9e64dcde809be67ff6a3554f72e8284da769"
-        },
-        {
-          "name": "release-notes.json",
-          "size": 156370,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.6/release-notes.json",
-          "digest": "sha256:a28452cf63e4916aed9a811807ba23657a7113a6ff4b4ad7ac582eb924632e42"
         },
         {
           "name": "latest-mac.yml",
@@ -70,12 +64,6 @@
           "size": 110687074,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.6/dsh-runtime-windows-x86_64-0.2.2-rc.1.tar.gz",
           "digest": "sha256:8c61441431fcdb99555676b4a02382e01959f9ff068955336aae12f390beb6cb"
-        },
-        {
-          "name": "Duanyan-Science-Discovery-1.2.6-x86_64.AppImage",
-          "size": 696009223,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.6/Duanyan-Science-Discovery-1.2.6-x86_64.AppImage",
-          "digest": "sha256:50fb3625e782b006ed44edb25a95967d260056fcb3d2182017b6db8bfa323264"
         },
         {
           "name": "Duanyan-Science-Discovery-1.2.6-amd64.deb",
@@ -154,6 +142,18 @@
           "size": 432317,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.6/Duanyan-Science-Discovery-Setup-1.2.6-x64.exe.blockmap",
           "digest": "sha256:e7abc145185093ec2ae485be073d6f9630a8548a6ef124c864d9193933df5f74"
+        },
+        {
+          "name": "codex-runtime-windows-x86_64-1.2.6.tar.gz",
+          "size": 171600940,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.6/codex-runtime-windows-x86_64-1.2.6.tar.gz",
+          "digest": "sha256:eef47819ac7eb6968da25c75ceb698a3ac53e49d877e71e4a8a4fa449d575a29"
+        },
+        {
+          "name": "release-notes.json",
+          "size": 156484,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.6/release-notes.json",
+          "digest": "sha256:0156d1901c1dedb58d1889aac759eaa220d4203c43d515d06f72a33e33b4b62c"
         }
       ]
     },
