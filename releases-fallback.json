@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:33:36.115Z",
+  "generated_at": "2026-12-16T08:34:29.500Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -46,6 +46,12 @@
           "size": 51057477,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.7/aster-runtime-darwin-arm64-9.3.4.tar.gz",
           "digest": "sha256:5f9b772c96a618bbf3c6e038de52a289e6cbbac7eeea043e474b45a634a7cfbd"
+        },
+        {
+          "name": "claude-runtime-darwin-arm64-2.1.318.tar.gz",
+          "size": 142556210,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.7/claude-runtime-darwin-arm64-2.1.318.tar.gz",
+          "digest": "sha256:36381002175d29dbd71a30aed435aa595883ce23fbcb0c62871b0949c48ed341"
         }
       ]
     },
