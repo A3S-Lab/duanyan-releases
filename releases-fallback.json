@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:32:44.117Z",
+  "generated_at": "2026-12-16T08:33:36.115Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -28,6 +28,24 @@
           "size": 9426285,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.7/tools-darwin-arm64.tar.gz",
           "digest": "sha256:949af9543c1932fe94a42e72ec4011af6910b5cc7a4ace1197f01584881fd510"
+        },
+        {
+          "name": "agent-runtime-darwin-arm64.tar.gz",
+          "size": 142127425,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.7/agent-runtime-darwin-arm64.tar.gz",
+          "digest": "sha256:792487b2c5e67706ee87811d806fef13b1a1eace07ff4b10d0db8983ca16a7de"
+        },
+        {
+          "name": "runtime-libs-darwin-arm64.tar.gz",
+          "size": 46726390,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.7/runtime-libs-darwin-arm64.tar.gz",
+          "digest": "sha256:b9fccb3a67b561f5b3771d80fdfc5cccd50c80f5e5dd8539b7b2de9c8f67cd4d"
+        },
+        {
+          "name": "aster-runtime-darwin-arm64-9.3.4.tar.gz",
+          "size": 51057477,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.7/aster-runtime-darwin-arm64-9.3.4.tar.gz",
+          "digest": "sha256:5f9b772c96a618bbf3c6e038de52a289e6cbbac7eeea043e474b45a634a7cfbd"
         }
       ]
     },
