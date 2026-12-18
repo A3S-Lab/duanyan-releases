@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://raw.githubusercontent.com/A3S-Lab/duanyan-releases/main/.github/homepage.png">
 <link rel="icon" href="mark.svg?v=20261201d" type="image/svg+xml">
 <link rel="preconnect" href="https://api.github.com" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261218-inline">
+<link rel="stylesheet" href="styles.css?v=20261218-aligned">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"端砚 · Science Discovery","applicationCategory":"ScienceApplication","operatingSystem":"macOS, Windows, Linux","description":"聚合五大执行引擎与异构多智能体协作，连接本地数据、远程算力、实验设备与命令行，让每个科学结论都有据可查。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"url":"https://a3s-lab.github.io/duanyan-releases/"}
 </script>
@@ -55,19 +55,14 @@
 <!-- 首屏 -->
 <section class="wrap hero">
   <div class="hero-text">
-  <h1 class="h1 h1-logo"><img src="wordmark.svg?v=20261201d" alt="书生·端砚"><sup class="beta">Beta</sup></h1>
-  <p class="lead">懂科研的 AI 伙伴。聚合五大执行引擎与异构多智能体协作，贯通本地数据、远程集群、实验仪器与命令行，让每个科学发现都有据可查。</p>
-  <div class="acts">
-    <a class="btn btn-ink" id="primary" href="#download"><svg><use href="#dl"/></svg><span id="primary-label">下载端砚</span></a>
-    <a class="btn btn-sand" href="https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/" target="_blank" rel="noopener">在线体验</a>
-  </div>
-  <div class="hero-trust" aria-label="产品特性">
-    <span><i></i>本地数据优先</span>
-    <span><i></i>五引擎异构协作</span>
-    <span><i></i>CLI 开箱即用</span>
-    <span><i></i>886 科学技能市场</span>
-  </div>
-  <p class="avail">支持 macOS、Windows 和 Linux。<a href="#download">查看全部安装包</a></p>
+    <h1 class="h1 h1-logo"><img src="wordmark.svg?v=20261201d" alt="书生·端砚"></h1>
+    <p class="lead">共享互联，释放创造力</p>
+    <p class="motto" lang="en"><span>Share freely.</span> <span>Connect openly.</span> <span>Unleash creativity.</span></p>
+    <div class="acts">
+      <a class="btn btn-ink" id="primary" href="#download"><svg><use href="#dl"/></svg><span id="primary-label">下载端砚</span></a>
+      <a class="btn btn-sand" href="https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/" target="_blank" rel="noopener">在线体验</a>
+    </div>
+    <p class="avail"><a href="#download">全部安装包</a> · macOS / Windows / Linux</p>
   </div>
 
   <div class="film" id="film">
@@ -84,27 +79,84 @@
 </section>
 
 <!-- 能接手的事 -->
-<section class="band white reveal"><div class="wrap">
+<section class="band white reveal"><div class="wrap discovery">
   <div class="center">
-    <h2 class="h2">与端砚一起<em class="g">做科学发现</em></h2>
-    <p class="lead">从处理数据、查阅文献到跑完几天的计算，说清楚研究问题，端砚先拟计划，拿不准时先问你，然后一直做到交付。</p>
+    <h2 class="h2 discovery-title">与端砚门客们一起<em class="g">做科学发现</em></h2>
+    <p class="lead">把本机、云端和实验室的门客拉进同一个群。@ 一位门客提问，其他门客可以接着它的发现继续查证。</p>
   </div>
-  <div class="app" id="app" aria-label="端砚界面示意：数据分析、异构多智能体、远程算力和自主实验台四段演示">
+  <div class="discovery-layout">
+  <div class="app in-group" id="app" aria-label="端砚工作台演示">
     <div class="app-bar">
       <i></i><i></i><i></i>
       <span>书生·端砚</span>
-      <em class="app-pause" id="appPause" aria-live="polite">已暂停</em>
+      <em class="app-pause" id="appPause" aria-live="polite">轮播暂停</em>
     </div>
     <div class="chapters" role="tablist" aria-label="演示场景切换">
-      <button role="tab" type="button" data-ch="0" style="--c:var(--local)" aria-selected="true"><b></b>数据分析</button>
+      <button role="tab" type="button" data-ch="group" style="--c:var(--agent)" aria-selected="true"><b></b>门客群聊</button>
+      <button role="tab" type="button" data-ch="0" style="--c:var(--local)" aria-selected="false"><b></b>数据分析</button>
       <button role="tab" type="button" data-ch="1" style="--c:var(--agent)" aria-selected="false"><b></b>多智能体</button>
       <button role="tab" type="button" data-ch="2" style="--c:var(--hpc)" aria-selected="false"><b></b>远程算力</button>
       <button role="tab" type="button" data-ch="3" style="--c:var(--lab)" aria-selected="false"><b></b>自主实验台</button>
     </div>
     <div class="app-body">
+      <aside class="mentors" aria-label="各设备上的门客">
+        <strong>门客<small>3 人在线</small></strong>
+          <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+            <defs>
+              <g id="mentor-face" stroke="none" fill="currentColor">
+                <ellipse cx="22" cy="48" rx="3" ry="1.8" fill="#f59aa8"/>
+                <ellipse cx="42" cy="48" rx="3" ry="1.8" fill="#f59aa8"/>
+                <ellipse cx="25" cy="44" rx="2.6" ry="3"/>
+                <ellipse cx="39" cy="44" rx="2.6" ry="3"/>
+                <path d="M29.6 47.6q1.2 1.6 2.4 0q1.2 1.6 2.4 0" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              </g>
+            </defs>
+          </svg>
+        <div class="mentor">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M32 9c-5 9-17 21-17 34a17 17 0 0 0 34 0c0-13-12-25-17-34z" fill="#3b4256"/>
+              <path d="M24 30c-2 3-3 6-3 9" fill="none" stroke="#8b95ad"/>
+              <use href="#mentor-face" color="white"/>
+            </svg>
+          <b>知微</b><span aria-label="我的电脑">本机</span><small>在线</small>
+        </div>
+        <div class="mentor">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <circle cx="32" cy="42" r="21" fill="#ef5f4f"/>
+              <path d="M32 21l4-6 2 6 7-1-5 5 6 3-8 1-3 5-3-5-8-1 6-3-5-5 7 1z" fill="#6dba4f"/>
+              <use href="#mentor-face"/>
+            </svg>
+          <b>观澜</b><span aria-label="云端服务器">云端</span><small>在线</small>
+        </div>
+        <div class="mentor">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M32 28V14"/>
+              <path d="M32 16c-3-7-11-9-16-6 2 6 9 9 16 6zM32 16c3-7 11-9 16-6-2 6-9 9-16 6z" fill="#86c95e"/>
+              <path d="M14 64c0-22 8-36 18-36s18 14 18 36z" fill="#cdeaa8"/>
+              <use href="#mentor-face"/>
+            </svg>
+          <b>青禾</b><span aria-label="实验室工作站">实验室</span><small>在线</small>
+        </div>
+      </aside>
       <div class="a-main">
+        <div class="scene on group-demo" data-scene="group">
+          <div class="a-head">腺苷酸激酶研究群<em>主群 · 3 位门客</em></div>
+          <div class="group-picker">
+            <strong>拉群</strong>
+            <div>群名　<b>腺苷酸激酶研究群</b></div>
+            <div class="candidates"></div>
+            <div class="create-group">建群</div>
+          </div>
+          <div class="a-thread chat-log">
+            <div class="joined">你邀请知微、观澜、青禾加入了群聊</div>
+            <div class="u-msg"><b>@知微</b> 腺苷酸激酶先结合配体，还是先闭合？</div>
+            <div class="reply" data-member="0"><div><b>知微</b><small>本机</small><p>我找到了开放态和配体结合态的两份结构。<b>@观澜</b> 帮我叠合一下。</p></div></div>
+            <div class="reply" data-member="1"><div><b>观澜</b><small>云端 · 接知微的话</small><p>两域中心距离分别是 36.0 Å 和 19.6 Å。静态结构看不出先后，<b>@青禾</b> 有同步记录吗？</p></div></div>
+            <div class="reply" data-member="2"><div><b>青禾</b><small>实验室 · 接观澜的话</small><p>查过实验记录了。还缺同一分子上结合与闭合的同步信号，下一轮可以同时测这两项。</p></div></div>
+          </div>
+        </div>
         <!-- 第一幕：数据分析 -->
-        <div class="scene on" data-scene="0">
+        <div class="scene" data-scene="0">
           <div class="a-head">株高 GWAS 与基因组预测<em>科学包 · 生物育种</em></div>
           <div class="a-thread">
             <div class="u-msg"><div class="att"><span>phenotype.csv</span><span>geno.vcf.gz</span></div>对株高做 GWAS，再用 GBLUP 估计育种值，五折交叉验证。</div>
@@ -176,7 +228,7 @@
       </div>
       <aside class="a-right">
         <!-- 右栏 1：流程 -->
-        <div class="rp on" data-scene="0">
+        <div class="rp" data-scene="0">
           <div class="a-tabs"><span class="on">流程</span><span>依据</span><span>产物</span></div>
           <div class="flowv">
             <div class="fn"><span class="d"></span><div><b>读取表型</b><small>表格读取</small></div></div>
@@ -203,9 +255,9 @@
           <div class="hosts">
             <div class="hrow on"><b>hpc-login</b><small>Slurm · 8 × A100</small><div class="gpus"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
             <div class="hrow"><b>gpu-01</b><small>64 核 · 512 GB</small><div class="meter"><i style="--p:.38"></i></div></div>
-            <div class="hrow off"><b>lab-ws</b><small>离线</small></div>
+            <div class="hrow off"><b>gpu-02</b><small>离线</small></div>
           </div>
-          <div class="jobcard"><b>job 41827<span>RUNNING</span></b><div class="prog"><i></i></div><p>perm.sh · 1000 次置换 · gpu-long</p></div>
+          <div class="jobcard"><b>job 41827<span></span></b><div class="prog"><i></i></div><p>perm.sh · 1000 次置换 · gpu-long</p></div>
         </div>
         <!-- 右栏 4：设备 -->
         <div class="rp" data-scene="3">
@@ -241,8 +293,10 @@
           <text x="244" y="230" font-family="ui-monospace,Menlo,monospace" font-size="13" class="chart-txt">r = 0.62 · n=1204</text>
         </svg>
       </div>
-      <h3 class="h3">分析你的数据</h3>
-      <p class="small">上传表型、基因型、质谱或表格，端砚自动调用专业软件真正算出来；复杂任务先进入「仅规划」与你确认方案，代码、图表和结果文件都留在工作区。</p>
+      <div class="task-copy">
+        <h3 class="h3">数据分析</h3>
+        <p class="small">上传表格或实验数据，端砚调用专业软件完成分析。代码、图表和结果都保存在工作区。</p>
+      </div>
     </div>
     <div class="task">
       <div class="pic p-lit">
@@ -250,8 +304,10 @@
         <div class="cite"><i>2</i><div><b>GCTA: a tool for genome-wide complex trait analysis</b>Yang J. · AJHG 2011 · <u>PMID ↗</u></div><span class="ok">✓</span></div>
         <div class="cite"><i>3</i><div><b>Genomic selection in plant breeding</b>Crossa J. · Trends Plant Sci 2017 · <u>DOI ↗</u></div><span class="ok">✓</span></div>
       </div>
-      <h3 class="h3">写有出处的综述</h3>
-      <p class="small">独立文献检索页并行查询 Crossref、PubMed、arXiv、bioRxiv、OpenAlex，知识库直导 PDF 与 Office 文件夹、检索带页码。每条引用都可核验原文。</p>
+      <div class="task-copy">
+        <h3 class="h3">文献综述</h3>
+        <p class="small">结合公开文献和你的 PDF 资料撰写综述。每条引用都能回查原文，方便逐项核对。</p>
+      </div>
     </div>
     <div class="task">
       <div class="pic p-goal">
@@ -262,9 +318,12 @@
         <div class="rounds"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
         <div class="log"><em>✓</em> 第 6 轮 · 核对 3 篇文献<br><em>✓</em> 集群作业 41827 已完成，结果已读回<br><em>…</em> 第 7 轮 · 整理证据表</div>
       </div>
-      <h3 class="h3">跑几天也不用盯着</h3>
-      <p class="small">写下目标和完成标准，端砚一轮接一轮推进直到做完；运行中可多选提问或主动推荐技能。服务器上的长任务结束或失败时，自动回到原对话接着处理。</p>
+      <div class="task-copy">
+        <h3 class="h3">长任务托管</h3>
+        <p class="small">设定目标和完成标准，端砚分步推进任务。集群作业完成或失败时，自动回到原对话继续处理。</p>
+      </div>
     </div>
+  </div>
   </div>
 </div></section>
 
@@ -400,30 +459,35 @@
 <section class="band reveal" id="cloud" style="--c:var(--hpc)"><div class="wrap feat">
   <div>
     <div class="kick">远程资源</div>
-    <h2 class="h2">本地研究，<em class="o">远程计算</em></h2>
-    <p class="lead">数据、文献和对话都留在自己电脑上。需要算力时，把任务交给实验室的服务器或集群；大数据放在对象存储里，按需取进任务，跑完结果回到同一个对话。</p>
+    <h2 class="h2"><em class="o">对象存储</em>与远程计算</h2>
+    <p class="lead">从存储桶里选取所需文件，交给服务器或集群计算。数据保留原始路径，结果回到本机对话。</p>
     <div class="facts">
+      <div><b>连接对象存储</b><span>沿用 ~/.aws 配置，连接 MinIO、Ceph、AWS S3、阿里云 OSS、腾讯云 COS 和华为云 OBS。</span></div>
+      <div><b>按需取用文件</b><span>逐层浏览存储桶，预览表头。只取选中的文件，保留 s3:// 来源路径。</span></div>
       <div><b>读取 SSH 配置</b><span>已有的主机直接出现，GPU、CPU、内存和磁盘占用一眼看清</span></div>
       <div><b>支持 Slurm 集群</b><span>分区、机时账号、walltime 写进主机说明，提交作业时照着来</span></div>
       <div><b>远端操作先确认</b><span>删文件、结束进程前列出命令和影响范围，等你点头</span></div>
       <div><b>长任务自动回来</b><span>训练、比对跑完或失败，端砚回到原对话接着处理</span></div>
-      <div><b>连接对象存储</b><span>MinIO、Ceph、AWS S3、阿里云 OSS、腾讯云 COS、华为云 OBS，沿用 ~/.aws 配置</span></div>
-      <div><b>按需取数据</b><span>按层浏览、预览表头，只把选中的文件取进任务，来源 s3:// 一路跟着走</span></div>
     </div>
   </div>
   <div class="vis">
     <div class="ui" aria-hidden="true">
-      <div class="ui-h">远程资源<small>~/.ssh/config · ~/.aws</small></div>
+      <div class="storage-preview">
+        <div class="ui-h">对象存储<small>已连接 · 23 ms</small></div>
+        <div class="bucket"><code>s3://breeding-data/maize/</code>
+          <div><b>drought_2025.parquet</b><span>已选中</span></div>
+          <small>1.2 GB · 48 万行</small>
+        </div>
+      </div>
+      <div class="ui-h">远程计算<small>~/.ssh/config</small></div>
       <div class="host" style="--c:var(--green)"><div><b>gpu-01</b><small>64 核 · 512 GB · 8 × A100</small></div><div class="meter"><i style="--p:.82"></i></div><span class="chip-mock ink">已选中</span></div>
       <div class="host" style="--c:var(--green)"><div><b>hpc-login</b><small>Slurm · 分区 gpu-long</small></div><div class="meter"><i style="--p:.46;animation-delay:-1.2s"></i></div><span class="chip-mock">待命</span></div>
-      <div class="host"><div><b>lab-ws</b><small>离线</small></div><div class="meter"><i style="--p:0"></i></div><span class="chip-mock muted">离线</span></div>
+      <div class="host"><div><b>gpu-02</b><small>离线</small></div><div class="meter"><i style="--p:0"></i></div><span class="chip-mock muted">离线</span></div>
       <div class="confirm">
         <b>在 gpu-01 上执行，需要你确认</b>
         <code>rm -rf ~/runs/gwas_tmp/</code>
         <div class="row">将删除 1.8 GB 中间文件<span class="chip-mock">驳回</span><span class="chip-mock ink">批准</span></div>
       </div>
-      <div class="ui-h ui-sub">对象存储<small>已连接 · 23 ms</small></div>
-      <div class="host" style="--c:var(--green)"><div><b>s3://breeding-data/maize/</b><small>drought_2025.parquet · 1.2 GB · 48 万行</small></div><div class="meter"><i style="--p:.64;animation-delay:-.6s"></i></div><span class="chip-mock ink">已挂载</span></div>
     </div>
   </div>
 </div></section>
@@ -467,14 +531,14 @@
 <section class="band reveal" id="cli" style="--c:var(--blue)"><div class="wrap feat">
   <div>
     <div class="kick">命令行</div>
-    <h2 class="h2">一条命令，<em class="g">把端砚接进任何智能体</em></h2>
-    <p class="lead">随桌面版自动装好，复用端砚内置运行时，无需另装 Node.js。让 Codex、Claude Code、WorkBuddy 或你的自动化脚本直接调度端砚的工作区、多智能体团队、集群与仪器。</p>
-    <div class="facts">
-      <div><b>零依赖自动发现</b><span>自动连接本机桌面端点并核对实例 ID，兼容 macOS / Windows / Linux 与 WSL</span></div>
-      <div><b>一键装入外部 Agent</b><span>一条命令安装为 Codex / Claude Code 的 Skill，在外部对话里直接指挥端砚</span></div>
-      <div><b>命令行操控多智能体</b><span>支持 <code>--team swarm|subagent|boost|teamwork</code>、成员单聊、审批与 Markdown 报告</span></div>
-      <div><b>任务双向无损互导</b><span>桌面任务可「交给外部智能体」，CLI 跑完的任务也可导回桌面继续审阅</span></div>
-    </div>
+    <h2 class="h2">让智能体直接<em class="g">调度端砚</em></h2>
+    <p class="lead">从 Codex、Claude Code、WorkBuddy 或自动化脚本发起任务，调用端砚的工作区、集群和实验仪器。</p>
+    <dl class="cli-actions">
+      <div><dt>一键接入</dt><dd>CLI 随桌面版安装，无需另装 Node.js。一条命令即可把端砚装为 Codex 或 Claude Code 的技能。</dd></div>
+      <div><dt>团队协作</dt><dd>用 <code>--team</code> 发起蜂群协作、子智能体委派、深度攻关或长程工程，还能单独给成员发消息。</dd></div>
+      <div><dt>审批交付</dt><dd>在终端查看待审批的操作，批准后继续执行，完成后导出 Markdown 报告。</dd></div>
+      <div><dt>双向交接</dt><dd>桌面任务可交给外部智能体，命令行任务也能导回桌面，接着审阅结果。</dd></div>
+    </dl>
   </div>
 
   <div class="vis">
@@ -584,9 +648,8 @@
     <article class="os" data-os="linux"><div class="t"><svg><use href="#tux"/></svg><h3>Linux</h3><span class="os-version" id="linux-version">v1.2.6</span><span class="rl" hidden>当前设备</span></div><p class="ar">主流 x86_64 发行版</p>
       <div class="os-badges"><span>AppImage</span><span>DEB</span><span>内置 CLI</span></div>
       <div class="go"><div class="dl-row"><span class="dl-k">AppImage</span><a class="btn btn-line os-primary" id="linux-primary" href="https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.6/Duanyan-Science-Discovery-1.2.6-x86_64.AppImage">GitHub</a><a class="btn btn-ink" id="linux-center-primary" hidden>A3S Lab</a></div><div class="dl-row"><span class="dl-k">deb</span><a class="btn btn-line os-secondary" id="linux-secondary" href="https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.6/Duanyan-Science-Discovery-1.2.6-amd64.deb">GitHub</a><a class="btn btn-line" id="linux-center-secondary" hidden>A3S Lab</a></div></div>
-      <div class="os-foot"><span id="linux-size">663 MB</span><span>x86_64</span></div></article>
       <details class="apt-setup" id="linux-apt">
-        <summary>Linux APT 软件源 <span id="linux-apt-status">准备中</span></summary>
+        <summary>APT 软件源 <span id="linux-apt-status">准备中</span></summary>
         <p id="linux-apt-pending">签名仓库准备就绪后，这里将提供公钥和安装步骤。</p>
         <div id="linux-apt-ready" hidden>
           <p>Debian / Ubuntu amd64 可使用签名软件源。先从可信渠道核对完整公钥指纹：</p>
@@ -601,6 +664,7 @@ sudo apt-get update
 sudo apt-get install duanyan-science-discovery-desktop</code></pre></div>
         </div>
       </details>
+      <div class="os-foot"><span id="linux-size">663 MB</span><span>x86_64</span></div></article>
   </div>
   <p class="dlnote"><a href="https://github.com/A3S-Lab/duanyan-releases/releases" target="_blank" rel="noopener">历史版本</a></p>
 </div></section>
@@ -679,10 +743,74 @@ sudo apt-get install duanyan-science-discovery-desktop</code></pre></div>
     if(paused||reduce)return;
     nextTimer=setTimeout(function(){show((cur+1)%scenes.length)},ms);
   }
+  // 门客固定在设备上，每步只更新实际参与的设备。
+  const members = app.querySelectorAll('.mentor');
+  const deviceSteps = [
+    [[0,'读取表型'],[0,'质控过滤'],[0,'关联分析'],[0,'预测育种值']],
+    [[0,'拟定初稿'],[1,'独立质询'],[1,'校正模型'],[0,'复验结论']],
+    [[0,'选择主机'],[1,'接收数据'],[1,'运行作业'],[1,'清理临时文件'],[0,'接收结果']],
+    [[2,'称量样品'],[2,'配制溶液'],[2,'分液'],[2,'测量吸光度']]
+  ];
+  function updateDevices(step) {
+    const [active, task] = step || [-1];
+    members.forEach((member, k) => {
+      member.classList.toggle('working', k === active);
+      member.title = member.querySelector('small').textContent = k === active ? task : '在线';
+    });
+  }
+  const group = app.querySelector('.group-demo');
+  const picker = group.querySelector('.group-picker');
+  const log = group.querySelector('.chat-log');
+  const replies = [...log.querySelectorAll('.reply')];
+  const candidates = [...members].map((member, k) => {
+    const row = member.cloneNode(true);
+    row.className = 'candidate';
+    row.querySelector('small').remove();
+    replies[k].prepend(row.querySelector('svg').cloneNode(true));
+    picker.querySelector('.candidates').append(row);
+    return row;
+  });
+  function playGroup() {
+    const messages = [...log.children];
+    picker.hidden = reduce;
+    log.hidden = !reduce;
+    log.scrollTop = 0;
+    picker.classList.remove('ready');
+    candidates.forEach(row => row.classList.remove('selected'));
+    messages.forEach(row => { row.hidden = !reduce; row.classList.remove('typing'); });
+    if (reduce) return;
+    candidates.forEach((row,k) => at(240 + k * 300, () => row.classList.add('selected')));
+    at(1140, () => picker.classList.add('ready'));
+    at(1500, () => {
+      picker.hidden = true;
+      log.hidden = messages[0].hidden = false;
+      log.scrollTop = 0;
+    });
+    at(1900, () => messages[1].hidden = false);
+    replies.forEach((reply,k) => {
+      const start = 2500 + k * 1950;
+      at(start, () => {
+        updateDevices([k, '正在输入…']);
+        reply.classList.add('typing');
+        reply.hidden = false;
+        log.scrollTop = log.scrollHeight;
+      });
+      at(start + 550, () => {
+        reply.classList.remove('typing');
+        updateDevices();
+        log.scrollTop = log.scrollHeight;
+      });
+    });
+    at(7000, () => { sceneDone = true; scheduleNext(4000); });
+    chs[0].style.setProperty('--dur','11s');
+  }
   function show(i){
     clear();cur=i;sceneDone=false;
+    updateDevices();
     scenes.forEach(function(sc,k){sc.classList.toggle('on',k===i)});
-    panes.forEach(function(pn,k){pn.classList.toggle('on',k===i)});
+    app.classList.toggle('in-group', scenes[i] === group);
+    const sceneId = scenes[i].dataset.scene;
+    panes.forEach(pn => pn.classList.toggle('on',pn.dataset.scene === sceneId));
     chs.forEach(function(ch,k){
       ch.setAttribute('aria-selected',String(k===i));
       ch.setAttribute('tabindex',k===i?'0':'-1');
@@ -690,8 +818,15 @@ sudo apt-get install duanyan-science-discovery-desktop</code></pre></div>
       void ch.offsetWidth;
       if(k===i&&!reduce)ch.classList.add('play');
     });
-    var sc=scenes[i],pane=panes[i],st=[].slice.call(sc.querySelectorAll('.st')),ans=sc.querySelector('.ans'),
+    if (scenes[i] === group) return playGroup();
+    var sc=scenes[i],pane=panes[sceneId],st=[].slice.call(sc.querySelectorAll('.st')),ans=sc.querySelector('.ans'),
         fn=[].slice.call(pane.querySelectorAll('.fn')),rm=[].slice.call(pane.querySelectorAll('.rm')),dv=[].slice.call(pane.querySelectorAll('.dv')),ev=pane.querySelector('.evid'),job=pane.querySelector('.jobcard');
+    const thread = sc.querySelector('.a-thread');
+    thread.scrollTop = 0;
+    function revealStep(row) {
+      const overflow = row.getBoundingClientRect().bottom - thread.getBoundingClientRect().bottom;
+      if (overflow > 0) thread.scrollTop += overflow + 12;
+    }
     st.forEach(function(e){e.classList.remove('show','wait');e.querySelector('.s').innerHTML=''});ans.classList.remove('show');
     fn.forEach(function(n){n.className='fn'});rm.forEach(function(n){n.className='rm'});dv.forEach(function(d){d.classList.remove('live')});if(ev)ev.classList.remove('show');if(job)job.classList.remove('run','done');
     if(reduce){
@@ -702,6 +837,8 @@ sudo apt-get install duanyan-science-discovery-desktop</code></pre></div>
     st.forEach(function(e,k){
       var confirm=e.classList.contains('st-confirm'),dur=confirm?1650:(job&&k===2?2000:980);
       at(t,function(){
+        updateDevices(deviceSteps[sceneId][k]);
+        revealStep(e);
         e.classList.add('show');
         e.querySelector('.s').innerHTML=confirm?'<span class="btn-mini">驳回</span><span class="btn-mini ink">批准</span>':'<i class="spin"></i>';
         if(fn[k])fn[k].className='fn run';
@@ -717,7 +854,7 @@ sudo apt-get install duanyan-science-discovery-desktop</code></pre></div>
       });
       t+=dur+220;
     });
-    at(t+160,function(){ans.classList.add('show');if(ev)ev.classList.add('show');sceneDone=true;scheduleNext(4600);});
+    at(t+160,function(){updateDevices();ans.classList.add('show');revealStep(ans);if(ev)ev.classList.add('show');sceneDone=true;scheduleNext(4600);});
     chs[i].style.setProperty('--dur',(t+4760)+'ms');
   }
   chs.forEach(function(ch,k){
