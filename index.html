@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://raw.githubusercontent.com/A3S-Lab/duanyan-releases/main/.github/homepage.png">
 <link rel="icon" href="mark.svg?v=20261201d" type="image/svg+xml">
 <link rel="preconnect" href="https://api.github.com" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261218-film">
+<link rel="stylesheet" href="styles.css?v=20261218-inline">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"端砚 · Science Discovery","applicationCategory":"ScienceApplication","operatingSystem":"macOS, Windows, Linux","description":"聚合五大执行引擎与异构多智能体协作，连接本地数据、远程算力、实验设备与命令行，让每个科学结论都有据可查。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"url":"https://a3s-lab.github.io/duanyan-releases/"}
 </script>
@@ -57,10 +57,6 @@
   <div class="hero-text">
   <h1 class="h1 h1-logo"><img src="wordmark.svg?v=20261201d" alt="书生·端砚"><sup class="beta">Beta</sup></h1>
   <p class="lead">懂科研的 AI 伙伴。聚合五大执行引擎与异构多智能体协作，贯通本地数据、远程集群、实验仪器与命令行，让每个科学发现都有据可查。</p>
-  <a class="film-link" href="assets/film/duanyan-full.mp4" aria-haspopup="dialog" aria-controls="film">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="currentColor"/><path d="M10 7.7v8.6l7-4.3z" fill="var(--bg)"/></svg>
-    观看宣传片 <time datetime="PT1M56S">01:56</time>
-  </a>
   <div class="acts">
     <a class="btn btn-ink" id="primary" href="#download"><svg><use href="#dl"/></svg><span id="primary-label">下载端砚</span></a>
     <a class="btn btn-sand" href="https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/" target="_blank" rel="noopener">在线体验</a>
@@ -74,6 +70,25 @@
   <p class="avail">支持 macOS、Windows 和 Linux。<a href="#download">查看全部安装包</a></p>
   </div>
 
+  <div class="film" id="film">
+    <video controls playsinline preload="none" src="assets/film/duanyan-full.mp4" poster="assets/film/compute.jpg"
+           aria-label="书生·端砚·前沿版宣传片，协作探索篇完整版">
+      <track kind="captions" srclang="zh" label="中文" src="assets/film/duanyan.zh.vtt">
+      <a href="assets/film/duanyan-full.mp4">观看宣传片</a>
+    </video>
+    <button class="film-play" type="button" hidden aria-label="播放宣传片，协作探索篇，1 分 56 秒">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 6.8a1.5 1.5 0 0 1 2.3-1.3l15 9.2a1.5 1.5 0 0 1 0 2.6l-15 9.2a1.5 1.5 0 0 1-2.3-1.3Z"/></svg>
+      <span>观看宣传片</span><time datetime="PT1M56S">01:56</time>
+    </button>
+  </div>
+</section>
+
+<!-- 能接手的事 -->
+<section class="band white reveal"><div class="wrap">
+  <div class="center">
+    <h2 class="h2">与端砚一起<em class="g">做科学发现</em></h2>
+    <p class="lead">从处理数据、查阅文献到跑完几天的计算，说清楚研究问题，端砚先拟计划，拿不准时先问你，然后一直做到交付。</p>
+  </div>
   <div class="app" id="app" aria-label="端砚界面示意：数据分析、异构多智能体、远程算力和自主实验台四段演示">
     <div class="app-bar">
       <i></i><i></i><i></i>
@@ -205,14 +220,6 @@
         </div>
       </aside>
     </div>
-  </div>
-</section>
-
-<!-- 能接手的事 -->
-<section class="band white reveal"><div class="wrap">
-  <div class="center">
-    <h2 class="h2">与端砚一起<em class="g">做科学发现</em></h2>
-    <p class="lead">从处理数据、查阅文献到跑完几天的计算，说清楚研究问题，端砚先拟计划，拿不准时先问你，然后一直做到交付。</p>
   </div>
   <div class="tasks">
     <div class="task">
@@ -617,36 +624,24 @@ sudo apt-get install duanyan-science-discovery-desktop</code></pre></div>
   <div class="r"><a href="manual.html">用户手册</a><a href="https://github.com/A3S-Lab/duanyan-releases/releases">GitHub Releases</a></div>
 </div></footer>
 
-<dialog class="film" id="film" aria-labelledby="film-title">
-  <div class="film-bar">
-    <h2 id="film-title">书生·端砚·前沿版 <span>协作探索篇</span></h2>
-    <button type="button" aria-label="关闭宣传片" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ico" d="m6 6 12 12M18 6 6 18"/></svg></button>
-  </div>
-  <video controls playsinline preload="none" aria-labelledby="film-title">
-    <track kind="captions" srclang="zh" label="中文" src="assets/film/duanyan.zh.vtt">
-  </video>
-</dialog>
 <script>
 (function(){
-  const link = document.querySelector('.film-link');
-  const dialog = document.getElementById('film');
-  const video = dialog.querySelector('video');
-  if (!dialog.showModal || !video.canPlayType('video/mp4')) return;
-  link.addEventListener('click', function(event){
-    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
-    dialog.showModal();
-    if (!video.src) {
-      video.poster = 'assets/film/cover.jpg';
-      video.src = link.href;
-    }
-    if (video.ended) video.currentTime = 0;
-    // Native controls remain available when autoplay is restricted.
-    video.play().catch(function(){});
+  const video = document.querySelector('#film video');
+  const play = document.querySelector('.film-play');
+  video.controls = false;
+  play.hidden = false;
+  play.addEventListener('click', function(){
+    play.hidden = true;
+    video.controls = true;
+    video.focus({preventScroll:true});
+    video.play().catch(function(){
+      // Keep native controls available for playback or retry.
+      if (video.error) {
+        play.hidden = false;
+        video.load();
+      }
+    });
   });
-  dialog.querySelector('button').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
-  dialog.addEventListener('close', () => video.pause());
 })();
 </script>
 <script src="milestones.js?v=20261201d"></script>
@@ -674,7 +669,7 @@ sudo apt-get install duanyan-science-discovery-desktop</code></pre></div>
     s+='<circle cx="'+x.toFixed(1)+'" cy="'+(114-y*11).toFixed(1)+'" r="'+(y>6.2?'2.4':'1.8')+'" fill="'+(y>6.2?'#0051A3':(c2%2?'#9bc5ee':'#0169CC'))+'"/>';}
   if(m)m.innerHTML=s+'<line x1="0" x2="600" y1="46" y2="46" stroke="#0051A3" stroke-opacity=".55" stroke-dasharray="4 4" stroke-width="1"/>';
 
-  // 3. 首屏窗口：四幕依次播放，悬停/聚焦自动暂停，键盘左右可切
+  // 3. 工作台进入视野后再开始演示，悬停暂停轮播，键盘左右切换
   var app=document.getElementById('app'),scenes=[].slice.call(app.querySelectorAll('.scene')),panes=[].slice.call(app.querySelectorAll('.rp')),
       chs=[].slice.call(app.querySelectorAll('.chapters button')),pauseEl=document.getElementById('appPause'),timers=[],cur=0,paused=false,nextTimer=null,sceneDone=false;
   function at(ms,fn){timers.push(setTimeout(fn,ms))}
@@ -745,7 +740,14 @@ sudo apt-get install duanyan-science-discovery-desktop</code></pre></div>
   }
   app.addEventListener('mouseenter',function(){setPaused(true)});
   app.addEventListener('mouseleave',function(){setPaused(false)});
-  show(0);
+  if (!reduce && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function(entries){
+      if (entries[0].intersectionRatio >= 0.12) show(cur);
+      else clear();
+    }, {threshold:0.12}).observe(app);
+  } else {
+    show(0);
+  }
 
   // 4. 异构多智能体：五个引擎节点常驻，切换模式时只平移到新编排位置；连线是两端引擎色的渐变轨道，
   //    光束用 offset-path 沿轨道流动；时间线驱动节点状态、阶段高亮与一句话字幕。窄舞台时整体转置为纵向。
