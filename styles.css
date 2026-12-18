@@ -619,6 +619,21 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--green)}
   mask-image:linear-gradient(to bottom,transparent,#000 14%,#000 80%,transparent);
 }
 .hero-text{min-width:0}
+.film-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:12px;color:var(--green);font-size:16px;font-weight:600}
+.film-link svg{width:23px;height:23px}
+.film-link time{font:500 13px var(--mono);color:var(--ink2);margin-left:2px}
+.film-link:hover{text-decoration:underline;text-underline-offset:4px}
+.hero .film-link + .acts{margin-top:16px}
+html:has(.film[open]){overflow:hidden!important}
+.film{width:min(1104px,94vw,calc((100dvh - 84px)*16/9));max-width:none;max-height:none;padding:0;border:0;border-radius:14px;background:#080e1b;color:white;box-shadow:0 24px 100px #0006;overflow:hidden}
+.film::backdrop{background:rgba(3,10,26,.78);backdrop-filter:blur(6px)}
+.film-bar{display:flex;align-items:center;justify-content:space-between;padding:6px 8px 6px 18px}
+.film-bar h2{font-size:clamp(14px,1.4vw,17px);font-weight:600}
+.film-bar h2 span{font-size:.88em;font-weight:400;color:#bcc9dd;margin-left:8px}
+.film-bar button{display:grid;place-items:center;width:44px;height:44px;cursor:pointer;border:0;border-radius:50%;background:none;color:inherit;outline-offset:-4px}
+.film-bar button:hover{background:#ffffff1f}
+.film-bar svg{width:24px;height:24px}
+.film video{display:block;width:100%;aspect-ratio:16/9;background:#000}
 .h1-logo{margin-top:22px;position:relative;width:min(100% - 44px,440px)}
 .brand{position:relative}
 .beta{position:absolute;top:-.2em;left:100%;margin-left:-2px;color:var(--green);font:600 10px/1 var(--mono);letter-spacing:.04em}

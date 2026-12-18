@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://raw.githubusercontent.com/A3S-Lab/duanyan-releases/main/.github/homepage.png">
 <link rel="icon" href="mark.svg?v=20261201d" type="image/svg+xml">
 <link rel="preconnect" href="https://api.github.com" crossorigin>
-<link rel="stylesheet" href="styles.css?v=20261201f">
+<link rel="stylesheet" href="styles.css?v=20261218-film">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"端砚 · Science Discovery","applicationCategory":"ScienceApplication","operatingSystem":"macOS, Windows, Linux","description":"聚合五大执行引擎与异构多智能体协作，连接本地数据、远程算力、实验设备与命令行，让每个科学结论都有据可查。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"},"url":"https://a3s-lab.github.io/duanyan-releases/"}
 </script>
@@ -57,6 +57,10 @@
   <div class="hero-text">
   <h1 class="h1 h1-logo"><img src="wordmark.svg?v=20261201d" alt="书生·端砚"><sup class="beta">Beta</sup></h1>
   <p class="lead">懂科研的 AI 伙伴。聚合五大执行引擎与异构多智能体协作，贯通本地数据、远程集群、实验仪器与命令行，让每个科学发现都有据可查。</p>
+  <a class="film-link" href="assets/film/duanyan-full.mp4" aria-haspopup="dialog" aria-controls="film">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="currentColor"/><path d="M10 7.7v8.6l7-4.3z" fill="var(--bg)"/></svg>
+    观看宣传片 <time datetime="PT1M56S">01:56</time>
+  </a>
   <div class="acts">
     <a class="btn btn-ink" id="primary" href="#download"><svg><use href="#dl"/></svg><span id="primary-label">下载端砚</span></a>
     <a class="btn btn-sand" href="https://a3s-lab.discovery.intern-ai.org.cn/apps/science-discovery/" target="_blank" rel="noopener">在线体验</a>
@@ -613,6 +617,38 @@ sudo apt-get install duanyan-science-discovery-desktop</code></pre></div>
   <div class="r"><a href="manual.html">用户手册</a><a href="https://github.com/A3S-Lab/duanyan-releases/releases">GitHub Releases</a></div>
 </div></footer>
 
+<dialog class="film" id="film" aria-labelledby="film-title">
+  <div class="film-bar">
+    <h2 id="film-title">书生·端砚·前沿版 <span>协作探索篇</span></h2>
+    <button type="button" aria-label="关闭宣传片" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ico" d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </div>
+  <video controls playsinline preload="none" aria-labelledby="film-title">
+    <track kind="captions" srclang="zh" label="中文" src="assets/film/duanyan.zh.vtt">
+  </video>
+</dialog>
+<script>
+(function(){
+  const link = document.querySelector('.film-link');
+  const dialog = document.getElementById('film');
+  const video = dialog.querySelector('video');
+  if (!dialog.showModal || !video.canPlayType('video/mp4')) return;
+  link.addEventListener('click', function(event){
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    dialog.showModal();
+    if (!video.src) {
+      video.poster = 'assets/film/cover.jpg';
+      video.src = link.href;
+    }
+    if (video.ended) video.currentTime = 0;
+    // Native controls remain available when autoplay is restricted.
+    video.play().catch(function(){});
+  });
+  dialog.querySelector('button').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
+  dialog.addEventListener('close', () => video.pause());
+})();
+</script>
 <script src="milestones.js?v=20261201d"></script>
 <script src="releases.js?v=20261105a"></script>
 <script src="apt.js?v=20261103"></script>
