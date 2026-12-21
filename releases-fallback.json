@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:38:20.134Z",
+  "generated_at": "2026-12-21T13:39:17.639Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -100,6 +100,24 @@
           "size": 125251661,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.9/breeding-tools-linux-x86_64-1.1.15.tar.gz",
           "digest": "sha256:795983410771e0e8eca6af83d03dbca5ad3f072c8cbfb8333f1064fa25afac82"
+        },
+        {
+          "name": "codex-runtime-linux-x86_64-1.2.6.tar.gz",
+          "size": 161328574,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.9/codex-runtime-linux-x86_64-1.2.6.tar.gz",
+          "digest": "sha256:1725b97bdd6005dee06b236d6bb0f5fb9a75ec8a2cd479a618efe7e60b8b8c21"
+        },
+        {
+          "name": "pi-runtime-linux-x86_64-1.1.15.tar.gz",
+          "size": 33643643,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.9/pi-runtime-linux-x86_64-1.1.15.tar.gz",
+          "digest": "sha256:4699c13ad37c38dcb5982fd753044b382fa4e09af1a1322d8b755aa517a88589"
+        },
+        {
+          "name": "aster-runtime-linux-x86_64-9.3.4.tar.gz",
+          "size": 53245034,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.9/aster-runtime-linux-x86_64-9.3.4.tar.gz",
+          "digest": "sha256:4ad68abbcd7d82b6b0135cffd9e4c47505aaea128ff5e36bdb03c9e9cd0d537a"
         }
       ]
     },
