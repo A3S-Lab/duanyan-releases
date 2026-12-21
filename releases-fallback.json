@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:25:28.030Z",
+  "generated_at": "2026-12-21T15:27:44.611Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -46,12 +46,6 @@
           "size": 110687074,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.9/dsh-runtime-windows-x86_64-0.2.2-rc.1.tar.gz",
           "digest": "sha256:8c61441431fcdb99555676b4a02382e01959f9ff068955336aae12f390beb6cb"
-        },
-        {
-          "name": "Duanyan-Science-Discovery-1.2.9-amd64.deb",
-          "size": 533428732,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.9/Duanyan-Science-Discovery-1.2.9-amd64.deb",
-          "digest": "sha256:ab091d4034e11f59b1cfd3cdae8bb72eeecf3c9e1f06dba9e7b05acadba550f4"
         },
         {
           "name": "breeding-tools-linux-x86_64-1.1.15.tar.gz",
@@ -130,6 +124,12 @@
           "size": 173402,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.9/release-notes.json",
           "digest": "sha256:b51f0b97a523ac2ca6d21183a2fb5cfdd823accea13701215964726e80bfc849"
+        },
+        {
+          "name": "Duanyan-Science-Discovery-1.2.9-x86_64.AppImage",
+          "size": 691682841,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.9/Duanyan-Science-Discovery-1.2.9-x86_64.AppImage",
+          "digest": "sha256:18e530af318f62f7a2250279e1c4e72277eca80095a1445021bc6a1638a12d54"
         }
       ]
     },
