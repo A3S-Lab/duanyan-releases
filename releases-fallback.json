@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:11:08.863Z",
+  "generated_at": "2026-12-22T17:12:43.862Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -11,12 +11,6 @@
       "draft": false,
       "prerelease": false,
       "assets": [
-        {
-          "name": "Duanyan-Science-Discovery-Portable-1.2.10-x64.exe",
-          "size": 417173916,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.10/Duanyan-Science-Discovery-Portable-1.2.10-x64.exe",
-          "digest": "sha256:96e4ebccd5caf7e1e0bf2fe93d2a764153020e51e597ac558d2bf4e64a79aa31"
-        },
         {
           "name": "Duanyan-Science-Discovery-Setup-1.2.10-x64.exe.blockmap",
           "size": 435502,
@@ -130,6 +124,12 @@
           "size": 41926,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.10/Duanyan-Online-Setup-1.2.10.exe",
           "digest": "sha256:1aafe9b3581e8e7d092c50a03fd1bd4b8fa712719189123d43109a1fbef04981"
+        },
+        {
+          "name": "Duanyan-Science-Discovery-Setup-1.2.10-x64.exe",
+          "size": 417398012,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.10/Duanyan-Science-Discovery-Setup-1.2.10-x64.exe",
+          "digest": "sha256:c6bb2578317bd6efbb3efa160043951ef24ab8d8bef3637904fcd2c4f0c61b65"
         }
       ]
     },
