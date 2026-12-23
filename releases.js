@@ -109,7 +109,8 @@
           platforms.windows = {
             release: release,
             primary: setup,
-            online: findAsset(release, /^Duanyan-Online-Setup-\d+\.\d+\.\d+\.exe$/i),
+            online: findAsset(release, /^Duanyan-Online-Setup\.exe$/i)
+              || findAsset(release, /^Duanyan-Online-Setup-\d+\.\d+\.\d+\.exe$/i),
             secondary: findAsset(release, /-Portable-.*-x64\.exe$/i)
           };
         }
@@ -193,13 +194,20 @@
       card.classList.add("unavailable");
       setText(os + "-version", "暂无安装包");
       if (primary) {
+        primary.hidden = false;
         primary.href = "https://github.com/" + REPO + "/releases";
         primary.textContent = "查看可用版本";
       }
-      if (secondary) secondary.hidden = true;
+      if (secondary) {
+        secondary.hidden = true;
+        secondary.removeAttribute("href");
+      }
       centerLink(centerPrimary, null); centerLink(centerSecondary, null);
       centerLink(onlineCenter, null);
-      if (onlineGithub) onlineGithub.hidden = true;
+      if (onlineGithub) {
+        onlineGithub.hidden = true;
+        onlineGithub.removeAttribute("href");
+      }
       setText(os + "-size", "等待下一次发布");
       hideEmptyRows(card);
       return;
@@ -275,12 +283,9 @@
     var primary = byId("primary");
     if (primary) {
       if (recommendation) {
-        var online = recommendation.online;
-        var safeCenter = online && /^[A-Za-z0-9._-]+$/.test(online.name) && online.centerUrl === CENTER_BASE + online.name;
         var mainAsset = recommendation.primary;
-        var mainCenter = mainAsset && mainAsset.centerUrl === CENTER_BASE + mainAsset.name;
-        primary.href = online ? (safeCenter ? online.centerUrl : online.url || latest.url)
-          : (mainCenter ? mainAsset.centerUrl : mainAsset.url || latest.url);
+        var mainCenter = mainAsset && /^[A-Za-z0-9._-]+$/.test(mainAsset.name) && mainAsset.centerUrl === CENTER_BASE + mainAsset.name;
+        primary.href = mainCenter ? mainAsset.centerUrl : mainAsset.url || latest.url;
         setText("primary-label", "下载 " + ({ mac: "macOS", windows: "Windows", linux: "Linux" }[selectedOS]) + " 版 · " + recommendation.release.version);
         var card = document.querySelector('[data-os="' + selectedOS + '"]');
         if (card) {
@@ -374,7 +379,7 @@
     var rows = Object.create(null), updated = [];
     function row(version, date) {
       if (!rows[version]) {
-        var note = Array.isArray(notes) && notes.find(function (item) { return item.version === version; });
+        var note = Array.isArray(notes) && notes.find(function (item) { return item && item.version === version; });
         rows[version] = { tag: "v" + version, version: version, name: "端砚 " + version,
           publishedAt: date || (note && note.date) || "", url: CENTER_BASE + "release-notes.json",
           body: note && note.summary || "查看中心更新源。", centerOnly: true, assets: [] };
@@ -401,7 +406,8 @@
           updated.push("windows");
           add(target, setup, byName[setup], "windows");
           add(target, "Duanyan-Science-Discovery-Portable-" + version + "-x64.exe", null, "windows");
-          add(target, "Duanyan-Online-Setup-" + version + ".exe", null, "windows");
+          add(target, "Duanyan-Online-Setup.exe", null, "windows")
+            || add(target, "Duanyan-Online-Setup-" + version + ".exe", null, "windows");
         }
       } else if (index === 2) {
         var image = "Duanyan-Science-Discovery-" + version + "-x86_64.AppImage";
