@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:57:01.535Z",
+  "generated_at": "2026-12-25T09:58:34.444Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
     {
@@ -90,24 +90,6 @@
           "digest": "sha256:214649753cb2c9c507ac774206328d93ed29c744a246f32a7250e5c89b209ea4"
         },
         {
-          "name": "Duanyan-Science-Discovery-Setup-1.3.1-x64.exe.blockmap",
-          "size": 453461,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.1/Duanyan-Science-Discovery-Setup-1.3.1-x64.exe.blockmap",
-          "digest": "sha256:0c3232396a2b549a28fddea3f23fc9a895e05fbf91117a82c40eaa9dac1cbb5a"
-        },
-        {
-          "name": "release-notes.json",
-          "size": 195938,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.1/release-notes.json",
-          "digest": "sha256:4c95d520cb373050410c42742d1341b2f7989b42cb5ae24028922aa578d0fed5"
-        },
-        {
-          "name": "Duanyan-Science-Discovery-1.3.1-x86_64.AppImage",
-          "size": 705992374,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.1/Duanyan-Science-Discovery-1.3.1-x86_64.AppImage",
-          "digest": "sha256:30fac3ecd8c52cb14e76c8dd8eb483e5bb7a50eba362e8b1e1894b587ec08120"
-        },
-        {
           "name": "Duanyan-Science-Discovery-1.3.1-amd64.deb",
           "size": 545668860,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.1/Duanyan-Science-Discovery-1.3.1-amd64.deb",
@@ -130,6 +112,24 @@
           "size": 435090686,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.1/Duanyan-Science-Discovery-Setup-1.3.1-x64.exe",
           "digest": "sha256:a7bf92aefa3406c3b92e0258e9487ef0171eea8f7d5ebddf318418a517917760"
+        },
+        {
+          "name": "Duanyan-Science-Discovery-Portable-1.3.1-x64.exe",
+          "size": 434907168,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.1/Duanyan-Science-Discovery-Portable-1.3.1-x64.exe",
+          "digest": "sha256:08ddf1542e57c6f6eb836165e3b101b789ec3b905162ee911f2d472ee4739d1f"
+        },
+        {
+          "name": "Duanyan-Science-Discovery-Setup-1.3.1-x64.exe.blockmap",
+          "size": 453559,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.1/Duanyan-Science-Discovery-Setup-1.3.1-x64.exe.blockmap",
+          "digest": "sha256:42e848202dfc28b9774c44ba89d31d853952cd726533df8db1a25a26cb660ecc"
+        },
+        {
+          "name": "release-notes.json",
+          "size": 199318,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.1/release-notes.json",
+          "digest": "sha256:6fb3ec98ce2de8050a61596ffd579930096b4f97b2b603a5f41f96fb455fb9db"
         }
       ]
     },
