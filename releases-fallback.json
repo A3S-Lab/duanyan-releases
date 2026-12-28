@@ -1,90 +1,7 @@
 {
-  "generated_at": "2026-12-28T10:03:50.930Z",
+  "generated_at": "2026-12-28T10:04:21.891Z",
   "source": "https://api.github.com/repos/A3S-Lab/duanyan-releases/releases?per_page=12",
   "releases": [
-    {
-      "tag_name": "v1.3.7",
-      "name": "端砚· Science Discovery 1.3.7",
-      "published_at": "2026-12-28T06:51:14Z",
-      "html_url": "https://github.com/A3S-Lab/duanyan-releases/releases/tag/v1.3.7",
-      "body": "新增 ChemLab 2.0 全栈化学实验室与物质世界仿真；升级电脑操控回读核验与用户接管、Chronos 质谱工作站防冲突、Windows 终端 UTF-8 加固，并合入双层自进化台与评测追踪。\n\n**🧪 全栈化学实验室**\n\n自主实验台新增 ChemLab 2.0 外部仿真桥接，支持按任务隔离的多仪器化学合成与表征。\n\n- 侧栏「自主实验台」支持一键安装并拉取 12 台核心仪器合约，开箱运行 L1–L5 任务与阿司匹林全合成\n- 支持机器人搬运倾倒、自然单位编译层控制、仪器实体前面板操作与显示屏 PNG 截图自动归档\n- 交卷封存后自动生成回执链、ELN 审计报告、确定性回放脚本与官方校验得分\n\n上游仪器合约与实验数据采用非商业许可（CC BY-NC 4.0），须在界面确认后按需安装。\n\n**🖥️ 电脑操控与接管**\n\n桌面操控强化窗口变化监测、操作后精确回读核验与人工随时接管体验。\n\n- 仅当目标窗口稳定且控件回读一致时确认执行完成，降低误点与界面延迟错位\n- 执行期间可随时暂停并由用户接管窗口操作，完成后无缝恢复任务继续推进\n\n**🔬 质谱工作站防冲突**\n\n增强 Windows 远程 Chronos 质谱工作站状态探测与多批次并发保护。\n\n- 新增实时状态探针，在提交或修改序列前核对当前已载入序列与未保存改动\n- 自动拦截跨批次占用冲突，并修复 Windows 远程输出中文路径与文本解码乱码\n\n**🪟 终端编码加固**\n\n彻底修复 Windows 终端与脚本执行中的中文和符号乱码，并加固技能参考读取。\n\n- Windows 内置 PowerShell 与 Python 启动器默认统一 UTF-8 编码，不再出现中文问号或乱码\n- 智能体读取技能参考文档与长路径状态文件更稳，自动去除 UTF-8 BOM 头\n\n**📈 自进化与评测追踪**\n\n完整合入网页端双层自进化台、进化历程与标准评测批次追踪能力。\n\n- 管理员可从账号菜单进入自进化台，按版本与领域对照进化历程和回流反馈\n- 标准评测按结果更新时间排序，支持展开对比同队列不同模型与版本表现\n\nWindows x64：Setup 为安装版（支持应用内更新），Portable 为便携版，Online-Setup 为在线安装器。\n\nPython 和 Java 随包提供，执行引擎及育种工具可按需下载；科学依赖安装保留证书校验。",
-      "draft": false,
-      "prerelease": false,
-      "assets": [
-        {
-          "name": "aster-runtime-windows-x86_64-9.3.4.tar.gz",
-          "size": 51952964,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.7/aster-runtime-windows-x86_64-9.3.4.tar.gz",
-          "digest": "sha256:b19e6a73460f7bd581add5e387c17010ac7fbfd6e721bc05df46555207d4ad04"
-        },
-        {
-          "name": "breeding-tools-windows-x86_64-1.1.15.tar.gz",
-          "size": 106162724,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.7/breeding-tools-windows-x86_64-1.1.15.tar.gz",
-          "digest": "sha256:f7b801b5cc719f6e9389d23c5408db1554e312fd89c3dd6292f2b9539cf6b67b"
-        },
-        {
-          "name": "claude-runtime-windows-x86_64-2.1.318.tar.gz",
-          "size": 156534612,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.7/claude-runtime-windows-x86_64-2.1.318.tar.gz",
-          "digest": "sha256:f44f7c18e61cead529a07e9cff43774f78fed4372b297d6d43fa486a7dc70067"
-        },
-        {
-          "name": "codex-runtime-windows-x86_64-1.2.6.tar.gz",
-          "size": 171600940,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.7/codex-runtime-windows-x86_64-1.2.6.tar.gz",
-          "digest": "sha256:eef47819ac7eb6968da25c75ceb698a3ac53e49d877e71e4a8a4fa449d575a29"
-        },
-        {
-          "name": "dsh-runtime-windows-x86_64-0.2.2-rc.1.tar.gz",
-          "size": 110687074,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.7/dsh-runtime-windows-x86_64-0.2.2-rc.1.tar.gz",
-          "digest": "sha256:8c61441431fcdb99555676b4a02382e01959f9ff068955336aae12f390beb6cb"
-        },
-        {
-          "name": "Duanyan-Online-Setup.exe",
-          "size": 110592,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.7/Duanyan-Online-Setup.exe",
-          "digest": "sha256:c07549b0957f90ecfb4bfb639a94ed9dc794666a4dfe67770613d19302f9545d"
-        },
-        {
-          "name": "Duanyan-Science-Discovery-Portable-1.3.7-x64.exe",
-          "size": 435081865,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.7/Duanyan-Science-Discovery-Portable-1.3.7-x64.exe",
-          "digest": "sha256:292af30873338242f4fc8ccb1ebdfbcdbb7e7f3be5f53eae50843acc91f35f2a"
-        },
-        {
-          "name": "Duanyan-Science-Discovery-Setup-1.3.7-x64.exe",
-          "size": 435265383,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.7/Duanyan-Science-Discovery-Setup-1.3.7-x64.exe",
-          "digest": "sha256:8bd9a136189ea1d6433aad0cc5bccf9b83da0ce550722cb92e13fcf9d6e9f5db"
-        },
-        {
-          "name": "Duanyan-Science-Discovery-Setup-1.3.7-x64.exe.blockmap",
-          "size": 453750,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.7/Duanyan-Science-Discovery-Setup-1.3.7-x64.exe.blockmap",
-          "digest": "sha256:e142cb878a33df0d2bf3790f6fb0c29f13560877f80e53a68877249d9bf238ce"
-        },
-        {
-          "name": "latest.yml",
-          "size": 387,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.7/latest.yml",
-          "digest": "sha256:78bea50fa07fd2d204d4d7d7d85b9d05024bb50e3071cfd75851135141a8687f"
-        },
-        {
-          "name": "pi-runtime-windows-x86_64-1.1.15.tar.gz",
-          "size": 29058600,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.7/pi-runtime-windows-x86_64-1.1.15.tar.gz",
-          "digest": "sha256:b49cd55666e6aac17fcefed0b280b3d00d7e36124ee0117aae030ec424d8411a"
-        },
-        {
-          "name": "release-notes.json",
-          "size": 229156,
-          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.3.7/release-notes.json",
-          "digest": "sha256:16624f32cd0091ca71a4aeb1957240fe7364949e1ce687b2b5a5379a364a7b47"
-        }
-      ]
-    },
     {
       "tag_name": "v1.3.2",
       "name": "端砚· Science Discovery 1.3.2",
@@ -1625,6 +1542,167 @@
           "size": 136130,
           "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.3/release-notes.json",
           "digest": "sha256:fb80ea431b56e22f255578a4a6f1fe2d148b9d36099cdcb97dfa32de5a9da504"
+        }
+      ]
+    },
+    {
+      "tag_name": "v1.2.2",
+      "name": "端砚· Science Discovery 1.2.2",
+      "published_at": "2026-12-01T08:15:27Z",
+      "html_url": "https://github.com/A3S-Lab/duanyan-releases/releases/tag/v1.2.2",
+      "body": "技能市场全面中文化并换新卡片；深度攻关与团队成员不再限轮数和时长；文献调研的网页抓取修好；模型配置出错时说清原因；a3scode 升级到 9.3.4。\n\n**技能市场**\n\n- 886 个技能都显示中文名和一句中文简介，输入中文就能搜到\n- 卡片改为「分类图标 + 中文名 + 一句简介」，按领域配色\n\n**团队协作**\n\n- 深度攻关不再限轮数：质询发现问题就打回修复，直到通过终验\n- 团队成员不再到点被强制停止，长任务不会中途被打断\n\n**文献调研**\n\n- 「抓取网页证据」修好：公开网页、doi.org 链接与 PDF 都能抓\n- 出版商拒绝抓取时，自动改存开放获取全文，没有全文就存题录和摘要\n\n**模型与引擎**\n\n- 模型配置出错时说清原因：地址不对、套餐不含该模型、密钥无效等\n- 服务商地址只写了域名时，保存时自动补上 /v1\n- a3scode 升级到 9.3.4，全平台同步更新并修复写文件失败\n- Claude Code、dsh 不再每轮重发约 32 KB 指令\n\n**界面与流畅度**\n\n- 首页加载请求大幅优化：运行时配置 10 次 → 3 次，可选科学包 4 次 → 1 次（首页打开实测）\n- 长对话里写完的回答不再随新字重绘，回答里的大图不再反复重下\n- 登录页与启动页加上「书生·端砚」字标\n\n**账号与安全**\n\n- 输错密码的锁定不再让已登录的设备掉线，另有限流、DNS 重绑定等多项加固\n\nmacOS arm64：dmg 为完整安装包，zip 为应用内更新载荷；\nWindows x64：Setup 为安装版（支持应用内更新），Portable 为便携版，Online-Setup 为在线安装器；\nLinux x64：AppImage 为便携应用，deb 为 Debian/Ubuntu 安装包。\n\nPython 和 Java 随包提供，执行引擎及育种工具可按需下载。",
+      "draft": false,
+      "prerelease": false,
+      "assets": [
+        {
+          "name": "aster-runtime-darwin-arm64-9.3.4.tar.gz",
+          "size": 51057477,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/aster-runtime-darwin-arm64-9.3.4.tar.gz",
+          "digest": "sha256:5f9b772c96a618bbf3c6e038de52a289e6cbbac7eeea043e474b45a634a7cfbd"
+        },
+        {
+          "name": "aster-runtime-linux-x86_64-9.3.4.tar.gz",
+          "size": 53245034,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/aster-runtime-linux-x86_64-9.3.4.tar.gz",
+          "digest": "sha256:4ad68abbcd7d82b6b0135cffd9e4c47505aaea128ff5e36bdb03c9e9cd0d537a"
+        },
+        {
+          "name": "aster-runtime-windows-x86_64-9.3.4.tar.gz",
+          "size": 51952964,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/aster-runtime-windows-x86_64-9.3.4.tar.gz",
+          "digest": "sha256:b19e6a73460f7bd581add5e387c17010ac7fbfd6e721bc05df46555207d4ad04"
+        },
+        {
+          "name": "breeding-tools-linux-x86_64-1.1.15.tar.gz",
+          "size": 125251661,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/breeding-tools-linux-x86_64-1.1.15.tar.gz",
+          "digest": "sha256:795983410771e0e8eca6af83d03dbca5ad3f072c8cbfb8333f1064fa25afac82"
+        },
+        {
+          "name": "breeding-tools-windows-x86_64-1.1.15.tar.gz",
+          "size": 106162724,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/breeding-tools-windows-x86_64-1.1.15.tar.gz",
+          "digest": "sha256:f7b801b5cc719f6e9389d23c5408db1554e312fd89c3dd6292f2b9539cf6b67b"
+        },
+        {
+          "name": "claude-runtime-linux-x86_64-2.1.318.tar.gz",
+          "size": 154919823,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/claude-runtime-linux-x86_64-2.1.318.tar.gz",
+          "digest": "sha256:6a9f4a3d847d0a9849abc53fe77259e210f480ecc7edb9313f7348d8435400ff"
+        },
+        {
+          "name": "claude-runtime-windows-x86_64-2.1.318.tar.gz",
+          "size": 156534612,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/claude-runtime-windows-x86_64-2.1.318.tar.gz",
+          "digest": "sha256:f44f7c18e61cead529a07e9cff43774f78fed4372b297d6d43fa486a7dc70067"
+        },
+        {
+          "name": "codex-runtime-linux-x86_64-1.1.15.tar.gz",
+          "size": 161191025,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/codex-runtime-linux-x86_64-1.1.15.tar.gz",
+          "digest": "sha256:377e72121f7688f6542cf9e736c8af70cc11844b9bb57dfbb626c055565da7c1"
+        },
+        {
+          "name": "codex-runtime-windows-x86_64-1.1.15.tar.gz",
+          "size": 166183631,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/codex-runtime-windows-x86_64-1.1.15.tar.gz",
+          "digest": "sha256:2177a9ef81b68323f27e58235e5676d5bfccb3674eb8413ff0388571b970df10"
+        },
+        {
+          "name": "dsh-runtime-linux-x86_64-0.2.2-rc.1.tar.gz",
+          "size": 119984928,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/dsh-runtime-linux-x86_64-0.2.2-rc.1.tar.gz",
+          "digest": "sha256:214649753cb2c9c507ac774206328d93ed29c744a246f32a7250e5c89b209ea4"
+        },
+        {
+          "name": "dsh-runtime-windows-x86_64-0.2.2-rc.1.tar.gz",
+          "size": 110687074,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/dsh-runtime-windows-x86_64-0.2.2-rc.1.tar.gz",
+          "digest": "sha256:8c61441431fcdb99555676b4a02382e01959f9ff068955336aae12f390beb6cb"
+        },
+        {
+          "name": "Duanyan-Online-Setup-1.2.2.exe",
+          "size": 41794,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/Duanyan-Online-Setup-1.2.2.exe",
+          "digest": "sha256:cd679353b919b1eaa26d59347f35907ca634c34647f76a851a8ad5a3d9f3e94a"
+        },
+        {
+          "name": "Duanyan-Science-Discovery-1.2.2-amd64.deb",
+          "size": 535585432,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/Duanyan-Science-Discovery-1.2.2-amd64.deb",
+          "digest": "sha256:0a5ea1520142bcb91cd5a9f52f7c3686d48d66c5e85d51fce665e4772eb132e2"
+        },
+        {
+          "name": "Duanyan-Science-Discovery-1.2.2-arm64.dmg",
+          "size": 613133416,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/Duanyan-Science-Discovery-1.2.2-arm64.dmg",
+          "digest": "sha256:35d1c7f0b76a107a7576f775345b302533b6f30cb1fd843a60b50898bfb72446"
+        },
+        {
+          "name": "Duanyan-Science-Discovery-1.2.2-arm64.zip",
+          "size": 434838268,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/Duanyan-Science-Discovery-1.2.2-arm64.zip",
+          "digest": "sha256:9d685a5f8ef19b81d3368d9ba467b1dee57c3b961ae654dfebb2e32d06b7354c"
+        },
+        {
+          "name": "Duanyan-Science-Discovery-1.2.2-x86_64.AppImage",
+          "size": 695504553,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/Duanyan-Science-Discovery-1.2.2-x86_64.AppImage",
+          "digest": "sha256:64b8625f4b38f8cfede9978ef111466c571a56524bfb57c4d62d201a359d38a5"
+        },
+        {
+          "name": "Duanyan-Science-Discovery-Portable-1.2.2-x64.exe",
+          "size": 414193034,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/Duanyan-Science-Discovery-Portable-1.2.2-x64.exe",
+          "digest": "sha256:311fb2b1f230507ad0cc6a170d15b652e185b08450af14e9f684a6509cfdd20e"
+        },
+        {
+          "name": "Duanyan-Science-Discovery-Setup-1.2.2-x64.exe",
+          "size": 414399682,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/Duanyan-Science-Discovery-Setup-1.2.2-x64.exe",
+          "digest": "sha256:1bd4ea15063c94b623b24e5836f365012a3af04c656f1b5f049e7a96a729b156"
+        },
+        {
+          "name": "Duanyan-Science-Discovery-Setup-1.2.2-x64.exe.blockmap",
+          "size": 430655,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/Duanyan-Science-Discovery-Setup-1.2.2-x64.exe.blockmap",
+          "digest": "sha256:ca9c29d226019b7fc4ac2127b1febb82d881eebd95bf223f5eb2edfd49442452"
+        },
+        {
+          "name": "latest-linux.yml",
+          "size": 588,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/latest-linux.yml",
+          "digest": "sha256:2b8b2f13ac38978e2e139c407890bc2ad0b6dfd287dbdd800a2e3327b4658ae6"
+        },
+        {
+          "name": "latest-mac.yml",
+          "size": 551,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/latest-mac.yml",
+          "digest": "sha256:61aa20cdf3aab66071b788457ad3340aec1864be34cb7fa89d5629cf05a73782"
+        },
+        {
+          "name": "latest.yml",
+          "size": 387,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/latest.yml",
+          "digest": "sha256:0041959cc3876a80d6ed1fbceeb4f5db6b7aace5870e8309b0eacb5b30eb02f0"
+        },
+        {
+          "name": "pi-runtime-linux-x86_64-1.1.15.tar.gz",
+          "size": 33643643,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/pi-runtime-linux-x86_64-1.1.15.tar.gz",
+          "digest": "sha256:4699c13ad37c38dcb5982fd753044b382fa4e09af1a1322d8b755aa517a88589"
+        },
+        {
+          "name": "pi-runtime-windows-x86_64-1.1.15.tar.gz",
+          "size": 29058600,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/pi-runtime-windows-x86_64-1.1.15.tar.gz",
+          "digest": "sha256:b49cd55666e6aac17fcefed0b280b3d00d7e36124ee0117aae030ec424d8411a"
+        },
+        {
+          "name": "release-notes.json",
+          "size": 131124,
+          "browser_download_url": "https://github.com/A3S-Lab/duanyan-releases/releases/download/v1.2.2/release-notes.json",
+          "digest": "sha256:3697d672c958f001b6b20c1cfb570f5a3cfe4aeaf931ff3e751053add9acefdf"
         }
       ]
     }
